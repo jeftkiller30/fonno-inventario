@@ -1,0 +1,17 @@
+<div class="app-shell" [class.collapsed]="collapsed">
+  <app-sidebar [layout]="this" />
+  @if (!collapsed) {
+    <button
+      class="mobile-scrim"
+      aria-label="Cerrar menú"
+      (click)="collapsed = true"
+    ></button>
+  }
+  <div class="workspace">
+    <app-header [layout]="this" />
+    <main><router-outlet /></main>
+    <footer class="workspace-footer">
+      FONNO Importaciones S.A.C. <span>Gestión de inventario</span>
+    </footer>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+<router-outlet />
+@if (ui.message()) {
+  <div class="toast" [class.toast-error]="ui.error()" role="alert">
+    {{ ui.message()
+    }}<button aria-label="Cerrar aviso" (click)="ui.message.set('')">×</button>
+  </div>
+}

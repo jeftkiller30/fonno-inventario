@@ -1,0 +1,56 @@
+{
+  "name": "fonno-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "npm run db:migrate",
+    "dev": "node scripts/dev.mjs",
+    "start": "node dist/src/server.js",
+    "build": "tsc",
+    "lint": "eslint src prisma tests",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "db:start": "npm run build && node dist/scripts/postgres.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "npm run build && node dist/prisma/seed.js"
+  },
+  "prisma": {
+    "seed": "node dist/prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcrypt": "6.0.0",
+    "cors": "2.8.5",
+    "dotenv": "16.6.1",
+    "express": "5.1.0",
+    "express-rate-limit": "8.7.0",
+    "helmet": "8.1.0",
+    "jsonwebtoken": "9.0.2",
+    "zod": "3.25.76",
+    "exceljs": "4.4.0",
+    "pdfkit": "0.17.2"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "5.0.2",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.3",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "24.10.0",
+    "@types/pdfkit": "0.17.3",
+    "@types/supertest": "6.0.3",
+    "embedded-postgres": "^18.1.0-beta.15",
+    "eslint": "9.39.1",
+    "typescript-eslint": "8.46.4",
+    "prisma": "6.19.3",
+    "supertest": "7.1.4",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "effect": "^3.20.0",
+    "deepmerge-ts": "8.0.2",
+    "exceljs": {
+      "uuid": "11.1.1"
+    }
+  }
+}

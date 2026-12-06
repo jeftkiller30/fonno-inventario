@@ -1,0 +1,37 @@
+:host {
+  display: block;
+}
+
+// Estilos exclusivos de la pantalla inventario.
+// Tablas, formularios y botones compartidos: src/styles/_shared.scss.
+
+.inventory-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 185px;
+}
+
+.inventory-product small {
+  display: block;
+  margin-top: 4px;
+}
+
+.inventory-thumbnail {
+  box-sizing: border-box;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  padding: 4px;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.no-thumbnail {
+  display: grid;
+  place-items: center;
+  background: #f3f6fa;
+  color: #75839a;
+}

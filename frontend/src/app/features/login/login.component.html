@@ -1,0 +1,102 @@
+<div class="login-page">
+  <div class="space-art" aria-hidden="true"><app-mapa-peru /></div>
+  <section class="login-brand">
+    <div class="brand">
+      <app-icon name="smartphone" [size]="48" />
+      <div><b>FONNO</b><span>Importaciones</span></div>
+    </div>
+    <div>
+      <span class="eyebrow">INVENTARIO · ALMACÉN · CONTROL</span>
+      <h1>Controla cada<br /><em>movimiento.</em></h1>
+      <p>Inventario inteligente para<br />FONNO Importaciones.</p>
+      <div class="login-facts">
+        <span
+          ><app-icon name="store" [size]="25" /><b>03</b
+          ><small>Tiendas conectadas</small></span
+        >
+        <span
+          ><app-icon name="box" [size]="25" /><b>01</b
+          ><small>Almacén central</small></span
+        >
+        <span
+          ><app-icon name="shield-check" [size]="25" /><b>IMEI</b
+          ><small>Control por unidad</small></span
+        >
+      </div>
+    </div>
+    <p class="login-location">Huamanga, Ayacucho · Perú</p>
+  </section>
+  <section class="login-form">
+    <div class="login-card">
+      <div class="brand card-brand">
+        <app-icon name="smartphone" [size]="40" />
+        <div><b>FONNO</b><span>Importaciones</span></div>
+      </div>
+      <span class="eyebrow">FONNO IMPORTACIONES S.A.C.</span>
+      <h2>Bienvenido de nuevo</h2>
+      <p class="muted">Ingresa tus credenciales para continuar.</p>
+      <form [formGroup]="form" (ngSubmit)="submit()">
+        <label>
+          Usuario o correo
+          <span class="input-wrap">
+            <app-icon name="user" [size]="19" />
+            <input
+              formControlName="username"
+              autocomplete="username"
+              placeholder="Tu usuario"
+            />
+          </span>
+        </label>
+        <label>
+          Contraseña
+          <span class="input-wrap">
+            <app-icon name="lock-keyhole" [size]="19" />
+            <input
+              formControlName="password"
+              [type]="showPassword ? 'text' : 'password'"
+              autocomplete="current-password"
+              placeholder="••••••••••••"
+            />
+            <button
+              class="password-toggle"
+              type="button"
+              (click)="showPassword = !showPassword"
+              [attr.aria-label]="
+                showPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'
+              "
+              [attr.aria-pressed]="showPassword"
+            >
+              <app-icon [name]="showPassword ? 'eye-off' : 'eye'" [size]="19" />
+            </button>
+          </span>
+        </label>
+        @if (error) {
+          <p class="error-text" role="alert">{{ error }}</p>
+        }
+        <button class="primary full" [disabled]="busy" type="submit">
+          {{ busy ? "Procesando…" : "Iniciar sesión" }}
+          <app-icon name="arrow-right" [size]="18" />
+        </button>
+      </form>
+      <button
+        type="button"
+        class="text-button"
+        [attr.aria-expanded]="showRecoveryHelp"
+        aria-controls="recovery-help"
+        (click)="showRecoveryHelp = !showRecoveryHelp"
+      >
+        ¿Olvidaste tu contraseña?
+      </button>
+      <p id="recovery-help" class="muted" [hidden]="!showRecoveryHelp">
+        Contacta al administrador general para recuperar tu acceso.
+      </p>
+      <p class="login-footer">
+        <app-icon name="shield-check" [size]="25" /><span
+          >Acceso exclusivo para personal autorizado<small
+            >Tus datos están protegidos.</small
+          ></span
+        >
+      </p>
+    </div>
+  </section>
+</div>

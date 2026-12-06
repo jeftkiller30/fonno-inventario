@@ -1,0 +1,241 @@
+:host {
+  display: block;
+}
+.registration-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.registration-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  min-height: 156px;
+  padding: 8px 20px 8px 14px;
+  border: 1px solid #ffe0ca;
+  border-radius: 12px;
+  background: linear-gradient(105deg, #ffdec4 0%, #fff4ea 46%, #ffebdf 100%);
+  color: #0c1d3c;
+  box-shadow: 0 4px 16px #283e6010;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.registration-card::before,
+.registration-card::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 50%;
+}
+.registration-card::before {
+  width: 290px;
+  height: 195px;
+  left: -120px;
+  bottom: -125px;
+  background: linear-gradient(30deg, #ff941f99, #ffad6380);
+  transform: rotate(30deg);
+}
+.registration-card::after {
+  width: 280px;
+  height: 300px;
+  left: -130px;
+  top: -210px;
+  background: #ffffff40;
+  transform: rotate(30deg);
+}
+.registration-art {
+  width: 130px;
+  height: 140px;
+  flex: 0 0 130px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 5px #13253f18);
+  transition: transform 0.2s;
+}
+.registration-card:hover .registration-art {
+  transform: translateY(-3px);
+}
+.registration-card:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+}
+.registration-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px #142c4912;
+}
+.registration-copy {
+  flex: 1;
+  min-width: 0;
+}
+.registration-card b {
+  display: block;
+  font-size: clamp(18px, 1.5vw, 28px);
+  font-weight: 750;
+  line-height: 1.2;
+  color: #07183b;
+}
+.registration-card small {
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(14px, 1.25vw, 21px);
+  line-height: 1.4;
+  color: #182d50;
+}
+.registration-arrow {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff982e, #ff6818);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px #ffffff28;
+}
+.registration-card.accessory {
+  background: linear-gradient(105deg, #bedfff 0%, #edf6ff 48%, #e4f2ff 100%);
+  border-color: #c9e1ff;
+  color: #2463eb;
+}
+.accessory::before {
+  background: linear-gradient(30deg, #4aa5ff99, #83c4ff70);
+}
+.accessory .registration-arrow {
+  background: linear-gradient(135deg, #167bff, #0055e4);
+}
+@media (min-width: 701px) and (max-width: 1150px) {
+  .registration-card {
+    gap: 10px;
+    padding: 10px 16px 10px 8px;
+  }
+  .registration-art {
+    width: 100px;
+    flex-basis: 100px;
+    height: 120px;
+  }
+  .registration-arrow {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+  }
+}
+@media (max-width: 700px) {
+  .registration-options {
+    grid-template-columns: 1fr;
+  }
+  .registration-card {
+    padding: 8px 18px 8px 10px;
+    gap: 12px;
+    min-height: 135px;
+  }
+  .registration-art {
+    width: 110px;
+    flex-basis: 110px;
+    height: 120px;
+  }
+  .registration-arrow {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+  }
+}
+@media (max-width: 400px) {
+  .registration-art {
+    width: 75px;
+    flex-basis: 75px;
+    height: 100px;
+  }
+  .registration-card {
+    gap: 8px;
+  }
+  .registration-card b {
+    font-size: 17px;
+  }
+  .registration-card small {
+    font-size: 12px;
+  }
+}
+
+.product-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+}
+.product-photo {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+.no-photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: #8b98ad;
+  background: #f6f8fc;
+}
+.no-photo small {
+  font-size: 10px;
+  white-space: nowrap;
+}
+.delete-product {
+  color: #d54655;
+}
+.delete-product:hover {
+  background: #fff0f1;
+}
+
+.import-modal {
+  width: min(100%, 580px);
+}
+.import-body {
+  display: grid;
+  gap: 16px;
+}
+.import-body p {
+  margin: 0;
+}
+.import-body button {
+  justify-self: start;
+}
+.import-file {
+  display: grid;
+  gap: 8px;
+}
+.import-file input {
+  width: 100%;
+}
+.import-file small {
+  color: var(--muted);
+}
+
+th:last-child,
+td:last-child {
+  position: sticky;
+  right: 0;
+  background: #fff;
+  z-index: 1;
+  min-width: 110px;
+}
+th:last-child {
+  background: #f4f6fa;
+}
+
+// Estilos exclusivos de la pantalla productos.
+// Tablas, formularios y botones compartidos: src/styles/_shared.scss.

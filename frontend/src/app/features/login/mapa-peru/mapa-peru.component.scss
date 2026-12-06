@@ -1,0 +1,84 @@
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.peru-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.terrain-sheen {
+  opacity: 0.35;
+  mix-blend-mode: screen;
+}
+
+.terrain-gold {
+  opacity: 0.12;
+  animation: andes-light 5s ease-in-out infinite alternate;
+}
+
+@keyframes andes-light {
+  to {
+    opacity: 0.48;
+  }
+}
+
+.orbit-icon-orange {
+  color: #ff9a38;
+}
+
+.orbit-icon-blue {
+  color: #35bdff;
+}
+
+.icon-disc {
+  stroke: currentColor;
+  stroke-width: 1.2;
+}
+
+.icon-glow {
+  fill: currentColor;
+  opacity: 0.15;
+}
+
+.icon-inner {
+  stroke: currentColor;
+  stroke-width: 0.5;
+  opacity: 0.17;
+}
+
+.ambient-points {
+  animation: ambient-light 6s ease-in-out infinite alternate;
+}
+
+.motion-paused * {
+  animation-play-state: paused !important;
+}
+
+@keyframes ambient-light {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 0.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .peru-scene * {
+    animation: none !important;
+  }
+
+  .terrain-sheen {
+    display: none;
+  }
+
+  .terrain-gold {
+    display: none;
+  }
+}

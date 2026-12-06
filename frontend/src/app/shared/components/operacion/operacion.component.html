@@ -1,0 +1,390 @@
+<div class="modal-backdrop" (keydown.escape)="close()">
+  <section
+    appDialog
+    class="modal wide transfer-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="op-title"
+  >
+    <div class="modal-header">
+      <div>
+        <h2 id="op-title">{{ requesting ? "Solicitar traslado a mi tienda" : transferRequest ? "Preparar envío " + transferRequest.number : "Crear transferencia" }}</h2>
+      </div>
+      <button class="icon-button" aria-label="Cerrar" [disabled]="busy" (click)="close()">
+        <app-icon name="x" />
+      </button>
+    </div>
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <div class="modal-body">
+        <section class="transfer-step" aria-labelledby="transfer-route">
+          <h3 id="transfer-route">Origen y destino</h3>
+          <div class="transfer-route">
+            <label class="route-card">
+              <span class="route-icon">
+                @if (storeBranding(location(originId)?.name).logo; as logo) {
+                  <img [src]="logo" alt="" />
+                } @else {
+                  <app-icon name="warehouse" />
+                }
+              </span>
+              <span class="route-field">
+                <strong>Origen</strong>
+                <select
+                  #origin
+                  formControlName="locationId"
+                  aria-label="Origen"
+                  [attr.disabled]="busy || transferRequest || sourceLocations.length === 1 ? '' : null"
+                  (change)="changeOrigin(origin.value)"
+                  required
+                >
+                  <option value="">Selecciona el origen</option>
+                  @for (l of sourceLocations; track l.id) {
+                    <option [value]="l.id">
+                      {{ l.name }} ·
+                      {{ l.kind === "STORE" ? "Tienda" : "Bodega" }}
+                    </option>
+                  }
+                </select>
+              </span>
+            </label>
+            <app-icon
+              class="route-arrow"
+              name="arrow-right"
+              aria-hidden="true"
+            />
+            <label class="route-card">
+              <span class="route-icon">
+                @if (
+                  storeBranding(location(form.value.destinationId)?.name).logo;
+                  as logo
+                ) {
+                  <img [src]="logo" alt="" />
+                } @else {
+                  <app-icon name="map-pin" />
+                }
+              </span>
+              <span class="route-field">
+                <strong>Destino</strong>
+                <select
+                  formControlName="destinationId"
+                  aria-label="Destino"
+                  [attr.disabled]="busy || !originId || transferRequest || (requesting && auth.user()?.role !== 'GENERAL') ? '' : null"
+                  required
+                >
+                  <option value="">Selecciona el destino</option>
+                  @for (l of destinationLocations; track l.id) {
+                    <option [value]="l.id">
+                      {{ l.name }} ·
+                      {{ l.kind === "STORE" ? "Tienda" : "Bodega" }}
+                    </option>
+                  }
+                </select>
+              </span>
+            </label>
+          </div>
+          @if (storeTransfersDisabled) {
+            <p class="transfer-hint">El Administrador general puede habilitar los traslados entre tiendas en Configuración.</p>
+          }
+        </section>
+        <section class="transfer-step" aria-labelledby="transfer-products">
+          <h3 id="transfer-products">{{ requesting ? "Productos a solicitar" : "Productos a transferir" }}</h3>
+          @if (!originId) {
+            <p class="transfer-hint">
+              {{ requesting ? "Selecciona la ubicación que atenderá la solicitud." : "Selecciona el origen para consultar sus existencias." }}
+            </p>
+          } @else if (stockLoading) {
+            <p class="transfer-hint" role="status">
+              Consultando stock del origen…
+            </p>
+          } @else if (stockError) {
+            <p class="inline-error" role="alert">{{ stockError }}</p>
+            <button type="button" class="secondary" (click)="loadStock()">
+              Reintentar
+            </button>
+          } @else {
+            <div class="transfer-search">
+              <label for="transfer-query"
+                >{{ requesting ? "Buscar producto" : "Buscar producto o escanear IMEI" }}</label
+              >
+              <div class="search-controls">
+                <input
+                  id="transfer-query"
+                  #productSearch
+                  type="search"
+                  autocomplete="off"
+                  [placeholder]="requesting ? 'Nombre, marca, modelo o código' : 'Nombre, marca, modelo, código o IMEI'"
+                  [value]="productQuery"
+                  (input)="
+                    productQuery = productSearch.value; transferError = ''
+                  "
+                  (keydown.enter)="
+                    $event.preventDefault(); scanImei(productSearch.value)
+                  "
+                />
+                @if (!requesting) { <button
+                  type="button"
+                  class="secondary scan-button"
+                  [disabled]="
+                    !validImei(productQuery) || scanning || unitsLoading
+                  "
+                  (click)="scanImei(productSearch.value)"
+                >
+                  <app-icon name="barcode" [size]="17" />
+                  {{ scanning ? "Buscando…" : "Buscar IMEI" }}
+                </button> }
+              </div>
+            </div>
+            @if (selectedStock; as row) {
+              <div class="picked-product" [formGroup]="lineForm">
+                <div class="picked-heading">
+                  <div>
+                    <strong>{{ row.product.name }}</strong>
+                    <small>{{ row.product.code }}{{ requesting ? "" : " · " + row.available + " disponibles en origen" }}</small>
+                  </div>
+                  <button
+                    type="button"
+                    class="icon-button"
+                    aria-label="Cancelar selección"
+                    (click)="clearTransferSelection()"
+                  >
+                    <app-icon name="x" [size]="18" />
+                  </button>
+                </div>
+                @if (row.product.serialized && !requesting) {
+                  @if (unitsLoading) {
+                    <p role="status">Cargando equipos disponibles…</p>
+                  } @else {
+                    <div class="unit-heading">
+                      <label for="transfer-imei"
+                        >Seleccionar equipos por IMEI</label
+                      >
+                      <strong aria-live="polite"
+                        >{{ selectedUnits.length }}{{ transferRequest ? " de " + lineForm.value.quantity : "" }}
+                        {{
+                          selectedUnits.length === 1
+                            ? "seleccionado"
+                            : "seleccionados"
+                        }}</strong
+                      >
+                    </div>
+                    <input
+                      id="transfer-imei"
+                      #unitSearch
+                      type="search"
+                      inputmode="numeric"
+                      placeholder="Filtrar por IMEI 1 o IMEI 2"
+                      [value]="imeiQuery"
+                      (input)="imeiQuery = unitSearch.value"
+                      (keydown.enter)="
+                        $event.preventDefault(); scanImei(unitSearch.value)
+                      "
+                    />
+                    <div class="transfer-units">
+                      @for (u of shownUnits; track u.id) {
+                        <label class="transfer-unit">
+                          <input
+                            type="checkbox"
+                            [checked]="selectedUnits.includes(u.id)"
+                            (change)="toggleUnit(u.id); transferError = ''"
+                          />
+                          <span
+                            >IMEI 1 · {{ u.imei }}
+                            @if (u.imei2) {
+                              <small>IMEI 2 · {{ u.imei2 }}</small>
+                            }
+                          </span>
+                        </label>
+                      } @empty {
+                        <small>{{
+                          imeiQuery
+                            ? "Sin coincidencias."
+                            : "No hay equipos disponibles."
+                        }}</small>
+                      }
+                    </div>
+                  }
+                } @else {
+                  <label class="quantity-field"
+                    >Cantidad
+                    <input
+                      type="number"
+                      min="1"
+                      [max]="requesting ? (row.product.serialized ? 1000 : 10000) : (row.available ?? 0)"
+                      step="1"
+                      formControlName="quantity"
+                      (input)="transferError = ''"
+                    />
+                  </label>
+                }
+                <button
+                  type="button"
+                  class="secondary"
+                  [disabled]="unitsLoading || scanning"
+                  (click)="saveTransferLine()"
+                >
+                  <app-icon [name]="editingId ? 'check' : 'plus'" [size]="17" />
+                  {{ editingId ? "Guardar cambios" : "Agregar producto" }}
+                </button>
+              </div>
+            } @else if (!requesting && validImei(productQuery)) {
+              <p class="transfer-hint">Presiona Enter o pulsa «Buscar IMEI».</p>
+            } @else {
+              <div class="product-results" aria-label="Productos del origen">
+                @for (row of productResults; track row.product.id) {
+                  <button
+                    class="product-result"
+                    type="button"
+                    [disabled]="!requesting && (row.available ?? 0) < 1"
+                    (click)="selectTransferProduct(row)"
+                  >
+                    <span class="result-photo">
+                      @if (transferPhoto(row.product.image); as photo) {
+                        <img
+                          [src]="photo"
+                          alt=""
+                          loading="lazy"
+                          (error)="failedPhotos.add(photo)"
+                        />
+                      } @else {
+                        <app-icon
+                          [name]="
+                            row.product.serialized ? 'smartphone' : 'package'
+                          "
+                          [size]="20"
+                        />
+                      }
+                    </span>
+                    <span class="result-info">
+                      <strong>{{ row.product.name }}</strong>
+                      <small
+                        >{{ row.product.code
+                        }}{{ row.product.color ? " · " + row.product.color : ""
+                        }}{{
+                          row.product.storage
+                            ? " · " + memoryLabel(row.product)
+                            : ""
+                        }}</small
+                      >
+                    </span>
+                    @if (!requesting) { <span
+                      class="stock-count"
+                      [class.no-stock]="(row.available ?? 0) < 1"
+                    >
+                      {{
+                        (row.available ?? 0) > 0
+                          ? row.available + " disponibles"
+                          : "Sin stock"
+                      }}
+                    </span> }
+                  </button>
+                } @empty {
+                  <p class="transfer-hint">
+                    {{
+                      productQuery
+                        ? "No se encontraron productos."
+                        : transferRequest ? "Los accesorios se preparan por cantidad." : "No hay productos en el origen."
+                    }}
+                  </p>
+                }
+              </div>
+            }
+            @if (transferError) {
+              <p class="inline-error" role="alert">{{ transferError }}</p>
+            }
+          }
+        </section>
+        <section class="transfer-step" aria-labelledby="transfer-summary">
+          <h3 id="transfer-summary">{{ requesting ? "Revisar solicitud" : "Revisar transferencia" }}</h3>
+          @if (unavailableRequestLine; as missing) {
+            <p class="inline-error" role="alert">El stock actual de {{ missing.name }} no cubre lo solicitado.</p>
+          }
+          @for (line of lines; track line.productId) {
+            <div class="summary-line">
+              <div class="summary-product">
+                <strong>{{ line.name }}</strong>
+                @if (transferRequest && line.serialized && line.unitIds.length !== line.quantity) {
+                  <small>Falta seleccionar los IMEI</small>
+                } @else if (!requesting && line.serialized) {
+                  <details>
+                    <summary>
+                      Ver {{ line.quantity }}
+                      {{ line.quantity === 1 ? "equipo" : "equipos" }}
+                    </summary>
+                    <ul>
+                      @for (id of line.unitIds; track id) {
+                        @if (unit(id); as u) {
+                          <li>
+                            {{ u.imei }}{{ u.imei2 ? " / " + u.imei2 : "" }}
+                          </li>
+                        }
+                      }
+                    </ul>
+                  </details>
+                }
+              </div>
+              <span class="summary-quantity"
+                >{{ line.quantity }}
+                {{ line.quantity === 1 ? "unidad" : "unidades" }}</span
+              >
+              <div class="summary-actions">
+                @if (!transferRequest || line.serialized) { <button
+                  type="button"
+                  class="icon-button"
+                  title="Editar producto"
+                  [attr.aria-label]="'Editar ' + line.name"
+                  [disabled]="!!selectedStock"
+                  (click)="editTransferLine(line.productId)"
+                >
+                  <app-icon name="pencil" [size]="17" />
+                </button> }
+                @if (!transferRequest) { <button
+                  type="button"
+                  class="icon-button"
+                  title="Quitar producto"
+                  [attr.aria-label]="'Quitar ' + line.name"
+                  (click)="removeTransferLine(line.productId)"
+                >
+                  <app-icon name="trash-2" [size]="17" />
+                </button> }
+              </div>
+            </div>
+          } @empty {
+            <p class="transfer-hint">
+              Los productos agregados aparecerán aquí.
+            </p>
+          }
+          @if (transferRequest) {
+            @if (transferRequest.notes) { <p>Observación de la tienda: {{ transferRequest.notes }}</p> }
+          } @else { <label class="transfer-notes"
+            >Observación <span>(opcional)</span>
+            <textarea
+              formControlName="notes"
+              rows="2"
+              maxlength="500"
+              placeholder="Ej. Reposición de stock"
+            ></textarea>
+          </label> }
+        </section>
+      </div>
+      <div class="modal-footer">
+        <div class="footer-total">
+          <strong
+            >{{ totalUnits }}
+            {{ totalUnits === 1 ? "unidad" : "unidades" }}</strong
+          >
+          <small>{{ requesting ? "La ubicación de origen recibirá un aviso para preparar el envío." : transferRequest ? "Al enviar se descuenta el stock del origen." : "Luego podrás enviar y confirmar la recepción." }}</small>
+        </div>
+        <button class="secondary" type="button" [disabled]="busy" (click)="close()">
+          Cancelar
+        </button>
+        <button
+          class="primary"
+          type="submit"
+          [disabled]="busy || !transferReady"
+        >
+          {{ busy ? "Procesando…" : requesting ? "Enviar solicitud" : transferRequest ? "Confirmar envío" : "Crear transferencia" }}
+        </button>
+      </div>
+    </form>
+  </section>
+</div>

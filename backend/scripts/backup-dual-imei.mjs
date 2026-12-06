@@ -1,0 +1,11 @@
+import 'dotenv/config';
+import {mkdir} from 'node:fs/promises';
+import {resolve,join} from 'node:path';
+import {spawnSync} from 'node:child_process';
+const folder=resolve('../backups/dual-imei-2026-11-06');await mkdir(folder,{recursive:true});
+const file=join(folder,'antes-'+Date.now()+'.dump'),url=new URL(process.env.DATABASE_URL);
+const env={...process.env,PGHOST:url.hostname,PGPORT:url.port||'5432',PGUSER:decodeURIComponent(url.username),PGPASSWORD:decodeURIComponent(url.password),PGDATABASE:url.pathname.slice(1)};
+const dump=spawnSync('C:/Program Files/PostgreSQL/17/bin/pg_dump.exe',['--format=custom','--file',file],{env,encoding:'utf8',windowsHide:true});
+if(dump.status!==0)throw Error(dump.stderr||'No se pudo crear respaldo.');
+if(spawnSync('C:/Program Files/PostgreSQL/17/bin/pg_restore.exe',['--list',file],{windowsHide:true}).status!==0)throw Error('Respaldo inválido.');
+console.log('Respaldo verificado: '+file);

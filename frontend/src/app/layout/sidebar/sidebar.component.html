@@ -1,0 +1,32 @@
+<aside class="sidebar">
+  <a class="brand" routerLink="/dashboard">
+    @if (layout.company.logo) {
+      <img
+        [src]="layout.company.logo"
+        alt="Logo FONNO"
+        style="width: 43px; max-height: 50px; object-fit: contain"
+      />
+    } @else {
+      <app-icon name="smartphone" [size]="43" />
+    }
+    <div><b>FONNO</b><span>Importaciones</span></div></a
+  ><span class="nav-label">ESPACIO DE TRABAJO</span>
+  <nav aria-label="Menú principal">
+    @for (item of layout.menu; track item.path) {
+      @if (layout.auth.can(item.permission)) {
+        @let label = item.path === "/stores" && layout.auth.user()?.role === "MANAGER" ? "Mi tienda" : item.label;
+        <a
+          [routerLink]="item.path"
+          routerLinkActive="active"
+          (click)="layout.closeMobile()"
+          [title]="label"
+          ><app-icon [name]="item.icon" /><span>{{ label }}</span></a
+        >
+      }
+    }
+  </nav>
+  <div class="sidebar-footer">
+    <app-icon name="map-pin" [size]="17" />
+    <div>FONNO Importaciones<small>Huamanga, Ayacucho</small></div>
+  </div>
+</aside>

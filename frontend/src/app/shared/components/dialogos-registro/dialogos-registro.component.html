@@ -1,0 +1,455 @@
+@if (page.editor && (page.module === "replenishments" || page.module === "stock-counts")) {
+  <app-registro-stock
+    [module]="page.module"
+    (closed)="page.editor = false"
+    (saved)="page.saved()"
+  />
+} @else if (page.editor) {
+  <app-editor
+    [config]="page.config"
+    [module]="page.module"
+    [record]="page.record"
+    [productKind]="page.productKind"
+    (closed)="page.editor = false"
+    (saved)="page.saved()"
+  />
+}
+@if (page.operation) {
+  <app-operation
+    [module]="page.module"
+    (closed)="page.operation = false"
+    (saved)="page.saved()"
+  />
+}
+@if (page.selected) {
+  <div class="modal-backdrop" (keydown.escape)="page.closeDetail()">
+    <section
+      appDialog
+      class="modal wide"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="detail-title"
+    >
+      <div class="modal-header">
+        <h2 id="detail-title">Detalle de {{ page.config.singular }}</h2>
+        <button
+          class="icon-button"
+          aria-label="Cerrar"
+          (click)="page.closeDetail()"
+        >
+          <app-icon name="x" />
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="detail-grid">
+          @for (c of page.config.columns; track c.key) {
+            <div>
+              <span>{{ c.label }}</span
+              ><b>
+                @switch (c.type) {
+                  @case ("memory") {
+                    {{ memoryLabel(page.selected) }}
+                  }
+                  @case ("money") {
+                    {{
+                      page.at(page.selected, c.key) | currency: "PEN" : "S/ "
+                    }}
+                  }
+                  @case ("date") {
+                    {{
+                      page.at(page.selected, c.key)
+                        ? (page.at(page.selected, c.key)
+                          | date: "dd/MM/yyyy HH:mm")
+                        : "—"
+                    }}
+                  }
+                  @case ("status") {
+                    <app-status [value]="page.at(page.selected, c.key)" />
+                  }
+                  @default {
+                    {{ page.module === "audit" && c.key === "module"
+                      ? auditModuleName(page.selected.module)
+                      : (page.at(page.selected, c.key) ?? "—") }}
+                  }
+                }
+              </b>
+            </div>
+          }
+        </div>
+
+        @if (page.selected.details) {
+          <h3>Productos del documento</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Cantidad</th>
+                  <th>IMEI</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (d of page.selected.details; track d.id) {
+                  <tr>
+                    <td>{{ d.product.name }}</td>
+                    <td>{{ d.quantity }}</td>
+                    <td>
+                      @for (u of d.units; track $index) {
+                        <small>{{ u.imei || u.unit?.imei }}</small>
+                      }
+                    </td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        }
+        @if (page.selected.discrepancy) {
+          <h3>Diferencia de recepción</h3>
+          <p>{{ page.selected.discrepancy }}</p>
+          <p>
+            {{
+              page.selected.discrepancyResolved
+                ? "Resuelta"
+                : "Pendiente de resolver por el almacén"
+            }}
+          </p>
+        }
+
+        @if (page.module === "transfers" && page.selected.notes) {
+          <h3>Observación</h3>
+          <p>{{ page.selected.notes }}</p>
+        }
+
+        @if (page.selected.resolution) {
+          <h3>Resolución</h3>
+          <p>{{ page.selected.resolution }}</p>
+        }
+        @if (page.module === "products") {
+          <p>{{ page.selected.description }}</p>
+          @if (page.selected.image) {
+            <img
+              [src]="page.selected.image"
+              [alt]="page.selected.name"
+              style="max-height: 160px; max-width: 100%; object-fit: contain"
+            />
+          }
+          <a
+            class="secondary"
+            routerLink="/inventory"
+            (click)="page.selected = null"
+            >Consultar inventario</a
+          >
+        }
+        @if (page.historyTitle) {
+          <h3>{{ page.historyTitle }}</h3>
+          <div class="table-scroll">
+            <table>
+              <tbody>
+                @for (h of page.history; track h.id) {
+                  <tr>
+                    <td>
+                      {{ h.number || h.product?.name
+                      }}<small>{{
+                        h.createdAt | date: "dd/MM/yyyy HH:mm"
+                      }}</small>
+                      @for (d of h.details || []; track d.id) {
+                        <p>
+                          {{ d.product.name }}
+                          @for (u of d.units; track u.id) {
+                            <small>IMEI: {{ u.imei }}</small>
+                          }
+                        </p>
+                      }
+                    </td>
+                    <td>
+                      {{
+                        h.total
+                          ? (h.total | currency: "PEN" : "S/ ")
+                          : h.available + " disponibles"
+                      }}
+                    </td>
+                    <td>
+                      @if (h.status) {
+                        <app-status [value]="h.status" />
+                      }
+                    </td>
+                  </tr>
+                } @empty {
+                  <tr>
+                    <td class="empty-cell">Sin registros en tu alcance.</td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        }
+        @for (section of page.related; track section.title) {
+          <h3 style="margin-top: 18px">{{ section.title }}</h3>
+          <table>
+            <tbody>
+              @for (item of section.data; track item.id) {
+                <tr>
+                  <td>
+                    {{
+                      item.unit?.product?.name ||
+                        item.saleDetail?.product?.name ||
+                        "—"
+                    }}
+                  </td>
+                  <td>{{ item.unit?.imei || item.quantity + " unidades" }}</td>
+                  <td><app-status [value]="item.status" /></td>
+                </tr>
+              } @empty {
+                <tr>
+                  <td class="empty-cell">Sin registros.</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        }
+        @if (page.module === "audit") {
+          <section class="audit-data" aria-labelledby="audit-data-title">
+            <h3 id="audit-data-title">{{ page.selected.after == null ? "Datos del registro" : "Datos nuevos" }}</h3>
+            @let changes = auditChanges;
+            @let otherFields = auditOtherFields;
+            @if (changes.length) {
+              <ng-container *ngTemplateOutlet="auditTable; context: { $implicit: changes }" />
+            } @else {
+              <p class="muted">{{ page.selected.after == null && page.selected.before == null
+                ? "Esta acción no registró valores de campos."
+                : "No hay cambios en los campos principales." }}</p>
+            }
+            @if (otherFields.length) {
+              <details>
+                <summary>Ver otros campos del registro ({{ otherFields.length }})</summary>
+                <ng-container *ngTemplateOutlet="auditTable; context: { $implicit: otherFields }" />
+              </details>
+            }
+          </section>
+          <ng-template #auditTable let-fields>
+            <div class="table-scroll">
+              <table class="audit-fields">
+                <thead><tr>
+                  <th scope="col">Campo</th>
+                  @if (page.selected.before != null) { <th scope="col">Valor anterior</th> }
+                  @if (page.selected.after != null) { <th scope="col">Valor nuevo</th> }
+                </tr></thead>
+                <tbody>
+                  @for (field of fields; track field.key) {
+                    <tr>
+                      <th scope="row">{{ field.name }}</th>
+                      @if (page.selected.before != null) { <td>{{ field.before }}</td> }
+                      @if (page.selected.after != null) { <td [class.new-value]="field.changed">{{ field.after }}</td> }
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          </ng-template>
+        }
+        @if (page.module === "roles") {
+          <h3>Permisos</h3>
+          <p>{{ page.selected.permissions.length }} permisos asignados.</p>
+        }
+      </div>
+      <div class="modal-footer">
+        @if (page.module === "transfers" && page.selected.status === "REQUESTED") {
+          @for (a of page.actions(page.selected); track a.name) {
+            <button class="secondary" (click)="page.action(page.selected, a.name, a.label)">{{ a.label }}</button>
+          }
+        }
+        @if (
+          page.writable &&
+          page.selected.active === true &&
+          [
+            "products",
+            "categories",
+            "brands",
+            "suppliers",
+            "customers",
+            "users",
+          ].includes(page.module)
+        ) {
+          <button
+            class="secondary"
+            (click)="page.action(page.selected, 'deactivate', 'Desactivar')"
+          >
+            Desactivar
+          </button>
+        }
+        <button class="primary" (click)="page.closeDetail()">
+          Cerrar detalle
+        </button>
+      </div>
+    </section>
+  </div>
+}
+@if (page.actionRecord) {
+  <div class="modal-backdrop" (keydown.escape)="page.actionRecord = null">
+    <section
+      appDialog
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="action-title"
+    >
+      <div class="modal-header">
+        <h2 id="action-title">
+          {{ page.actionLabel }} {{ page.config.singular }}
+        </h2>
+        <button
+          class="icon-button"
+          aria-label="Cerrar"
+          (click)="page.actionRecord = null"
+        >
+          <app-icon name="x" />
+        </button>
+      </div>
+      <div class="modal-body">
+        @if (page.module === "stock-counts" && page.actionName === "confirm") {
+          <p><b>{{ page.actionRecord.product?.name }}</b> · {{ page.actionRecord.location?.name }}</p>
+          <div class="detail-grid">
+            <div><span>Stock registrado</span><b>{{ page.actionRecord.expected }}</b></div>
+            <div><span>Unidades contadas</span><b>{{ page.actionRecord.counted }}</b></div>
+            <div><span>Diferencia</span><b>{{ page.actionRecord.difference > 0 ? "+" : "" }}{{ page.actionRecord.difference }}</b></div>
+          </div>
+        } @else if (page.actionName === "minimum") {
+          <p><b>{{ page.actionRecord.product.name }}</b> · {{ page.actionRecord.product.code }}</p>
+        } @else {
+          <p>
+            Documento / registro:
+            <b>{{
+              page.actionRecord.number ||
+                page.actionRecord.name ||
+                page.actionRecord.id
+            }}</b>
+          </p>
+        }
+        @if (page.actionName === "minimum") {
+          <label
+            >Stock mínimo para este producto en
+            {{ page.actionRecord.location.name
+            }}<input
+              type="number"
+              min="0"
+              max="100000"
+              [(ngModel)]="page.minimumValue"
+          /></label>
+          <p class="form-help">
+            Se genera una alerta cuando las unidades disponibles en esta ubicación llegan al mínimo o quedan por debajo.
+          </p>
+        } @else if (page.actionName === "decline-request") {
+          <p class="form-help">La tienda solicitante recibirá un aviso de la decisión.</p>
+        } @else if (page.module === "stock-counts" && page.actionName === "confirm") {
+          <p class="form-help">Al confirmar, el sistema actualiza las unidades disponibles según el conteo. Si el stock cambió desde que se registró, será necesario volver a contar.</p>
+        } @else if (page.requiresActionReason) {
+          <label [formGroup]="page.actionForm"
+            >Motivo / resolución *<textarea
+              formControlName="resolution"
+              rows="4"
+              minlength="5"
+              maxlength="1000"
+              required
+            ></textarea>
+          </label>
+        } @else if (page.actionName === "resolve") {
+          <div class="form-grid" [formGroup]="page.actionForm">
+            <label
+              >Nuevo estado<select formControlName="status">
+                @if (page.actionRecord.status === "REGISTERED") {
+                  <option value="IN_REVIEW">En revisión</option>
+                }
+                @if (
+                  ["REGISTERED", "IN_REVIEW"].includes(page.actionRecord.status)
+                ) {
+                  <option value="APPROVED">Aprobada</option>
+                  <option value="REJECTED">Rechazada</option>
+                }
+                @if (page.actionRecord.status === "APPROVED") {
+                  <option value="FINALIZED">Finalizada</option>
+                }
+              </select></label
+            ><label
+              >Resolución *<textarea
+                formControlName="resolution"
+                rows="4"
+              ></textarea>
+            </label>
+            @if (
+              page.module === "warranties" &&
+              page.actionForm.value.status === "FINALIZED" &&
+              page.actionRecord.unitId
+            ) {
+              <label
+                >IMEI de reemplazo (dejar vacío si se reparó el mismo
+                equipo)<input
+                  [(ngModel)]="page.replacementImei"
+                  [ngModelOptions]="{ standalone: true }"
+                  maxlength="15"
+              /></label>
+            }
+            @if (
+              page.module === "returns" &&
+              page.actionForm.value.status === "FINALIZED"
+            ) {
+              <label class="checkbox"
+                ><input type="checkbox" formControlName="restock" />Reponer como
+                disponible (unidad revisada)</label
+              >
+            }
+          </div>
+        } @else if (page.actionName === "permissions") {
+          @if (!page.permissionsLoaded) {
+            <p class="muted">Los permisos disponibles deben cargarse antes de confirmar.</p>
+          }
+          <div class="permission-grid">
+            @for (p of page.permissions; track p.id) {
+              <label
+                ><input
+                  type="checkbox"
+                  [checked]="page.selectedPermissions.includes(p.id)"
+                  (change)="page.togglePermission(p.id)"
+                />{{ p.code }}</label
+              >
+            }
+          </div>
+        } @else if (page.actionName === "delete" && page.isClassificationCatalog) {
+          <p class="form-help">
+            La eliminación es permanente y solo está disponible para registros
+            sin productos asociados.
+          </p>
+        } @else if (page.actionName === "delete") {
+          <p class="form-help">
+            El producto se retirará del catálogo activo. Su historial se
+            conserva y podrás consultarlo en «Eliminados / inactivos». Si tiene
+            stock o transferencias pendientes, el sistema impedirá eliminarlo.
+          </p>
+        } @else {
+          <p class="form-help">
+            Confirma esta acción. El inventario y el historial se actualizarán
+            cuando corresponda.
+          </p>
+        }
+      </div>
+      <div class="modal-footer">
+        <button class="secondary" (click)="page.actionRecord = null">
+          Volver
+        </button>
+        <button
+          class="primary"
+          [disabled]="!page.canConfirmAction"
+          (click)="page.confirmAction()"
+        >
+          {{
+            page.actionBusy
+              ? "Procesando…"
+              : page.actionName === "confirm"
+                ? page.actionLabel
+                : "Confirmar " + page.actionLabel.toLowerCase()
+          }}
+        </button>
+      </div>
+    </section>
+  </div>
+}

@@ -1,0 +1,29 @@
+:host {
+  display: block;
+}
+.store-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 245px;
+}
+.store-identity img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border: 1px solid #e3e8f1;
+  border-radius: 12px;
+  background: white;
+}
+.store-identity b {
+  color: #14243e;
+  font-size: 14px;
+}
+.store-identity small {
+  display: block;
+  margin-top: 5px;
+  color: #7b879c;
+}
+
+// Estilos exclusivos de la pantalla tiendas.
+// Tablas, formularios y botones compartidos: src/styles/_shared.scss.

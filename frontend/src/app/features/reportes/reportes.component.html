@@ -1,0 +1,117 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · ANÁLISIS</span>
+    <h1>Reportes</h1>
+    <p>Consulta, filtra y exporta la información de tu negocio.</p>
+  </div>
+</header>
+<div class="report-grid">
+  @for (r of availableReports; track r.id) {
+      <button
+        class="report-option"
+        [class.active]="type === r.id"
+        (click)="selectReport(r.id)"
+      >
+        <app-icon [name]="r.icon" /><b>{{ r.label }}</b>
+      </button>
+  }
+</div>
+@if (!type) {
+  <p class="state">Tu cuenta no tiene reportes disponibles.</p>
+} @else {
+<div class="card" style="margin-top: 24px">
+  @if (monthlyKardex) {
+    <p class="muted">
+      @if (auth.user()?.role === "GENERAL") {
+        Elige el mes. Con «Todas mis ubicaciones», el Excel incluye una hoja por tienda o almacén.
+      } @else {
+        Elige el mes para consultar el kardex de tu ubicación asignada.
+      }
+    </p>
+  }
+  <div class="toolbar">
+    @if (monthlyKardex) {
+      <input type="month" [(ngModel)]="month" aria-label="Mes del kardex" required />
+    } @else {
+      <input type="date" [(ngModel)]="from" aria-label="Desde" />
+      <input type="date" [(ngModel)]="to" aria-label="Hasta" />
+    }
+    <select [ngModel]="canChooseReportLocation ? locationId : auth.user()?.locationId"
+      (ngModelChange)="locationId = $event" aria-label="Tienda o almacén" [disabled]="!canChooseReportLocation">
+      @if (canChooseReportLocation) {
+        <option value="">Todas las ubicaciones disponibles</option>
+      }
+      @for (l of reportLocations; track l.id) {
+        <option [value]="l.id">{{ l.name }}</option>
+      }</select
+    ><select [(ngModel)]="productId" aria-label="Producto">
+      <option value="">Todos los productos</option>
+      @for (p of options.products || []; track p.id) {
+        <option [value]="p.id">{{ p.name }}</option>
+      }</select
+    ><select [(ngModel)]="categoryId" aria-label="Categoría">
+      <option value="">Todas las categorías</option>
+      @for (c of options.categories || []; track c.id) {
+        <option [value]="c.id">{{ c.name }}</option>
+      }</select
+    ><select [(ngModel)]="brandId" aria-label="Marca">
+      <option value="">Todas las marcas</option>
+      @for (b of options.brands || []; track b.id) {
+        <option [value]="b.id">{{ b.name }}</option>
+      }</select>
+    @if (!monthlyKardex && options.reportUsers?.length) {
+      <select [(ngModel)]="userId" aria-label="Usuario">
+        <option value="">Todos los usuarios</option>
+        @for (u of options.reportUsers || []; track u.id) {
+          <option [value]="u.id">{{ u.name }} {{ u.surname }}</option>
+        }
+      </select>
+    }
+    <button class="primary" (click)="load()" [disabled]="busy || !canConsult">
+      Consultar</button
+    ><button class="secondary" (click)="download('xlsx')" [disabled]="downloading || !canConsult">
+      <app-icon name="download" [size]="16" />Excel</button
+    ><button class="secondary" (click)="download('pdf')" [disabled]="downloading || !canConsult">
+      <app-icon name="download" [size]="16" />PDF
+    </button>
+  </div>
+  @if (busy) {
+    <p class="muted">Preparando reporte…</p>
+  }
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          @for (k of keys; track k) {
+            <th>{{ k }}</th>
+          }
+        </tr>
+      </thead>
+      <tbody>
+        @for (row of rows; track $index) {
+          <tr>
+            @for (k of keys; track k) {
+              <td>{{ row[k] }}</td>
+            }
+          </tr>
+        } @empty {
+          <tr>
+            <td class="empty-cell">
+              @if (monthlyKardex) {
+                @if (!month) {
+                  Selecciona un mes para consultar o descargar el kardex.
+                } @else if (!busy) {
+                  No hay celulares para el mes y los filtros seleccionados. Prueba otro mes o selecciona «Todas las marcas».
+                }
+              } @else {
+                No hay datos para el reporte seleccionado.
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="margin: 15px 0 0">{{ rows.length }} registros</p>
+</div>
+}

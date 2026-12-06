@@ -1,0 +1,415 @@
+<div class="modal-backdrop" (keydown.escape)="closed.emit()">
+  <section
+    appDialog
+    class="modal"
+    [class.product-editor]="module === 'products'"
+    [class.accessory-editor]="module === 'products' && !isCellphone"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="editor-title"
+  >
+    <div class="modal-header">
+      <div class="editor-heading">
+        @if (module === "products") {
+          <span class="editor-symbol"
+            ><app-icon
+              [name]="isCellphone ? 'smartphone' : 'package'"
+              [size]="34"
+          /></span>
+        }
+        <div>
+          <h2 id="editor-title">
+            {{ record ? "Editar" : "Registrar" }}
+            {{ module === "products" ? productTitle : config.singular }}
+          </h2>
+          @if (module === "products") {
+            <p class="editor-subtitle">
+              {{
+                isCellphone
+                  ? "Producto controlado por IMEI"
+                  : "Producto controlado por cantidad"
+              }}
+            </p>
+          }
+        </div>
+      </div>
+
+      <button class="icon-button" aria-label="Cerrar" (click)="closed.emit()">
+        <app-icon name="x" />
+      </button>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <div class="modal-body">
+        <div class="form-grid">
+          @for (f of fields; track f.key) {
+            @if (module === "products" && f.key === "image") {
+              <div class="image-field">
+                <span id="product-image-title">Imagen del producto</span>
+                @if (isCellphone) {
+                  <div class="phone-photo-panel" aria-live="polite">
+                    @if (phonePhoto; as photo) {
+                      @for (url of [photo]; track url) {
+                        <img
+                          class="image-preview"
+                          [src]="url"
+                          [alt]="phoneBrand + ' ' + selectedPhone?.model + ' · ' + selectedColor"
+                          (error)="phonePhotoFailed(url)"
+                        />
+                      }
+                      <small>{{ selectedColor }}</small>
+                    } @else {
+                      <app-icon name="smartphone" [size]="42" aria-hidden="true" />
+                      <small>
+                        @if (!selectedPhone) {
+                          Selecciona la marca y el modelo para ver su foto.
+                        } @else if (!selectedColor) {
+                          Selecciona el color para ver su foto.
+                        } @else {
+                          Foto no disponible para {{ selectedColor }}.
+                        }
+                      </small>
+                    }
+                  </div>
+                } @else {
+                  @let accessoryPreview = imagePreview;
+                  @let automaticPhoto = isAutomaticAccessoryPhoto;
+                  <div
+                    class="accessory-photo-panel"
+                    [class.dragging]="imageDragging"
+                    [attr.aria-busy]="imageLoading"
+                    (dragover)="imageOver($event)"
+                    (dragleave)="imageDragging = false"
+                    (drop)="imageDropped($event)"
+                  >
+                    @if (accessoryPreview; as photo) {
+                      @for (source of [photo]; track source) {
+                        <img
+                          [src]="source"
+                          alt="Vista previa del accesorio"
+                          class="image-preview"
+                          (error)="accessoryPhotoFailed(source)"
+                        />
+                      }
+                    } @else {
+                      <span class="accessory-photo-icon">
+                        <app-icon name="package" [size]="32" aria-hidden="true" />
+                      </span>
+                    }
+                    <small
+                      class="accessory-photo-status"
+                      [class.automatic-photo]="automaticPhoto && !imageLoading"
+                      aria-live="polite"
+                    >
+                      @if (imageLoading) {
+                        Preparando imagen…
+                      } @else if (automaticPhoto) {
+                        Foto automática
+                      } @else if (accessoryPreview) {
+                        Foto seleccionada
+                      } @else if (!accessoryPhotoReady) {
+                        Completa el nombre, la marca y la categoría para buscar una foto.
+                      } @else {
+                        No encontramos una foto automática para este accesorio.
+                      }
+                    </small>
+                  </div>
+                  @if (!automaticPhoto && accessoryPhotoReady) {
+                  <div class="accessory-photo-actions">
+                    <button
+                      type="button"
+                      class="secondary"
+                      (click)="imageInput.click()"
+                      [disabled]="imageLoading"
+                    >
+                      <app-icon name="image" [size]="16" aria-hidden="true" />
+                      {{ accessoryPreview ? "Cambiar foto" : "Subir foto" }}
+                    </button>
+                    @if (accessoryPreview && !automaticPhoto) {
+                      <button
+                        class="text-image-button"
+                        type="button"
+                        (click)="clearImage()"
+                        [disabled]="imageLoading"
+                      >
+                        Quitar foto
+                      </button>
+                    }
+                    <input
+                      #imageInput
+                      class="file-input"
+                      type="file"
+                      accept="image/jpeg,image/png,image/webp"
+                      aria-label="Seleccionar imagen del accesorio"
+                      (change)="imageChosen($event)"
+                    />
+                    <small>JPG, PNG o WebP · Hasta 5 MB</small>
+                  </div>
+                  }
+                }
+                @if (imageError) {
+                  <small class="field-error" role="alert">{{
+                    imageError
+                  }}</small>
+                }
+              </div>
+            } @else {
+              <label
+                [class.checkbox]="f.type === 'checkbox'"
+                [attr.data-field]="f.key"
+                ><span
+                  >{{ f.label }}
+                  @if (f.required) {
+                    <span class="required-mark"> *</span>
+                  }
+                </span>
+                <div
+                  class="field-control"
+                  [class.has-icon]="
+                    module === 'products' &&
+                    fieldIcon(f.key) &&
+                    f.type !== 'checkbox'
+                  "
+                >
+                  @if (
+                    module === "products" &&
+                    fieldIcon(f.key) &&
+                    f.type !== "checkbox"
+                  ) {
+                    <app-icon
+                      class="field-icon"
+                      [name]="fieldIcon(f.key)"
+                      [size]="18"
+                    />
+                  }
+
+                  @if (
+                    module === "products" &&
+                    isCellphone &&
+                    ["initialImei", "initialImei2"].includes(f.key)
+                  ) {
+                    <input
+                      type="text"
+                      [formControlName]="f.key"
+                      inputmode="numeric"
+                      maxlength="15"
+                      autocomplete="off"
+                      placeholder="Escribe o escanea los 15 dígitos"
+                      (keydown.enter)="scanEnter($event, f.key)"
+                    />
+                  } @else if (
+                    module === "products" &&
+                    isCellphone &&
+                    ["model", "storage", "color"].includes(f.key)
+                  ) {
+                    @if (f.key === "model") {
+                      <input #modelInput role="combobox" aria-label="Modelo" aria-autocomplete="list"
+                        aria-required="true" [attr.aria-expanded]="modelListOpen"
+                        [attr.aria-controls]="modelListOpen ? 'phone-models' : null"
+                        [attr.aria-activedescendant]="modelListOpen && activeSuggestion >= 0 ? 'model-option-' + activeSuggestion : null"
+                        [disabled]="!phoneBrand" [value]="modelQuery" autocomplete="off"
+                        [placeholder]="phoneBrand ? 'Busca un modelo de ' + phoneBrand : 'Primero selecciona la marca'"
+                        (focus)="modelListOpen = true" (click)="modelListOpen = true"
+                        (input)="searchModel(modelInput.value)" (blur)="finishModelSearch()" (keydown)="modelKey($event)" />
+                      @if (modelListOpen) {
+                        <ul id="phone-models" class="model-suggestions" role="listbox" aria-label="Modelos disponibles">
+                          @for (phone of modelSuggestions; track phone.model; let i = $index) {
+                            <li role="option" [id]="'model-option-' + i" [attr.aria-selected]="i === activeSuggestion"
+                                (mousedown)="$event.preventDefault()" (click)="$event.preventDefault(); chooseModel(phone.model)">
+                              {{ phone.model }}
+                            </li>
+                          } @empty { <li role="presentation" class="empty-result">Sin coincidencias para {{ phoneBrand }}.</li> }
+                        </ul>
+                      }
+                    } @else if (f.key === "storage") {
+                      <select [ngModel]="memorySelection" [ngModelOptions]="{standalone: true}"
+                        [disabled]="!selectedPhone" aria-required="true"
+                        (ngModelChange)="chooseMemory($event)">
+                        <option value="">{{ selectedPhone ? 'Seleccionar' : 'Primero selecciona el modelo' }}</option>
+                        @for (memory of memoryChoices; track memoryKey(memory)) {
+                          <option [value]="memoryKey(memory)">{{ memoryLabel(memory) }}</option>
+                        }
+                      </select>
+                      @if (selectedPhone && !memoryChoices.length) {
+                        <small>Sin combinaciones registradas para este modelo.</small>
+                      }
+                    } @else {
+                      <select [formControlName]="f.key" [attr.disabled]="selectedPhone ? null : ''">
+                        <option value="">{{ selectedPhone ? 'Seleccionar' : 'Primero selecciona el modelo' }}</option>
+                        @for (value of choices(f.key); track value) { <option [value]="value">{{ value }}</option> }
+                      </select>
+                      @if (selectedPhone && !choices(f.key).length) {
+                        <small>Sin opciones registradas para este modelo.</small>
+                      }
+                    }
+                  } @else if (module === "products" && !isCellphone && f.key === "name") {
+                    @let matches = accessorySuggestions;
+                    <input
+                      type="text"
+                      formControlName="name"
+                      role="combobox"
+                      aria-autocomplete="list"
+                      aria-required="true"
+                      autocomplete="off"
+                      maxlength="160"
+                      [placeholder]="placeholder('name')"
+                      [attr.aria-expanded]="accessoryListOpen && matches.length > 0"
+                      [attr.aria-controls]="accessoryListOpen && matches.length ? 'accessory-names' : null"
+                      [attr.aria-activedescendant]="accessoryListOpen && activeSuggestion >= 0 ? 'accessory-option-' + activeSuggestion : null"
+                      (focus)="openAccessorySearch()"
+                      (input)="openAccessorySearch()"
+                      (blur)="finishAccessorySearch()"
+                      (keydown)="accessoryKey($event)"
+                    />
+                    @if (accessoryListOpen && matches.length) {
+                      <ul id="accessory-names" class="model-suggestions" role="listbox" aria-label="Accesorios sugeridos">
+                        @for (accessory of matches; track accessory.key; let i = $index) {
+                          <li
+                            role="option"
+                            [id]="'accessory-option-' + i"
+                            [attr.aria-selected]="i === activeSuggestion"
+                            (mousedown)="$event.preventDefault()"
+                            (click)="$event.preventDefault(); chooseAccessory(accessory)"
+                          >
+                            {{ accessory.name }}
+                            <small class="accessory-suggestion-info">
+                              {{ accessory.brand }} · {{ accessory.category }}{{ accessory.color ? ' · ' + accessory.color : '' }}
+                            </small>
+                          </li>
+                        }
+                      </ul>
+                    }
+                  } @else if (f.type === "select") {
+                    <select [formControlName]="f.key">
+                      <option value="">Seleccionar</option>
+
+                      @for (o of options[f.lookup || ""] || []; track o.id) {
+                        <option [value]="o.id">
+                          {{ o.name
+                          }}{{
+                            f.key === "initialLocationId"
+                              ? o.kind === "STORE"
+                                ? " · Tienda"
+                                : " · Bodega"
+                              : ""
+                          }}
+                        </option>
+                      }
+                    </select>
+                  } @else if (f.type === "textarea") {
+                    <textarea
+                      [formControlName]="f.key"
+                      rows="3"
+                      maxlength="500"
+                      [placeholder]="placeholder(f.key)"
+                    ></textarea>
+                    @if (module === "products") {
+                      <small class="description-count"
+                        >{{ form.get(f.key)?.value?.length || 0 }}/500</small
+                      >
+                    }
+                  } @else if (f.type === "checkbox") {
+                    <input type="checkbox" [formControlName]="f.key" />
+                  } @else if (f.type === "number") {
+                    <input
+                      type="number"
+                      [formControlName]="f.key"
+                      [placeholder]="placeholder(f.key)"
+                      [attr.min]="f.min ?? 0"
+                      [attr.max]="f.max ?? null"
+                      [attr.step]="f.key.includes('Price') ? '0.01' : '1'"
+                    />
+                  } @else {
+                    <input
+                      [type]="f.type || 'text'"
+                      [formControlName]="f.key"
+                      [placeholder]="placeholder(f.key)"
+                      [attr.maxlength]="f.type === 'password' ? 128 : 500"
+                      [attr.autocomplete]="
+                        f.type === 'password' ? 'new-password' : null
+                      "
+                    />
+                  }
+                </div>
+
+                @if (
+                  (form.controls[f.key]?.touched && form.controls[f.key]?.invalid) ||
+                  (f.key === "storage" && form.get("ram")?.touched && form.get("ram")?.invalid)
+                ) {
+                  <small class="field-error">{{
+                    isCellphone && module === 'products' && f.key === 'storage'
+                      ? "Selecciona la combinación de RAM y almacenamiento."
+                      : isCellphone && module === 'products' && f.key === 'model'
+                      ? "Selecciona un modelo de la lista."
+                      : f.pattern
+                      ? "Formato inválido. Revise la cantidad de dígitos."
+                      : f.type === "email"
+                        ? "Ingrese un correo válido."
+                        : "Complete este campo con un valor válido."
+                  }}</small>
+                }
+              </label>
+            }
+          }
+        </div>
+        @if (module === "products" && !record) {
+          <div class="product-notice">
+            <span class="notice-symbol"
+              ><app-icon
+                [name]="isCellphone ? 'barcode' : 'package'"
+                [size]="30"
+            /></span>
+            <div>
+              <b>{{
+                isCellphone ? "Cantidad a ingresar: 1 celular" : "Control por cantidad"
+              }}</b>
+              <p>
+                {{
+                  isCellphone
+                    ? "IMEI 1 obligatorio. IMEI 2 opcional para el mismo equipo."
+                    : "El stock inicial se registra en el almacén seleccionado."
+                }}
+              </p>
+            </div>
+            <span class="notice-detail"
+              ><app-icon name="info" [size]="18" />{{
+                isCellphone
+                  ? "Escribe o usa un lector USB/Bluetooth en el campo IMEI. Enter pasa al siguiente campo sin guardar."
+                  : "Cada entrada y salida actualiza las unidades disponibles."
+              }}</span
+            >
+          </div>
+        }
+
+        @if (module === "users") {
+          <p class="form-help">
+            Los vendedores y encargados necesitan una tienda; el administrador
+            de almacén necesita el almacén central. Al editar, una contraseña
+            vacía conserva la actual.
+          </p>
+        }
+      </div>
+
+      <div class="modal-footer">
+        <button class="secondary" type="button" (click)="closed.emit()">
+          Cancelar</button
+        ><button
+          class="primary"
+          [disabled]="busy || imageLoading"
+          type="submit"
+        >
+          @if (module === "products") {
+            <app-icon name="save" [size]="18" />
+          }
+          {{
+            busy
+              ? "Guardando…"
+              : module === "products"
+                ? "Guardar " + productTitle
+                : "Guardar cambios"
+          }}
+        </button>
+      </div>
+    </form>
+  </section>
+</div>

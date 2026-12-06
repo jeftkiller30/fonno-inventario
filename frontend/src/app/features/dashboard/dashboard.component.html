@@ -1,0 +1,193 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">RESUMEN DE INVENTARIO</span>
+    <h1>¡Bienvenido, {{ auth.user()?.name }}!</h1>
+    <p>Así va el inventario de FONNO Importaciones hoy.</p>
+  </div>
+  <div class="date-card">
+    <app-icon name="calendar-days" [size]="24" />
+    <div>
+      <b>{{ today | date: "EEEE, d MMMM y" : "" : "es-PE" }}</b
+      ><span>Huamanga, Ayacucho</span>
+    </div>
+  </div>
+</header>
+@if (error) {
+  <div class="state error-text">
+    {{ error }} <button (click)="load()">Reintentar</button>
+  </div>
+}
+@if (!data && !error) {
+  <div class="state">Cargando información del inventario…</div>
+}
+@if (data) {
+  <div class="kpi-grid">
+    @for (k of kpis; track k.key) {
+      <article class="kpi" [class]="'kpi ' + k.color">
+        <div class="kpi-icon"><app-icon [name]="k.icon" [size]="28" /></div>
+        <div>
+          <span>{{ k.title }}</span
+          ><strong>{{ data[k.key] }}</strong
+          ><small
+            ><app-icon name="trending-up" [size]="15" />{{ k.detail }}</small
+          >
+        </div>
+      </article>
+    }
+  </div>
+  <div class="dashboard-grid">
+    <article class="card">
+      <div class="card-title">
+        <h2>Stock por ubicación</h2>
+        <span class="chip">Disponible</span>
+      </div>
+      <app-chart
+        [data]="data.stockByLocation"
+        [hideXLabels]="true"
+        [animate]="false"
+        label="Unidades disponibles"
+      />
+      <div
+        class="location-brands"
+        [style.--locations]="data.stockByLocation.length"
+      >
+        @for (location of data.stockByLocation; track location.label) {
+          <div class="location-brand">
+            @if (brand(location.label).logo) {
+              <img
+                [src]="brand(location.label).logo"
+                [alt]="'Logo de ' + brand(location.label).name"
+                width="46"
+                height="46"
+              />
+            } @else {
+              <span class="warehouse-brand"
+                ><app-icon name="warehouse" [size]="25"
+              /></span>
+            }
+            <b>{{ brand(location.label).name }}</b>
+          </div>
+        }
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-title"><h2>Stock por categoría</h2></div>
+      <app-chart
+        [data]="data.stockByCategory"
+        type="doughnut"
+        label="Unidades"
+      />
+    </article>
+    <article class="card">
+      <div class="card-title">
+        <h2>Alertas de stock</h2>
+        @if (auth.can("inventory:read")) {
+          <a routerLink="/inventory">Ver inventario <app-icon name="arrow-up-right" [size]="16" /></a>
+        }
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Producto / ubicación</th>
+              <th>Actual</th>
+              <th>Mínimo</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (s of data.lowStock; track s.id) {
+              <tr>
+                <td>
+                  <b>{{ s.product.name }}</b
+                  ><small>{{ s.location.name }}</small>
+                </td>
+                <td class="danger">{{ s.available }}</td>
+                <td>{{ s.minStock ?? s.product.minStock }}</td>
+                <td><span class="badge red">Stock bajo</span></td>
+              </tr>
+            } @empty {
+              <tr>
+                <td colspan="4" class="empty-cell">
+                  El stock está dentro de los niveles mínimos.
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-title">
+        <h2>Últimas actividades</h2>
+        @if (auth.can("audit:read")) {
+          <a routerLink="/audit"
+            >Ver todas <app-icon name="arrow-up-right" [size]="16"
+          /></a>
+        }
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Usuario</th>
+              <th>Actividad</th>
+              <th>Fecha y hora</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (a of data.activities; track a.id) {
+              <tr>
+                <td>
+                  <span class="mini-avatar">{{
+                    a.user?.name?.charAt(0) || "S"
+                  }}</span
+                  >{{ a.user?.name || "Sistema" }}
+                </td>
+                <td>
+                  {{ activity(a.action) }}<small>{{ a.module }}</small>
+                </td>
+                <td class="nowrap">
+                  {{ a.createdAt | date: "dd/MM/yy HH:mm" }}
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-title">
+        <h2>Últimos movimientos</h2>
+        @if (auth.can("inventory:read")) {
+          <a routerLink="/movements">Ver Kardex</a>
+        }
+      </div>
+      @for (m of data.movements; track m.id) {
+        <div class="rank-row">
+          <app-icon name="arrow-left-right" />
+          <div>
+            <b>{{ m.product.name }}</b
+            ><small>{{ m.location.name }} · {{ m.reference }}</small>
+          </div>
+          <span class="movement-quantity"
+            >{{ m.quantity > 0 ? "+" : "" }}{{ m.quantity }}</span
+          >
+        </div>
+      }
+    </article>
+    <article class="card">
+      <div class="card-title"><h2>Accesos rápidos</h2></div>
+      <div class="quick-grid">
+        @for (a of quick; track a.path) {
+          @if (auth.can(a.permission)) {
+            <a [routerLink]="a.path"
+              ><app-icon [name]="a.icon" /><b>{{ a.label }}</b
+              ><app-icon name="arrow-right" [size]="16"
+            /></a>
+          }
+        }
+      </div>
+    </article>
+  </div>
+}

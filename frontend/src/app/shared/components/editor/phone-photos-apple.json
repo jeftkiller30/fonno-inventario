@@ -1,0 +1,662 @@
+{
+  "iPhone 11": {
+    "Morado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_purple__dncianr6j2uu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_green__c1vgig828paq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Amarillo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_yellow__dnty92kzldg2_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_black__luskajpcyaaa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_white__c1bigtkwcsq6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_red__b22porlgz2qa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 11 Pro": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_silver__ckxa8mvp0ej6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Gris espacial": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_spacegrey__5tufecsmnjmq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_gold__c24q20hey2i6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_midnightgreen__ghme5a7mxnqm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 11 Pro Max": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_max_silver__gex9b2t8hx2e_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Gris espacial": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_max_spacegrey__dut95hfk3j42_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_max_gold__fw9uqr5wdqa2_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone11_pro_max_midnightgreen__dhu7a2mzfpoy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 12": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_black__gj93q2eeofma_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_white__bkv9u0pios6a_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_red__3fpikxvolteu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_green__cua80qomesgi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_blue__ffk87fz4nuqi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_purple__dgt75n0isaeu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 12 mini": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_black__f27jirmfeomu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_white__fhgs1mo2zgmm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_red__er2imbeznvgy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_green__3ndpo9itp42u_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_blue__iyr1fvvjraai_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_mini_purple__gm5blksev6ai_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 12 Pro": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_silver__fdy4rgvkd26a_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Grafito": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_graphite__exopjoz6u2ye_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_gold__b8fkcnuqh8vm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul pacífico": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_pacific_blue__gniw0xbrh7ue_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 12 Pro Max": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_max_silver__1mkvn3uvleqi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Grafito": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_max_graphite__b6j4sfia3yaa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_max_gold__bknb963nzyqa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul pacífico": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone12_pro_max_pacific_blue__i251ea884ei6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 13": {
+    "Medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_midnight__dc2w8cyhc9iu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_starlight__135hisvufoim_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_blue__dn52e83eu5yu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pink__e3vv1er86eqa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rojo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_product_red__gmrn6xy6l4ya_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_green__e9rhd84kj3yq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 13 mini": {
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_product_red__c0x8iraijcmu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_starlight__mg21bdoe6f62_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_midnight__e8z05098gnma_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_blue__e1ohuf2klquu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_pink__blln0h9o7f0i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_mini_green__eaa4pvqtsbiq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 13 Pro": {
+    "Grafito": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_graphite__1v1ipyvu1eae_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_gold__ea2j8y7hska6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_silver__dzq8ol0di7ee_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul Sierra": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_sierra_blue__q5g805k09uym_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde alpino": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_alpine_green__d3ggyu8riw66_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 13 Pro Max": {
+    "Grafito": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_graphite__e0rjnrin6ncm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_gold__dpkma79ndo8y_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_silver__dbfz7im067e6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul Sierra": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_sierra_blue__ccdnnwrapdau_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde alpino": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone13_pro_max_alpine_green__erdqy93lc18i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 14": {
+    "Azul medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_midnight__bvwj36frtody_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_starlight__f6rbukewn0mu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_red__bu1vzrxdbf7m_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_blue__c9pjeddi2qye_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_purple__cjajxy1iclg2_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Amarillo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_yellow__fvyq7k2nn4ya_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 14 Plus": {
+    "Azul medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_midnight__c9kmil1aq0ae_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_starlight__f49kqx4mhlea_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_red__zu2trl902due_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_blue__ct1alvw58q82_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_purple__ebfjg5vvyu0y_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Amarillo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_plus_yellow__cijyg33497rm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 14 Pro": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_silver__knexgp9cr5m6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_gold__cqyq3tm1zuxe_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Negro espacial": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_space_black__dym2kqku7n6u_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado oscuro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_deep_purple__p5fjz0npooiq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 14 Pro Max": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_max_silver__esuba240yvqu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_max_gold__ssb2j2q92mi6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Negro espacial": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_max_space_black__dve23pjslceq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Morado oscuro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone14_pro_max_deep_purple__r2k8f3zaymi6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 15": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_black__eer8kwdkdjyq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_blue__cq4qefddyl8i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_green__f6r83449uoyi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Amarillo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_yellow__bqka09cyvqia_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pink__d2gop48s2aye_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 15 Plus": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_plus_black__chh9za6pd2vm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_plus_blue__9fcof0t4lk2i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_plus_green__c2dkb4wvkgae_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Amarillo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_plus_yellow__bqpclyoi3muu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_plus_pink__fai0b9il6cq6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 15 Pro": {
+    "Titanio negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_black_titanium__etz96gq8ruoi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_white_titanium__gnb53137x2um_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_blue_titanium__bima7n6vpb0i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio natural": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_natural_titanium__scqfo7q20n2i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 15 Pro Max": {
+    "Titanio negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_black_titanium__djidfm1dcmie_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_white_titanium__citdiqo2e0gi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio azul": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_blue_titanium__c8xeminnbm82_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio natural": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone15_pro_max_natural_titanium__byvhspupwiuq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 16": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_black__bedc0hlw316q_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_white__dcn5vobxo7ki_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pink__fzr1z22a7m2q_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde azulado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_teal__fkzqehm57iai_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Ultramarino": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_ultramarine__sr260qois4am_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 16 Plus": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_black__fzb15ieuikey_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_white__rqden70u9uqi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_pink__egpda1o8qu82_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Verde azulado": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_teal__fd5m157o5h6y_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Ultramarino": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_plus_ultramarine__fedlzqf2pmqi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 16 Pro": {
+    "Titanio negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_black_titanium__c7t71uah5qky_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_white_titanium__mjfjda73w72q_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio natural": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_natural_titanium__b58sfb3hvv36_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio del desierto": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_desert_titanium__ftixjyyve6qi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 16 Pro Max": {
+    "Titanio negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_black_titanium__evlilxt8g2mq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_white_titanium__nrwzujp5v762_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio natural": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_natural_titanium__finz5cbww0mm_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Titanio del desierto": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16_pro_max_desert_titanium__f8058hcu01ua_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 16e": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16e_black__folwa2rvc3ma_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone16e_white__qfwztyphaj2u_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 17": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_black__epmfmcpap0sy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_white__cddjqf5mzlaq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul neblina": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_mist_blue__fjf0c9euujee_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Salvia": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_sage__edsxj53vsn0i_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Lavanda": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_lavender__etuerbkei0ya_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 17 Pro": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_silver__c7bbt5uwieye_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Naranja cósmico": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_cosmic_orange__dm1qripnvq82_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul profundo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_deep_blue__dz8sfcp4h742_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 17 Pro Max": {
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_max_silver__dtw5i9e8osmu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Naranja cósmico": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul profundo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17_pro_max_deep_blue__frgcd836v866_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 17e": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17e_black__f8ox5biet3au_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17e_white__dznzme1jxvki_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Rosa pálido": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone17e_pink__bj426l1s94gi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 18 Pro": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_black__f7t3q1k8wfiq_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_silver__w26x0ab2ln6a_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Glaciar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_glacier__f830jkql73iy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Burdeos": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_burgundy__mdv9ns7r6oa6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone 18 Pro Max": {
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_max_black__s6eln189sr2u_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Plata": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_max_silver__bkvexz4dqd36_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Glaciar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_max_glacier__f6f28qwmryuu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Burdeos": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_18_pro_max_burgundy__dcz67l4005oy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone Air": {
+    "Negro espacial": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_air_space_black__erjeo9fa6oa6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco nube": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_air_cloud_white__fay39sc7sru6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Oro claro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_air_light_gold__c1s3ly3yjuc2_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul cielo": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_air_sky_blue__kvm15b10x6qa_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone Duo": {
+    "Cielo nocturno": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_duo_night_sky__l4khpo7rqpeu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphone_duo_star_white__f2s3n9ds95ay_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone SE (2.ª generación)": {
+    "Blanco": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_2nd_gen_white__ez0kw0j3osq6_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Negro": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_2nd_gen_black__d4pi98rfqt0m_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_2nd_gen_red__csxc5y9k18sy_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  },
+  "iPhone SE (3.ª generación)": {
+    "(PRODUCT)RED": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_3rd_gen_red__do7m5pqh39ci_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Blanco estelar": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_3rd_gen_starlight__f3ys7aooaiqi_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    },
+    "Azul medianoche": {
+      "image": "https://www.apple.com/v/iphone/compare/an/images/overview/compare_iphoneSE_3rd_gen_midnight__c57d9v9oipyu_large.jpg",
+      "source": "https://www.apple.com/iphone/compare/"
+    }
+  }
+}

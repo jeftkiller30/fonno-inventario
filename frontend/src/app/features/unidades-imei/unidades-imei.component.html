@@ -1,0 +1,176 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>IMEI y unidades</h1>
+    <p>Trazabilidad individual de los celulares.</p>
+  </div>
+  @if (canCreate) {
+    <button class="primary" (click)="newRecord()">
+      <app-icon name="plus" [size]="18" />Registrar {{ config.singular }}
+    </button>
+  }
+</header>
+@if (groupedNav.length) {
+  <nav class="subnav" aria-label="Secciones relacionadas">
+    @for (n of groupedNav; track n[0]) {
+      <a [routerLink]="'/' + n[0]" routerLinkActive="active">{{ n[1] }}</a>
+    }
+  </nav>
+}
+<div class="toolbar">
+  <form class="search-input" (ngSubmit)="filter()">
+    <input
+      [(ngModel)]="search"
+      name="search"
+      placeholder="Buscar y presionar Enter…"
+      aria-label="Buscar registros"
+    />
+  </form>
+  <select
+    [(ngModel)]="locationId"
+    (change)="filter()"
+    aria-label="Filtrar ubicación"
+  >
+    <option value="">Todas mis ubicaciones</option>
+    @for (l of locationOptions; track l.id) {
+      <option [value]="l.id">{{ l.name }}</option>
+    }
+  </select>
+  <select
+    [(ngModel)]="categoryId"
+    (change)="filter()"
+    aria-label="Filtrar categoría"
+  >
+    <option value="">Todas las categorías</option>
+    @for (c of options.categories; track c.id) {
+      <option [value]="c.id">{{ c.name }}</option>
+    }</select
+  ><select [(ngModel)]="brandId" (change)="filter()" aria-label="Filtrar marca">
+    <option value="">Todas las marcas</option>
+    @for (b of options.brands; track b.id) {
+      <option [value]="b.id">{{ b.name }}</option>
+    }
+  </select>
+  @if (statuses.length) {
+    <select
+      [(ngModel)]="status"
+      (change)="filter()"
+      aria-label="Filtrar estado"
+    >
+      <option value="">Todos los estados</option>
+      @for (s of statuses; track s) {
+        <option [value]="s">{{ labels[s] || s }}</option>
+      }
+    </select>
+  }
+
+  <button
+    class="secondary"
+    (click)="order = order === 'desc' ? 'asc' : 'desc'; load()"
+    aria-label="Invertir orden"
+  >
+    <app-icon name="arrow-down-up" [size]="16" />{{
+      order === "desc" ? "Más recientes" : "Más antiguos"
+    }}</button
+  ><button class="icon-button" (click)="load()" aria-label="Actualizar">
+    <app-icon name="refresh-cw" [size]="18" />
+  </button>
+</div>
+@if (error) {
+  <div class="state error-text">
+    {{ error }} <button class="secondary" (click)="load()">Reintentar</button>
+  </div>
+}
+<div class="card list-card" [attr.aria-busy]="loading">
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>IMEI 1</th>
+          <th>IMEI 2</th>
+          <th>Producto</th>
+          <th>Serie</th>
+          <th>Ubicación</th>
+          <th>Estado</th>
+          <th>Ingreso</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of rows; track r.id) {
+          <tr>
+            <td>{{ r.imei ?? "—" }}</td>
+            <td>{{ r.imei2 || "—" }}</td>
+            <td>{{ r.product?.name ?? "—" }}</td>
+            <td>{{ r.serial ?? "—" }}</td>
+            <td>{{ r.location?.name ?? "—" }}</td>
+            <td><app-status [value]="r.status" /></td>
+            <td>
+              {{ r.createdAt ? (r.createdAt | date: "dd/MM/yyyy HH:mm") : "—" }}
+            </td>
+            <td>
+              <div class="row-actions">
+                <button
+                  class="icon-button"
+                  title="Ver detalle"
+                  aria-label="Ver detalle"
+                  (click)="view(r)"
+                >
+                  <app-icon name="eye" [size]="17" />
+                </button>
+                @if (config.fields && writable) {
+                  <button
+                    class="icon-button"
+                    title="Editar"
+                    aria-label="Editar"
+                    (click)="edit(r)"
+                  >
+                    <app-icon name="pencil" [size]="16" />
+                  </button>
+                }
+                @for (a of actions(r); track a.name) {
+                  <button
+                    class="secondary"
+                    (click)="action(r, a.name, a.label)"
+                  >
+                    {{ a.label }}
+                  </button>
+                }
+              </div>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="8" class="empty-cell">
+              {{
+                loading
+                  ? "Cargando registros…"
+                  : "No hay registros que coincidan con los filtros."
+              }}
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+  <div class="pagination">
+    <span>{{ total }} registros · Página {{ page }} de {{ pages }}</span>
+    <div>
+      <button
+        class="secondary"
+        [disabled]="page === 1 || loading"
+        (click)="changePage(page - 1)"
+      >
+        Anterior</button
+      ><button
+        class="secondary"
+        [disabled]="page >= pages || loading"
+        (click)="changePage(page + 1)"
+      >
+        Siguiente
+      </button>
+    </div>
+  </div>
+</div>
+
+<app-dialogos-registro [page]="this" />

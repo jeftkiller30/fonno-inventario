@@ -1,0 +1,313 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>Productos</h1>
+    <p>Tu catálogo de celulares y accesorios, siempre actualizado.</p>
+  </div>
+  @if (writable) {
+    <button type="button" class="secondary" (click)="importOpen = true">
+      <app-icon name="upload" [size]="18" />Importar desde Excel
+    </button>
+  }
+</header>
+@if (canCreate) {
+  <div class="registration-options">
+    <button class="registration-card cellphone" (click)="register('cellphone')">
+      <img
+        class="registration-art"
+        src="assets/products/registro-celular.png"
+        alt=""
+        width="160"
+        height="140"
+        decoding="async"
+      />
+      <span class="registration-copy"
+        ><b>Registrar celular</b><small>Control por IMEI</small></span
+      >
+      <span class="registration-arrow"
+        ><app-icon name="arrow-right" [size]="26"
+      /></span>
+    </button>
+    <button class="registration-card accessory" (click)="register('accessory')">
+      <img
+        class="registration-art"
+        src="assets/products/registro-accesorio.png"
+        alt=""
+        width="160"
+        height="140"
+        decoding="async"
+      />
+      <span class="registration-copy"
+        ><b>Registrar accesorio</b><small>Control por cantidad</small></span
+      >
+      <span class="registration-arrow"
+        ><app-icon name="arrow-right" [size]="26"
+      /></span>
+    </button>
+  </div>
+}
+@if (groupedNav.length) {
+  <nav class="subnav" aria-label="Secciones relacionadas">
+    @for (n of groupedNav; track n[0]) {
+      @if (auth.can((n[0] === "movements" ? "inventory" : n[0]) + ":read")) {
+        <a [routerLink]="'/' + n[0]" routerLinkActive="active">{{ n[1] }}</a>
+      }
+    }
+  </nav>
+}
+<div class="toolbar">
+  <form class="search-input" (ngSubmit)="filter()">
+    <input
+      [(ngModel)]="search"
+      name="search"
+      placeholder="Buscar y presionar Enter…"
+      aria-label="Buscar registros"
+    />
+  </form>
+
+  <select
+    [(ngModel)]="categoryId"
+    (change)="filter()"
+    aria-label="Filtrar categoría"
+  >
+    <option value="">Todas las categorías</option>
+    @for (c of options.categories; track c.id) {
+      <option [value]="c.id">{{ c.name }}</option>
+    }</select
+  ><select [(ngModel)]="brandId" (change)="filter()" aria-label="Filtrar marca">
+    <option value="">Todas las marcas</option>
+    @for (b of options.brands; track b.id) {
+      <option [value]="b.id">{{ b.name }}</option>
+    }
+  </select>
+  @if (statuses.length) {
+    <select
+      [(ngModel)]="status"
+      (change)="filter()"
+      aria-label="Filtrar estado"
+    >
+      <option value="">Activos</option>
+      <option value="false">Eliminados / inactivos</option>
+    </select>
+  }
+
+  <button
+    class="secondary"
+    (click)="order = order === 'desc' ? 'asc' : 'desc'; load()"
+    aria-label="Invertir orden"
+  >
+    <app-icon name="arrow-down-up" [size]="16" />{{
+      order === "desc" ? "Más recientes" : "Más antiguos"
+    }}</button
+  ><button class="icon-button" (click)="load()" aria-label="Actualizar">
+    <app-icon name="refresh-cw" [size]="18" />
+  </button>
+</div>
+@if (error) {
+  <div class="state error-text">
+    {{ error }} <button class="secondary" (click)="load()">Reintentar</button>
+  </div>
+}
+<div class="card list-card" [attr.aria-busy]="loading">
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Código</th>
+          <th>Producto</th>
+          <th>Tipo</th>
+          <th>Color</th>
+          <th>RAM y almacenamiento</th>
+          <th>Marca</th>
+          <th>Categoría</th>
+          <th>Mínimo</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of rows; track r.id) {
+          <tr>
+            <td>{{ r.code ?? "—" }}</td>
+            <td>
+              <div class="product-cell">
+                @if (photo(r); as source) {
+                  <img
+                    class="product-photo"
+                    [src]="source"
+                    [alt]="r.name"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    (error)="photoFailed(source)"
+                  />
+                } @else {
+                  <span class="product-photo no-photo"
+                    ><app-icon name="image" [size]="22" /><small
+                      >Sin foto</small
+                    ></span
+                  >
+                }
+                <span>{{ r.name ?? "—" }}</span>
+              </div>
+            </td>
+            <td>{{ r.serialized ? "Celular" : "Accesorio" }}</td>
+            <td>{{ r.color || "—" }}</td>
+            <td>{{ memoryLabel(r) }}</td>
+            <td>{{ r.brand?.name ?? "—" }}</td>
+            <td>{{ r.category?.name ?? "—" }}</td>
+            <td>{{ r.minStock ?? "—" }}</td>
+            <td><app-status [value]="r.active" /></td>
+            <td>
+              <div class="row-actions">
+                <button
+                  class="icon-button"
+                  title="Ver detalle"
+                  aria-label="Ver detalle"
+                  (click)="view(r)"
+                >
+                  <app-icon name="eye" [size]="17" />
+                </button>
+                @if (config.fields && writable) {
+                  <button
+                    class="icon-button"
+                    title="Editar"
+                    aria-label="Editar"
+                    (click)="edit(r)"
+                  >
+                    <app-icon name="pencil" [size]="16" />
+                  </button>
+                }
+                @for (a of actions(r); track a.name) {
+                  <button
+                    class="secondary"
+                    (click)="action(r, a.name, a.label)"
+                  >
+                    {{ a.label }}
+                  </button>
+                }
+                @if (writable && r.active) {
+                  <button
+                    class="icon-button delete-product"
+                    title="Eliminar producto"
+                    aria-label="Eliminar producto"
+                    (click)="action(r, 'delete', 'Eliminar')"
+                  >
+                    <app-icon name="trash-2" [size]="17" />
+                  </button>
+                }
+              </div>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="10" class="empty-cell">
+              {{
+                loading
+                  ? "Cargando registros…"
+                  : "No hay registros que coincidan con los filtros."
+              }}
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+  <div class="pagination">
+    <span>{{ total }} registros · Página {{ page }} de {{ pages }}</span>
+    <div>
+      <button
+        class="secondary"
+        [disabled]="page === 1 || loading"
+        (click)="changePage(page - 1)"
+      >
+        Anterior</button
+      ><button
+        class="secondary"
+        [disabled]="page >= pages || loading"
+        (click)="changePage(page + 1)"
+      >
+        Siguiente
+      </button>
+    </div>
+  </div>
+</div>
+
+<app-dialogos-registro [page]="this" />
+
+@if (importOpen) {
+  <div class="modal-backdrop" (keydown.escape)="closeImport()">
+    <section
+      appDialog
+      class="modal import-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="product-import-title"
+    >
+      <header class="modal-header">
+        <h2 id="product-import-title">Importar productos desde Excel</h2>
+        <button
+          type="button"
+          class="icon-button"
+          aria-label="Cerrar"
+          [disabled]="importingExcel"
+          (click)="closeImport()"
+        >
+          <app-icon name="x" />
+        </button>
+      </header>
+      <form (ngSubmit)="importExcel()" [attr.aria-busy]="importingExcel">
+        <div class="modal-body import-body">
+          <p>
+            Usa la plantilla para registrar celulares y accesorios nuevos.
+            Escribe los códigos e IMEI como texto para conservar los ceros
+            iniciales.
+          </p>
+          <button
+            type="button"
+            class="secondary"
+            [disabled]="downloadingTemplate || importingExcel"
+            (click)="downloadImportTemplate()"
+          >
+            <app-icon name="download" [size]="16" />
+            {{ downloadingTemplate ? "Descargando…" : "Descargar plantilla" }}
+          </button>
+          <label class="import-file">
+            <span>Archivo Excel</span>
+            <input
+              type="file"
+              accept=".xlsx"
+              [disabled]="importingExcel"
+              aria-describedby="product-import-help"
+              (change)="selectImportFile($event)"
+            />
+            <small id="product-import-help"
+              >.xlsx · Hasta 1 MB y 500 productos</small
+            >
+          </label>
+          @if (importError) {
+            <p class="error-text" role="alert">{{ importError }}</p>
+          }
+        </div>
+        <footer class="modal-footer">
+          <button
+            type="button"
+            class="secondary"
+            [disabled]="importingExcel"
+            (click)="closeImport()"
+          >
+            Cancelar
+          </button>
+          <button
+            type="submit"
+            class="primary"
+            [disabled]="!importFile || importingExcel"
+          >
+            {{ importingExcel ? "Importando…" : "Importar productos" }}
+          </button>
+        </footer>
+      </form>
+    </section>
+  </div>
+}

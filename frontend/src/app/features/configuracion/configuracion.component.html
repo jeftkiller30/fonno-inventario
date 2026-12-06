@@ -1,0 +1,144 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>Configuración</h1>
+    <p>Datos de la empresa y reglas generales de operación.</p>
+  </div>
+  @if (canCreate) {
+    <button class="primary" (click)="newRecord()">
+      <app-icon name="plus" [size]="18" />Registrar {{ config.singular }}
+    </button>
+  }
+</header>
+@if (groupedNav.length) {
+  <nav class="subnav" aria-label="Secciones relacionadas">
+    @for (n of groupedNav; track n[0]) {
+      @if (auth.can((n[0] === "movements" ? "inventory" : n[0]) + ":read")) {
+        <a [routerLink]="'/' + n[0]" routerLinkActive="active">{{ n[1] }}</a>
+      }
+    }
+  </nav>
+}
+<div class="toolbar">
+  <form class="search-input" (ngSubmit)="filter()">
+    <input
+      [(ngModel)]="search"
+      name="search"
+      placeholder="Buscar y presionar Enter…"
+      aria-label="Buscar registros"
+    />
+  </form>
+
+  @if (statuses.length) {
+    <select
+      [(ngModel)]="status"
+      (change)="filter()"
+      aria-label="Filtrar estado"
+    >
+      <option value="">Todos los estados</option>
+      @for (s of statuses; track s) {
+        <option [value]="s">{{ labels[s] || s }}</option>
+      }
+    </select>
+  }
+
+  <button
+    class="secondary"
+    (click)="order = order === 'desc' ? 'asc' : 'desc'; load()"
+    aria-label="Invertir orden"
+  >
+    <app-icon name="arrow-down-up" [size]="16" />{{
+      order === "desc" ? "Más recientes" : "Más antiguos"
+    }}</button
+  ><button class="icon-button" (click)="load()" aria-label="Actualizar">
+    <app-icon name="refresh-cw" [size]="18" />
+  </button>
+</div>
+@if (error) {
+  <div class="state error-text">
+    {{ error }} <button class="secondary" (click)="load()">Reintentar</button>
+  </div>
+}
+<div class="card list-card" [attr.aria-busy]="loading">
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Empresa</th>
+          <th>Dirección</th>
+          <th>Prefijo</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of rows; track r.id) {
+          <tr>
+            <td>{{ r.name ?? "—" }}</td>
+            <td>{{ r.address ?? "—" }}</td>
+            <td>{{ r.documentPrefix ?? "—" }}</td>
+            <td>
+              <div class="row-actions">
+                <button
+                  class="icon-button"
+                  title="Ver detalle"
+                  aria-label="Ver detalle"
+                  (click)="view(r)"
+                >
+                  <app-icon name="eye" [size]="17" />
+                </button>
+                @if (config.fields && writable) {
+                  <button
+                    class="icon-button"
+                    title="Editar"
+                    aria-label="Editar"
+                    (click)="edit(r)"
+                  >
+                    <app-icon name="pencil" [size]="16" />
+                  </button>
+                }
+                @for (a of actions(r); track a.name) {
+                  <button
+                    class="secondary"
+                    (click)="action(r, a.name, a.label)"
+                  >
+                    {{ a.label }}
+                  </button>
+                }
+              </div>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="4" class="empty-cell">
+              {{
+                loading
+                  ? "Cargando registros…"
+                  : "No hay registros que coincidan con los filtros."
+              }}
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+  <div class="pagination">
+    <span>{{ total }} registros · Página {{ page }} de {{ pages }}</span>
+    <div>
+      <button
+        class="secondary"
+        [disabled]="page === 1 || loading"
+        (click)="changePage(page - 1)"
+      >
+        Anterior</button
+      ><button
+        class="secondary"
+        [disabled]="page >= pages || loading"
+        (click)="changePage(page + 1)"
+      >
+        Siguiente
+      </button>
+    </div>
+  </div>
+</div>
+
+<app-dialogos-registro [page]="this" />

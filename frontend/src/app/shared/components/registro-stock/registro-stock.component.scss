@@ -1,0 +1,150 @@
+.stock-modal {
+  width: min(100%, 780px);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.heading-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  color: #245dc1;
+  background: #eaf1ff;
+}
+
+fieldset {
+  display: grid;
+  gap: 16px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+fieldset label {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+fieldset :is(select, input:not([type="checkbox"]), textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d8e2f0;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+fieldset textarea { resize: vertical; }
+
+fieldset label.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-help { margin: 16px 0 0; }
+
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 14px;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.selected-product {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #d8e2f0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.matches, .imei-list {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0;
+  max-height: 180px;
+  overflow: auto;
+}
+
+.matches {
+  border: 1px solid #d8e2f0;
+  border-radius: 8px;
+  button {
+    width: 100%;
+    padding: 8px 12px;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid #e7edf5;
+    background: transparent;
+    &:hover, &:focus-visible { background: #edf4ff; }
+  }
+}
+
+.selected-product small, .matches small {
+  display: block;
+  margin-top: 2px;
+}
+
+.no-result { padding: 8px 12px; }
+
+.imei-actions, .imei-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.imei-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 10px;
+  border: 1px solid #d8e2f0;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  div {
+    flex: 1 1 110px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #eef4fb;
+  }
+  dt { font-size: .85rem; }
+  dd { margin: 3px 0 0; font-size: 1.15rem; font-weight: 700; }
+}
+
+.shortage { color: #a12626; }
+.surplus { color: #16744f; }
+
+@media (max-width: 600px) {
+  .fields { grid-template-columns: minmax(0, 1fr); }
+}

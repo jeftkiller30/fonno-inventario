@@ -1,0 +1,43 @@
+<header class="page-heading">
+  <div>
+    <h1>Mi perfil</h1>
+    <p>Datos de acceso y seguridad de tu cuenta.</p>
+  </div>
+</header>
+<section class="card profile-card">
+  <div class="detail-grid">
+    <div>
+      <span>Nombre</span
+      ><b>{{ auth.user()?.name }} {{ auth.user()?.surname }}</b>
+    </div>
+    <div>
+      <span>Rol</span><b>{{ auth.user()?.roleName }}</b>
+    </div>
+    <div>
+      <span>Correo</span><b>{{ auth.user()?.email }}</b>
+    </div>
+    <div>
+      <span>Usuario</span><b>{{ auth.user()?.username }}</b>
+    </div>
+  </div>
+  <h2>Cambiar contraseña</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div class="form-grid" style="margin: 20px 0">
+      <label
+        >Contraseña actual<input
+          type="password"
+          formControlName="currentPassword"
+          autocomplete="current-password" /></label
+      ><label
+        >Nueva contraseña<input
+          type="password"
+          formControlName="password"
+          autocomplete="new-password"
+        /><small>Al menos 12 caracteres.</small></label
+      >
+    </div>
+    <button class="primary" [disabled]="form.invalid || busy">
+      Actualizar contraseña
+    </button>
+  </form>
+</section>

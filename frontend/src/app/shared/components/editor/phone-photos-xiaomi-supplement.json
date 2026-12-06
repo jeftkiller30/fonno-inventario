@@ -1,0 +1,864 @@
+{
+  "13": {
+    "Flora Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13/pc/0bd328b075617c77737726c2d6d2ba10.jpg",
+      "source": "https://www.mi.com/global/product/xiaomi-13/"
+    }
+  },
+  "14 Civi": {
+    "Matcha Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14-civi/pc/img/img22-1-1.png",
+      "source": "https://www.mi.com/in/product/xiaomi-14-civi/"
+    },
+    "Cruise Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14-civi/pc/img/img22-2-1.png",
+      "source": "https://www.mi.com/in/product/xiaomi-14-civi/"
+    },
+    "Shadow Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14-civi/pc/img/img22-3-1.png",
+      "source": "https://www.mi.com/in/product/xiaomi-14-civi/"
+    }
+  },
+  "13T Pro": {
+    "Alpine Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-pro/pc/new-slide-blue.png",
+      "source": "https://www.mi.com/uk/product/xiaomi-13t-pro-leica/"
+    },
+    "Meadow Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-pro/pc/new-slide-green.png",
+      "source": "https://www.mi.com/uk/product/xiaomi-13t-pro-leica/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-pro/pc/new-slide-black.png",
+      "source": "https://www.mi.com/uk/product/xiaomi-13t-pro-leica/"
+    }
+  },
+  "13 Ultra": {
+    "Olive Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13-ultra/pc/phoneagreen.png",
+      "source": "https://www.mi.com/global/product/xiaomi-13-ultra/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13-ultra/pc/phoneblack.png",
+      "source": "https://www.mi.com/global/product/xiaomi-13-ultra/"
+    }
+  },
+  "Poco F5": {
+    "Blanco": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f5/pc/white-phone.png",
+      "source": "https://www.mi.com/global/product/poco-f5/"
+    },
+    "Azul": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f5/pc/blue-phone.png",
+      "source": "https://www.mi.com/global/product/poco-f5/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f5/pc/black-phone.png",
+      "source": "https://www.mi.com/global/product/poco-f5/"
+    }
+  },
+  "Poco M6 Pro 4G": {
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m6-pro/PC/slide4-black.png",
+      "source": "https://www.mi.com/global/product/poco-m6-pro/"
+    },
+    "Morado": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m6-pro/PC/slide4-purple.png",
+      "source": "https://www.mi.com/global/product/poco-m6-pro/"
+    },
+    "Azul": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m6-pro/PC/slide4-blue.png",
+      "source": "https://www.mi.com/global/product/poco-m6-pro/"
+    }
+  },
+  "Poco X5 Pro": {
+    "Astral Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x5-pro-5g/pc/img10-2.jpg",
+      "source": "https://www.mi.com/global/product/poco-x5-pro-5g/"
+    },
+    "Poco Yellow": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x5-pro-5g/pc/img11.jpg",
+      "source": "https://www.mi.com/global/product/poco-x5-pro-5g/"
+    },
+    "Horizon Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x5-pro-5g/pc/img12-2.jpg",
+      "source": "https://www.mi.com/global/product/poco-x5-pro-5g/"
+    }
+  },
+  "Redmi 12 4G": {
+    "Polar Silver": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-12/pc/overview/PolarSilver.png",
+      "source": "https://www.mi.com/global/product/redmi-12/"
+    },
+    "Azul cielo": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-12/pc/overview/SkyBlue.png",
+      "source": "https://www.mi.com/global/product/redmi-12/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-12/pc/overview/MidnightBlack.png",
+      "source": "https://www.mi.com/global/product/redmi-12/"
+    }
+  },
+  "Redmi 13C 4G": {
+    "Clover Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13c/PC/phone_green.png",
+      "source": "https://www.mi.com/global/product/redmi-13c/"
+    },
+    "Glacier White": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13c/PC/phone_white.png",
+      "source": "https://www.mi.com/global/product/redmi-13c/"
+    },
+    "Azul marino": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13c/PC/phone_blue.png",
+      "source": "https://www.mi.com/global/product/redmi-13c/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13c/PC/phone_black.png",
+      "source": "https://www.mi.com/global/product/redmi-13c/"
+    }
+  },
+  "Redmi 13C 5G": {
+    "Startrail Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/pc/pc-green-bg.png",
+      "source": "https://www.mi.com/in/product/redmi-13c-5g/"
+    },
+    "Startrail Silver": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/pc/pc-silver-bg.png",
+      "source": "https://www.mi.com/in/product/redmi-13c-5g/"
+    },
+    "Starlight Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/pc/pc-black-bg.png",
+      "source": "https://www.mi.com/in/product/redmi-13c-5g/"
+    }
+  },
+  "Redmi 14C 5G": {
+    "Stardust Purple": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-14c-5g/pc/purplephone.png",
+      "source": "https://www.mi.com/in/product/redmi-14c-5g/"
+    },
+    "Starlight Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-14c-5g/pc/bluephone.png",
+      "source": "https://www.mi.com/in/product/redmi-14c-5g/"
+    },
+    "Stargaze Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-14c-5g/pc/blackphone.png",
+      "source": "https://www.mi.com/in/product/redmi-14c-5g/"
+    }
+  },
+  "Redmi A3x": {
+    "Aurora Green (Ocean Green)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a3x/PC/89139bdf929406f164efbefef4941885.png",
+      "source": "https://www.mi.com/global/product/redmi-a3x/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a3x/PC/c6962c03f441756a2931d0425f7419a3.png",
+      "source": "https://www.mi.com/global/product/redmi-a3x/"
+    },
+    "Moonlight White (Starry White)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a3x/PC/be177c66c518b1b7134e8a634335316e.png",
+      "source": "https://www.mi.com/global/product/redmi-a3x/"
+    }
+  },
+  "Redmi Note 12S": {
+    "Onyx Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12s/pc/pc_onyx_black.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12s/"
+    },
+    "Azul hielo": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12s/pc/pc_ice_blue.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12s/"
+    },
+    "Pearl Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12s/pc/pc_pearl_green.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12s/"
+    }
+  },
+  "Redmi Note 13 5G": {
+    "Ocean Teal": {
+      "image": "https://i02.appmifile.com/852_operator_sg/26/02/2024/0bb749f38ce4776bda9a8bd8b169b69d.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13-5g/"
+    },
+    "Arctic White": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-5g/PC/pc-note13-new2-white.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13-5g/"
+    },
+    "Graphite black (Stealth Black)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-5g/PC/pc-note13-new2-black.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13-5g/"
+    }
+  },
+  "Redmi Note 13 Pro 4G": {
+    "Verde bosque": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro/pc/tea-scheme.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro/"
+    },
+    "Lavender Purple": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro/pc/purple-scheme.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro/pc/black-scheme.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro/"
+    }
+  },
+  "Redmi Note 13 Pro 5G": {
+    "Olive Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-5g/pc/green-bg.png",
+      "source": "https://www.mi.com/my/product/redmi-note-13-pro-5g/"
+    },
+    "Ocean Teal": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-5g/pc/teal-bg.png",
+      "source": "https://www.mi.com/my/product/redmi-note-13-pro-5g/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-5g/pc/black-bg.png",
+      "source": "https://www.mi.com/my/product/redmi-note-13-pro-5g/"
+    }
+  },
+  "Redmi Note 13 Pro+": {
+    "Aurora Purple": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-plus-5g/pc/tel-purple.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro-plus-5g/"
+    },
+    "Moonlight White (Fushion White)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-plus-5g/pc/tel-white.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro-plus-5g/"
+    },
+    "Midnight Black (Fushion Black)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro-plus-5g/pc/tel-black.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13-pro-plus-5g/"
+    }
+  },
+  "Redmi Note 14 5G": {
+    "Coral Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14-5g/coral%20green.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-14-5g/"
+    }
+  },
+  "Redmi Note 14 Pro+ 5G": {
+    "Sand Gold": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14-pro-plus-5g/pc/global-gold.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/"
+    },
+    "Lavender Purple": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14-pro-plus-5g/pc/Purple-global.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14-pro-plus-5g/pc/Black-global.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/"
+    }
+  },
+  "Redmi Note 14S": {
+    "Aurora Purple": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14s/pc/d74ba99c6b3f40f494356b2ea5317a7d.png",
+      "source": "https://www.mi.com/global/product/redmi-note-14s/"
+    },
+    "Negro medianoche": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14s/pc/3b22a89c5902d7f675c28aee9e157169.png",
+      "source": "https://www.mi.com/global/product/redmi-note-14s/"
+    },
+    "Azul océano": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14s/pc/f2eec46f6d8c6e479fd8972262eb8e36.png",
+      "source": "https://www.mi.com/global/product/redmi-note-14s/"
+    }
+  },
+  "13 Lite": {
+    "Lite Pink": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/pc/xiaomi-13-lite/d267a0d7c0b2b53b0db6d7177e6ede5d.jpg",
+      "source": "https://www.mi.com/global/product/xiaomi-13-lite/"
+    },
+    "Lite Blue": {
+      "image": "https://i02.appmifile.com/454_operatorx_operatorx_xm/07/02/2023/80a79765d21ec52dbe9d3c1bb5990327.jpeg",
+      "source": "https://www.mi.com/global/product/xiaomi-13-lite/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/931_operatorx_operatorx_xm/07/02/2023/1f929e52c2c8d88169f8555d88bbe855.jpeg",
+      "source": "https://www.mi.com/global/product/xiaomi-13-lite/"
+    }
+  },
+  "13 Pro": {
+    "Ceramic Black": {
+      "image": "https://i02.appmifile.com/525_operatorx_operatorx_xm/22/02/2023/a83af85dd46f847a59a5ffecd1186d16.jpg",
+      "source": "https://www.mi.com/global/product/xiaomi-13-pro/"
+    },
+    "Ceramic White": {
+      "image": "https://i02.appmifile.com/954_operatorx_operatorx_xm/14/02/2023/99d19bc20190b7006024f9cec7eb1141.jpg",
+      "source": "https://www.mi.com/global/product/xiaomi-13-pro/"
+    }
+  },
+  "Poco C61": {
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-c61/pc/34492.png",
+      "source": "https://www.mi.com/global/product/poco-c61/"
+    },
+    "Verde": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-c61/pc/35300.png",
+      "source": "https://www.mi.com/global/product/poco-c61/"
+    }
+  },
+  "Poco F5 Pro": {
+    "Blanco": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f5-pro/pc/img08-2.jpg",
+      "source": "https://www.mi.com/global/product/poco-f5-pro/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f5-pro/pc/img08-3.jpg",
+      "source": "https://www.mi.com/global/product/poco-f5-pro/"
+    }
+  },
+  "Redmi 13 4G": {
+    "Azul océano": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13/pc/ad0e196636c0c1d10e293ce6846cdd7a.png",
+      "source": "https://www.mi.com/global/product/redmi-13/"
+    }
+  },
+  "Redmi A2": {
+    "Aqua Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds//pc/redmi-a1/f189987eea5aeec59fb8f69ea378f8cd.jpg",
+      "source": "https://www.mi.com/global/product/redmi-a2/"
+    },
+    "Sea Green": {
+      "image": "https://i02.appmifile.com/247_operatorx_operatorx_xm/19/09/2022/790e499e0b56ec017dde35d30c0c211c.png",
+      "source": "https://www.mi.com/global/product/redmi-a2/"
+    },
+    "Classic Black": {
+      "image": "https://i02.appmifile.com/138_operatorx_operatorx_xm/19/09/2022/d8bfa041144b057bba4587e7afeda364.png",
+      "source": "https://www.mi.com/global/product/redmi-a2/"
+    }
+  },
+  "Redmi A2+": {
+    "Aqua Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds//pc/redmi-a1-plus/a199ab885b57a86ec5869ea1c504535f.jpg",
+      "source": "https://www.mi.com/global/product/redmi-a2-plus/"
+    },
+    "Sea Green": {
+      "image": "https://i02.appmifile.com/65_operatorx_operatorx_xm/21/09/2022/8fdb39f21b427abb89ff86e7a2568031.png",
+      "source": "https://www.mi.com/global/product/redmi-a2-plus/"
+    },
+    "Classic Black": {
+      "image": "https://i02.appmifile.com/228_operatorx_operatorx_xm/21/09/2022/8d7d0b645b0585409aadfd05500a10bf.png",
+      "source": "https://www.mi.com/global/product/redmi-a2-plus/"
+    }
+  },
+  "Redmi Note 12 Pro 4G": {
+    "Star Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro/pc/img02-1.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro/"
+    },
+    "Graphite Gray": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro/pc/img02-2.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro/"
+    },
+    "Polar White": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro/pc/img02-3.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro/"
+    },
+    "Ice blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro/pc/img02-4.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro/"
+    }
+  },
+  "Redmi Note 12 Pro+": {
+    "Obsidian Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro-plus-5g/pc/img19-1.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-plus-5g/"
+    },
+    "Arctic White": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro-plus-5g/pc/img19-2.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-plus-5g/"
+    },
+    "Iceberg Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12-pro-plus-5g/pc/img19-3.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-plus-5g/"
+    }
+  },
+  "Redmi 12C": {
+    "Graphite Gray": {
+      "image": "https://i02.appmifile.com/140_operatorx_operatorx_xm/27/02/2023/28ddbfa57aeb1141134bae089ff9da6e.jpg",
+      "source": "https://www.mi.com/global/product/redmi-12c/"
+    },
+    "Verde menta": {
+      "image": "https://i02.appmifile.com/440_operatorx_operatorx_xm/27/02/2023/8bf57b38feab41cb589865b1276a9a9d.jpg",
+      "source": "https://www.mi.com/global/product/redmi-12c/"
+    },
+    "Azul océano": {
+      "image": "https://i02.appmifile.com/765_operatorx_operatorx_xm/27/02/2023/15389e26baf2338cf9e289ac6c8a2f91.jpg",
+      "source": "https://www.mi.com/global/product/redmi-12c/"
+    },
+    "Lavender Purple": {
+      "image": "https://i02.appmifile.com/260_operatorx_operatorx_xm/27/02/2023/118a3b53784b21212c1581d2619f6efe.jpg",
+      "source": "https://www.mi.com/global/product/redmi-12c/"
+    }
+  },
+  "Redmi Note 12 4G": {
+    "Azul hielo": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-12/pc/2ec6e976238df886fb0adef26623a073.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12/"
+    },
+    "Verde menta": {
+      "image": "https://i02.appmifile.com/537_operatorx_operatorx_xm/16/03/2023/137ef3abe0cdf3f7ddd6aea1f9f03222.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12/"
+    },
+    "Onyx Gray": {
+      "image": "https://i02.appmifile.com/861_operatorx_operatorx_xm/16/03/2023/0ac834a7279d58346efb2fa8196442cc.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12/"
+    }
+  },
+  "Redmi Note 12 5G": {
+    "Frosted Green": {
+      "image": "https://i02.appmifile.com/348_operatorx_operatorx_xm/17/03/2023/97cc732f611373f713e2fec77c86a230.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-5g/"
+    },
+    "Matte Black": {
+      "image": "https://i02.appmifile.com/511_operatorx_operatorx_xm/17/03/2023/5b4f1c0d3d84575ba70b169cb5d0cf1f.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-5g/"
+    },
+    "Mystique Blue": {
+      "image": "https://i02.appmifile.com/486_operatorx_operatorx_xm/17/03/2023/947fdd24701f3c8a7edab4a207384aa1.png",
+      "source": "https://www.mi.com/global/product/redmi-note-12-5g/"
+    }
+  },
+  "Redmi 13 5G": {
+    "Black Diamond": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/PC/black_phone_pictrue.png",
+      "source": "https://www.mi.com/in/product/redmi-13-5g/"
+    },
+    "Hawaiian Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/PC/blue_phone_picture.png",
+      "source": "https://www.mi.com/in/product/redmi-13-5g/"
+    },
+    "Orchid Pink": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-13-5g/PC/pink_phone_picure.png",
+      "source": "https://www.mi.com/in/product/redmi-13-5g/"
+    }
+  },
+  "13T": {
+    "Alpine Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-leica/PC/new_blue_big_pc.png",
+      "source": "https://www.mi.com/global/product/xiaomi-13t-leica/"
+    },
+    "Meadow Green": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-leica/PC/new_green_phone.png",
+      "source": "https://www.mi.com/global/product/xiaomi-13t-leica/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-13t-leica/PC/new_black_phone.png",
+      "source": "https://www.mi.com/global/product/xiaomi-13t-leica/"
+    }
+  },
+  "Redmi A7 Pro 5G": {
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a7-pro-5g/pc/screen05-black-slide.webp",
+      "source": "https://www.mi.com/in/product/redmi-a7-pro-5g/"
+    },
+    "Mist Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a7-pro-5g/pc/screen05-blue-slide.webp",
+      "source": "https://www.mi.com/in/product/redmi-a7-pro-5g/"
+    },
+    "Sunset Orange": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a7-pro-5g/pc/screen05-orange-slide.webp",
+      "source": "https://www.mi.com/in/product/redmi-a7-pro-5g/"
+    }
+  },
+  "Poco M7 4G": {
+    "Chrome Silver": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m7/PC/curved-silver.jpg",
+      "source": "https://www.mi.com/global/product/poco-m7/"
+    },
+    "Aqua Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m7/PC/curved-blue.jpg",
+      "source": "https://www.mi.com/global/product/poco-m7/"
+    },
+    "Carbon Black": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m7/PC/curved-black.jpg",
+      "source": "https://www.mi.com/global/product/poco-m7/"
+    }
+  },
+  "Redmi 17C 5G": {
+    "Purple Dawn": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-17c-5g/pc/screen05-slide-purple.png",
+      "source": "https://www.mi.com/global/product/redmi-17c-5g/"
+    },
+    "Dark Night": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-17c-5g/pc/screen05-slide-black.png",
+      "source": "https://www.mi.com/global/product/redmi-17c-5g/"
+    }
+  },
+  "Poco C65": {
+    "Morado": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-c65/PC/500a6227ae04baf6e369ab697b680e3e.jpg",
+      "source": "https://www.mi.com/global/product/poco-c65/"
+    },
+    "Negro": {
+      "image": "https://rukminim2.flixcart.com/image/300/300/xif0q/mobile/i/k/k/c65-mzb0g8rin-poco-original-imagw6gyhhu7hur5.jpeg",
+      "source": "https://www.flipkart.com/poco-c65-matte-black-128-gb/p/itme8d1e736a1e3f"
+    },
+    "Azul": {
+      "image": "https://rukminim2.flixcart.com/image/300/300/xif0q/mobile/b/u/8/c65-mzb0g8nin-poco-resized-original-imagw6j2kp5t5jek.jpeg",
+      "source": "https://www.flipkart.com/poco-c65-pastel-blue-128-gb/p/itm1586ff4fb1c2b"
+    }
+  },
+  "Poco F6": {
+    "Verde": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f6/PC/slide3-green-bg.jpg",
+      "source": "https://www.mi.com/global/product/poco-f6/"
+    },
+    "Titanio": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f6/PC/slide3-gold-bg.jpg",
+      "source": "https://www.mi.com/global/product/poco-f6/"
+    }
+  },
+  "Poco M6 4G": {
+    "Morado": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-m6/pc/5148acc2934685c30e0d6038c25f9d98.png",
+      "source": "https://www.mi.com/global/product/poco-m6/"
+    }
+  },
+  "Poco X7 Pro": {
+    "Red (Iron Man Edition)": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x7-pro/pc/f2ff0fcd26d011175b7fde81b7a5e958.jpg",
+      "source": "https://www.mi.com/global/product/poco-x7-pro/"
+    }
+  },
+  "Redmi Note 12 Pro 5G": {
+    "Frosted Blue (Sky Blue)": {
+      "image": "https://i02.appmifile.com/961_operatorx_operatorx_xm/15/03/2023/dbbdbfd18ba1ab4a416bd7ced2241dbd.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-5g/"
+    },
+    "Onyx Black (Midnight Black)": {
+      "image": "https://i02.appmifile.com/433_operatorx_operatorx_xm/15/03/2023/a9db84468e4b77aeca5a66e1d02e2a7d.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-5g/"
+    },
+    "Polar White": {
+      "image": "https://i02.appmifile.com/955_operatorx_operatorx_xm/15/03/2023/c5d56bea994ff981eb88c5a74a83e24b.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-12-pro-5g/"
+    }
+  },
+  "Redmi Note 15 Pro+": {
+    "Mocha Brown": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-15-pro-plus-5g/pc/6239c877e4203463cccdaedaa61e4011.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/"
+    },
+    "Negro": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-15-pro-plus-5g/pc/9ad20415abf436721f081f7efec27662.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/"
+    },
+    "Glacier Blue": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-15-pro-plus-5g/pc/d5be57d66b234b67c6e1bd9acfde604f.jpg",
+      "source": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/"
+    }
+  },
+  "Poco X6 Pro": {
+    "Amarillo": {
+      "image": "https://i02.appmifile.com/984_operatorx_operatorx_xm/05/01/2024/dc8a603f6614c78cd81eeef4e87a9d75.png",
+      "source": "https://www.po.co/global/product/poco-x6-pro/"
+    }
+  },
+  "Redmi Note 13 4G": {
+    "Ocean Sunset": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13/PC/FourIntenseColors1-4.png",
+      "source": "https://www.mi.com/global/product/redmi-note-13/"
+    }
+  },
+  "Redmi K100 Pro Max": {
+    "Red (Burgundy)": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro-max_67020/images/99-1.jpg",
+      "source": "https://www.mi.com/prod/redmi-k100-pro-max"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro-max_67020/images/99-2.jpg",
+      "source": "https://www.mi.com/prod/redmi-k100-pro-max"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro-max_67020/images/99-3.jpg",
+      "source": "https://www.mi.com/prod/redmi-k100-pro-max"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro-max_67020/images/99-4.jpg",
+      "source": "https://www.mi.com/prod/redmi-k100-pro-max"
+    }
+  },
+  "Redmi K80 Ultra": {
+    "Gris": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k80-ultra_602218/images/1-3.png",
+      "source": "https://www.mi.com/prod/redmi-k80-ultra"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k80-ultra_602218/images/2-3.png",
+      "source": "https://www.mi.com/prod/redmi-k80-ultra"
+    },
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k80-ultra_602218/images/3-3.png",
+      "source": "https://www.mi.com/prod/redmi-k80-ultra"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k80-ultra_602218/images/4-3.png",
+      "source": "https://www.mi.com/prod/redmi-k80-ultra"
+    }
+  },
+  "Redmi Note 15 Pro (China)": {
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-note-15-pro_38529/images/391-1.png",
+      "source": "https://www.mi.com/prod/redmi-note-15-pro"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-note-15-pro_38529/images/391-2.png",
+      "source": "https://www.mi.com/prod/redmi-note-15-pro"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-note-15-pro_38529/images/391-3.png",
+      "source": "https://www.mi.com/prod/redmi-note-15-pro"
+    },
+    "Morado": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-note-15-pro_38529/images/391-4.png",
+      "source": "https://www.mi.com/prod/redmi-note-15-pro"
+    }
+  },
+  "Redmi Note 14 5G (China)": {
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-note-14_10184/images/2828.png",
+      "source": "https://www.mi.com/prod/redmi-note-14"
+    }
+  },
+  "Redmi Turbo 4": {
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-turbo-4_1116545/images/BG_White.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-turbo-4_1116545/images/BG_Blue.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-turbo-4_1116545/images/BG_Black.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4"
+    }
+  },
+  "Redmi Turbo 4 Pro": {
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmiTrubo4Pro/images/phone_white.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4-pro"
+    },
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmiTrubo4Pro/images/14930.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4-pro"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmiTrubo4Pro/images/14932.png",
+      "source": "https://www.mi.com/prod/redmi-turbo-4-pro"
+    }
+  },
+  "15 Pro": {
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-15-pro_199288/images/144.png",
+      "source": "https://www.mi.com/prod/xiaomi-15-pro"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-15-pro_199288/images/8492.png",
+      "source": "https://www.mi.com/prod/xiaomi-15-pro"
+    }
+  },
+  "15S Pro": {
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-15s-pro_903875/images/19539.png",
+      "source": "https://www.mi.com/prod/xiaomi-15s-pro"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-15s-pro_903875/images/19539_2.png",
+      "source": "https://www.mi.com/prod/xiaomi-15s-pro"
+    }
+  },
+  "17 Pro": {
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-pro_28479/images/12975.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-pro"
+    },
+    "Morado": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-pro_28479/images/12980.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-pro"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-pro_28479/images/12984.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/xiaomi-17-pro"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-pro_28479/images/12987.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/xiaomi-17-pro"
+    }
+  },
+  "17 Pro Max": {
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-pro-max_87541/images/1597.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-pro-max"
+    }
+  },
+  "17 Ultra (China)": {
+    "Starlit Green": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-ultra_64596/images/datu-lv.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-ultra"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-ultra_64596/images/datu-hei.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-ultra"
+    },
+    "Morado": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-ultra_64596/images/datu-zi.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-ultra"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-ultra_64596/images/datu-hui.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-ultra"
+    }
+  },
+  "Civi 4 Pro": {
+    "Verde": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-civi-4-pro_493289/images/111.jpg",
+      "source": "https://www.mi.com/prod/xiaomi-civi-4-pro"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-civi-4-pro_493289/images/121.jpg",
+      "source": "https://www.mi.com/prod/xiaomi-civi-4-pro"
+    },
+    "Rosa": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-civi-4-pro_493289/images/131.jpg",
+      "source": "https://www.mi.com/prod/xiaomi-civi-4-pro"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-civi-4-pro_493289/images/877.jpg",
+      "source": "https://www.mi.com/prod/xiaomi-civi-4-pro"
+    }
+  },
+  "Civi 5 Pro": {
+    "Violeta": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/civi-5-pro_8505/images/1112.png",
+      "source": "https://www.mi.com/prod/xiaomi-civi-5-pro"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/civi-5-pro_8505/images/1102.png",
+      "source": "https://www.mi.com/prod/xiaomi-civi-5-pro"
+    }
+  },
+  "17 Max": {
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-max_87613/images/lan.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-max"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-max_87613/images/hei.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-max"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-17-max_87613/images/bai.png",
+      "source": "https://www.mi.com/prod/xiaomi-17-max"
+    }
+  },
+  "Mix Fold 4": {
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-mix-fold-4_333615/images/blue_1.png",
+      "source": "https://www.mi.com/prod/xiaomi-mix-fold-4"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-mix-fold-4_333615/images/black_1.png",
+      "source": "https://www.mi.com/prod/xiaomi-mix-fold-4"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi-mix-fold-4_333615/images/white_1.png",
+      "source": "https://www.mi.com/prod/xiaomi-mix-fold-4"
+    }
+  },
+  "Redmi K80 Pro": {
+    "Lamborgini Green": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k80-pro_736022/images/34806.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k80-pro"
+    }
+  },
+  "Redmi K70 Ultra": {
+    "Violeta": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k70-ultra_54185/index/images/20664_0.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k70-ultra"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k70-ultra_54185/index/images/20664_1.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k70-ultra"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/redmi-k70-ultra_54185/index/images/20664_2.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k70-ultra"
+    }
+  },
+  "Redmi K100 Pro": {
+    "Verde claro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro_70972/images/16099.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k100-pro"
+    },
+    "Red (Burgundy)": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro_70972/images/16100.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k100-pro"
+    },
+    "Blanco": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro_70972/images/16127.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k100-pro"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k100-pro_70972/images/16139.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k100-pro"
+    }
+  },
+  "Redmi K90 Max": {
+    "Plata": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k90-max_44832/images/banner4_1.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k90-max"
+    },
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k90-max_44832/images/banner4_2.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k90-max"
+    },
+    "Azul": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k90-max_44832/images/banner4_3.png?thumb=1&w=360",
+      "source": "https://www.mi.com/prod/redmi-k90-max"
+    }
+  },
+  "18 Pro": {
+    "Azul": {
+      "image": "https://cdn.shopify.com/s/files/1/1112/5037/4988/files/az-tmp-xm-18-pro-galaxy-blue.png?v=1794659891",
+      "source": "https://luraphone.ae/products/xiaomi-18-pro"
+    },
+    "Rosa": {
+      "image": "https://cdn.shopify.com/s/files/1/1112/5037/4988/files/az-tmp-xm-18-pro-ice-peach-pink.png?v=1794659891",
+      "source": "https://luraphone.ae/products/xiaomi-18-pro"
+    },
+    "Rojo": {
+      "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-18-pro/pc/icon-screen02-s2-product2.png",
+      "source": "https://www.mi.com/global/product/xiaomi-18-pro/"
+    }
+  },
+  "18 Pro Max": {
+    "Azul": {
+      "image": "https://cdn.shopify.com/s/files/1/1088/7993/7881/files/az-tmp-xm-18-pro-max-galaxy-blue.png?v=1791500129",
+      "source": "https://azamphone.ae/products/xiaomi-18-pro-max"
+    },
+    "Rosa": {
+      "image": "https://cdn.shopify.com/s/files/1/1088/7993/7881/files/az-tmp-xm-18-pro-max-ice-peach-pink.png?v=1791500129",
+      "source": "https://azamphone.ae/products/xiaomi-18-pro-max"
+    },
+    "Rojo": {
+      "image": "https://i02.appmifile.com/594_operator_hq/28/10/2026/570e09128196da149723c89306c515d3.jpg",
+      "source": "https://www.mi.com/ae-en/launch/xiaomi-launch-november-2026/"
+    }
+  },
+  "18 Fold": {
+    "Negro": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-18-fold_19052/images/3080_1.png",
+      "source": "https://www.mi.com/prod/xiaomi-18-fold"
+    },
+    "Blanco dorado": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-18-fold_19052/images/3080_2.png",
+      "source": "https://www.mi.com/prod/xiaomi-18-fold"
+    },
+    "Rojo": {
+      "image": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/xiaomi-18-fold_19052/images/3080.png",
+      "source": "https://www.mi.com/prod/xiaomi-18-fold"
+    }
+  }
+}

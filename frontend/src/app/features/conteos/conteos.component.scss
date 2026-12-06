@@ -1,0 +1,33 @@
+:host {
+  display: block;
+}
+
+.list-card {
+  margin-top: 16px;
+}
+
+button {
+  margin: 4px;
+}
+
+.count-overview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    color: #21436e;
+    background: #edf3fc;
+  }
+
+  b { font-size: 1.2rem; }
+}
+
+.shortage { color: #a12626; }
+.surplus { color: #16744f; }

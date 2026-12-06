@@ -1,0 +1,2596 @@
+{
+  "Xiaomi": {
+    "14": {
+      "Jade Green": {
+        "image": "https://i05.appmifile.com/615_item_uk/07/06/2024/2d9e999de7a61cc8b467563b1abbcae5.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      },
+      "Negro": {
+        "image": "https://i05.appmifile.com/201_item_uk/07/06/2024/1423d383ef833aceb106de915a6b6514.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      },
+      "Blanco": {
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-14/PC/white_out.png",
+        "source": "https://www.mi.com/global/product/xiaomi-14/"
+      }
+    },
+    "15": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/213_item_co/11/03/2025/a5183986edc56308a4d38b1d8e95a56c.png",
+        "source": "https://www.mi.com/co/product-list/phone/xiaomi/"
+      },
+      "Blanco": {
+        "image": "https://i02.appmifile.com/314_item_co/11/03/2025/4b94cc9908ea174a971e4187dc879025.png",
+        "source": "https://www.mi.com/co/product-list/phone/xiaomi/"
+      },
+      "Verde": {
+        "image": "https://i02.appmifile.com/690_item_co/11/03/2025/ddff60ce1e9b4c5d2bc07161fe4912d5.png",
+        "source": "https://www.mi.com/co/product-list/phone/xiaomi/"
+      },
+      "Liquid Silver": {
+        "image": "https://i05.appmifile.com/939_item_uk/24/02/2025/58719142fad93e39f1fc4a63cb7c9849.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      }
+    },
+    "17": {
+      "Azul hielo": {
+        "image": "https://i02.appmifile.com/485_item_pe/19/03/2026/90e398e8cc2cc9932fff1c938b69ff42.png",
+        "source": "https://www.mi.com/pe/product-list/phone/xiaomi/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/375_item_pe/19/03/2026/8671f63e11a435cb03fc71f616e80a2d.png",
+        "source": "https://www.mi.com/pe/product-list/phone/xiaomi/"
+      },
+      "Venture Green": {
+        "image": "https://i05.appmifile.com/46_item_uk/25/02/2026/662966a4f6375371b500b3f7185c9717.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      },
+      "Alpine Pink": {
+        "image": "https://i05.appmifile.com/160_item_uk/25/02/2026/6141c986953381ba830f0729b109fbe8.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      }
+    },
+    "Poco C95 Pro": {
+      "Azul": {
+        "image": "https://i02.appmifile.com/453_operatorx_operatorx_xm/08/09/2026/72749e7ed1bb452ad36cec3d4ae0f219.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Verde": {
+        "image": "https://i02.appmifile.com/238_operatorx_operatorx_xm/08/09/2026/a4a1effd0552372c11fe5756a6a5da0e.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/695_operatorx_operatorx_xm/08/09/2026/37711d48052f041069d8ec14f1032cd5.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Redmi Note 17 Pro Max": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/910_operatorx_operatorx_xm/25/08/2026/7e2c250c9c742af71c50521d00890e67.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Verde": {
+        "image": "https://i02.appmifile.com/421_operatorx_operatorx_xm/25/08/2026/6cc554888c33584fade94876ba28881a.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Morado": {
+        "image": "https://i02.appmifile.com/547_item_co/07/09/2026/57857e5cb676b26e7a7c33ae14fb1a4c.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Cloud Blush": {
+        "image": "https://i02.appmifile.com/881_operatorx_operatorx_xm/25/08/2026/8b1a7e92ef917611a921e08c11e71f64.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      }
+    },
+    "Redmi Note 17 Pro": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/213_operatorx_operatorx_xm/25/08/2026/60f2d40dd431935a40de4da9cfc0fbf3.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Azul cielo": {
+        "image": "https://i02.appmifile.com/753_operatorx_operatorx_xm/25/08/2026/d7ad843aff63e72642ce94a8b7d6c8dd.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Morado": {
+        "image": "https://i02.appmifile.com/420_item_co/14/09/2026/fa915f57e6774cba96f3d4d7cc89d2f2.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      }
+    },
+    "Poco X8": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/124_operatorx_operatorx_xm/24/09/2026/de5078468d38b87f76572a54fcccf28b.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Redmi Note 17 5G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/231_operatorx_operatorx_xm/21/08/2026/420563683f3d6444e749ba29af67519b.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Sky Teal": {
+        "image": "https://i02.appmifile.com/387_operatorx_operatorx_xm/21/08/2026/ac7d4d891409ef399239174e2066ee7c.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      },
+      "Celestial Purple": {
+        "image": "https://i02.appmifile.com/876_operatorx_operatorx_xm/21/08/2026/ce392ec3718649deb679cd352933e00f.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      }
+    },
+    "Redmi Note 17 4G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/105_operatorx_operatorx_xm/21/08/2026/dabf7ab2f572783ee3911b2393a17aaa.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Celestial Purple": {
+        "image": "https://i02.appmifile.com/33_operatorx_operatorx_xm/21/08/2026/1f76b00c18a46751ccd2ba3949ba3c2d.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      },
+      "Sky Teal": {
+        "image": "https://i02.appmifile.com/192_operatorx_operatorx_xm/21/08/2026/d03793c1667e9bbf2ac09fd75491470d.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      }
+    },
+    "Poco F9 Ultra": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/7_operatorx_operatorx_xm/21/08/2026/1b2a5ab6e18faf510b8565a88e6b60ff.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Dark Cherry": {
+        "image": "https://i02.appmifile.com/809_operatorx_operatorx_xm/21/08/2026/f0c1a827a3bcb2fdc39df0512106e239.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Poco F9 Pro": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/333_operatorx_operatorx_xm/21/08/2026/88982718cf9b95d5c259634a296b0fa0.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/458_operatorx_operatorx_xm/21/08/2026/b7b738b3ba21b6e8a994c100cf27a402.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Aurora Green": {
+        "image": "https://i02.appmifile.com/973_operatorx_operatorx_xm/21/08/2026/5921d9fa000f52c9517921faefce5377.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Redmi 17 4G": {
+      "Oak Green": {
+        "image": "https://i02.appmifile.com/932_operatorx_operatorx_xm/04/08/2026/2f548e290c31cfbb7c1fef1e9f7ae69f.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/814_operatorx_operatorx_xm/04/08/2026/eaaa750d21cb2b0e52e46253f4be2004.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Deep Blue": {
+        "image": "https://i02.appmifile.com/80_item_co/03/08/2026/7b085f5816ce52b8b6bf4c55f96d9d16.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Lotus Purple": {
+        "image": "https://i02.appmifile.com/552_operatorx_operatorx_xm/04/08/2026/f7e3eb37cb95d09c66c7358be55eb526.png",
+        "source": "https://www.mi.co.id/id/product-list/phone/"
+      }
+    },
+    "Poco M8s": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/503_operatorx_operatorx_xm/29/05/2026/3dfb3b3b07ca2a605a5e68b30d6dd603.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/226_operatorx_operatorx_xm/29/05/2026/f191bca83adfdb1ded4de777c5d77465.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "17T Pro": {
+      "Deep Blue": {
+        "image": "https://i02.appmifile.com/788_item_pe/18/06/2026/d90def3d70f183913773d5df0371b09c.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Deep Violet": {
+        "image": "https://i02.appmifile.com/664_item_pe/18/06/2026/81ed8acbfcf0f62c44341c280efee3e8.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/588_item_pe/18/06/2026/893cb30963714d6c2789fa3070dfba30.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "17T": {
+      "Azul": {
+        "image": "https://i02.appmifile.com/888_item_pe/18/06/2026/c02f8468485641cbfb54da5acf91bb2f.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/673_item_pe/18/06/2026/75ed50a4b1b0120010ec151c5e8c6f2d.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Violeta": {
+        "image": "https://i02.appmifile.com/126_item_pe/18/06/2026/9b8c9f85140b54c4dc48cec0ebc13f14.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Opal White": {
+        "image": "https://i05.appmifile.com/222_item_uk/19/05/2026/4c810f36bb939cec78762f30183447a9.png",
+        "source": "https://www.mi.com/uk/product-list/phone/"
+      }
+    },
+    "Poco C81 Pro": {
+      "Verde": {
+        "image": "https://i02.appmifile.com/274_item_pe/20/05/2026/82628c1fbf5057abd1241eab5a4c5714.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Dorado": {
+        "image": "https://i02.appmifile.com/767_item_pe/20/05/2026/43651d81ba1eed356c5181b4cef0c4f2.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/350_item_pe/20/05/2026/9822340120a93ea3c191e555ce3cafc3.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Poco X8 Pro Max": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/184_item_pe/30/04/2026/67d8e2729e74a599f93178f6473e280c.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Azul": {
+        "image": "https://i02.appmifile.com/134_item_pe/30/04/2026/aad88860c3cafa5841e82a2ae6ab7db9.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/176_item_pe/30/04/2026/c54b6240bf5982a3e3015b0099a27f3f.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Redmi A7 Pro 4G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/967_item_pe/08/04/2026/b3081760172f5d89cde4c819aa239d96.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Sunset Orange": {
+        "image": "https://i02.appmifile.com/938_item_my/03/04/2026/b22f112f63bda4b911589bc0480df8d3.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      },
+      "Mist Blue": {
+        "image": "https://i02.appmifile.com/165_item_my/25/03/2026/2c6298563008d1fe6ae3a97d97c4bee8.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      }
+    },
+    "17 Ultra": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/74_item_pe/19/03/2026/75f42b7298201b2a1220497e18079641.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Starlit Green": {
+        "image": "https://i02.appmifile.com/948_item_pe/19/03/2026/0f36714a0e0893468e20bad590168faf.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Blanco": {
+        "image": "https://i02.appmifile.com/158_item_pe/19/03/2026/a73a70e03e1248ba340a284a598929ab.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Poco X8 Pro": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/870_item_pe/16/03/2026/daba3417d9704ef782909e0a2692a46e.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Amarillo": {
+        "image": "https://i02.appmifile.com/833_item_pe/28/05/2026/d53ad1a7b041d2456b8b7856b09f6d21.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Verde menta": {
+        "image": "https://i02.appmifile.com/408_item_pe/16/03/2026/ed321772885afa21eb284735d18b4503.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/323_item_pe/16/03/2026/3f36006625955d09b7aa0aac8b425bda.png",
+        "source": "https://www.mi.com/pe/product-list/phone/"
+      }
+    },
+    "Redmi Note 15 Pro 5G": {
+      "Glacier Blue": {
+        "image": "https://i02.appmifile.com/416_item_pe/19/01/2026/c59774c2d989429fc6a4bba9f5866008.png",
+        "source": "https://www.mi.com/pe/product-list/phone/redmi/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/879_item_co/30/12/2025/91dabb8b70b70872ff54336b75598a0d.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Titanio": {
+        "image": "https://i05.appmifile.com/864_item_es/12/01/2026/e6481baef79fc810bdf743ba572c3a7b.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      },
+      "Mist Purple": {
+        "image": "https://i02.appmifile.com/240_item_my/12/01/2026/1b69c85a6676fed09e1fb01d79670a74.png",
+        "source": "https://www.mi.com/my/product-list/phone/redmi/"
+      }
+    },
+    "Poco F8 Ultra": {
+      "Denim Blue": {
+        "image": "https://i02.appmifile.com/37_item_pe/05/12/2025/927a5c4de6992d71714c18c959894ed7.png",
+        "source": "https://www.mi.com/pe/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/665_item_pe/05/12/2025/3260cb95e48ab2bbf01b25b8d6ca3341.png",
+        "source": "https://www.mi.com/pe/product-list/phone/poco/"
+      }
+    },
+    "Redmi A7": {
+      "Azul cielo": {
+        "image": "https://i02.appmifile.com/917_operatorx_operatorx_xm/08/06/2026/5595cd715086dd24c0b302907bfc4719.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Orchid Purple": {
+        "image": "https://i02.appmifile.com/495_operatorx_operatorx_xm/08/06/2026/82895e2f7a64ec2b7f32a6d3d3e049a4.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/638_item_co/16/07/2026/f806ca736d8731c5133319e6f0a832d8.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      }
+    },
+    "Redmi Note 15 5G": {
+      "Glacier Blue": {
+        "image": "https://i02.appmifile.com/606_item_co/14/01/2026/56b3115d54f3b7fbff0653521b15639a.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/793_item_co/30/12/2025/948537506d1ec6939a294eba4a8f201f.png",
+        "source": "https://www.mi.com/co/product-list/phone/"
+      },
+      "Mist Purple": {
+        "image": "https://i05.appmifile.com/557_item_uk/08/01/2026/7dcdb5562e3c5fd3ae28a21022df6dc1.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      }
+    },
+    "Redmi Note 15 4G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/320_item_co/14/01/2026/7f2c9f8743af55a3fedf1d6b42fdf0aa.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Glacier Blue": {
+        "image": "https://i02.appmifile.com/808_item_co/14/01/2026/bf2be10541100c87af9134c108ecfff9.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Morado": {
+        "image": "https://i02.appmifile.com/801_item_co/14/01/2026/ff25a6b6856611eac5ac34c3d9541699.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Verde bosque": {
+        "image": "https://i02.appmifile.com/391_item_co/14/01/2026/2860cc9929c1ed62cdc1260a273fc654.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      }
+    },
+    "Redmi 15C 5G": {
+      "Verde menta": {
+        "image": "https://i02.appmifile.com/118_item_co/11/12/2025/deed9b831925df503d8ff3b588aca624.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i05.appmifile.com/926_item_es/25/08/2025/f78ed9ce9dc8b8c42e2b188401190939.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      },
+      "Dusk Purple": {
+        "image": "https://i02.appmifile.com/651_item_sg/17/09/2025/b0ab6ac18ddffc11103f4141c5e719cc.png",
+        "source": "https://www.mi.com/sg/product-list/phone/redmi/"
+      }
+    },
+    "Redmi 15 5G": {
+      "Ripple Green": {
+        "image": "https://i02.appmifile.com/607_item_co/13/11/2025/41dac983a961a62e31844d1479c0b644.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Titan Gray": {
+        "image": "https://i02.appmifile.com/634_item_co/13/11/2025/ad57468a617922812e71d578d66e7656.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/61_item_cl/30/09/2025/2de5bb27c15c4974170f0bc6580146ad.png",
+        "source": "https://www.mi.com/cl/product-list/phone/redmi/"
+      }
+    },
+    "Redmi 15 4G": {
+      "Titan Gray": {
+        "image": "https://i02.appmifile.com/298_item_co/10/09/2025/8c1bfc6a765385f512f2cc65f840614e.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Sandy Purple": {
+        "image": "https://i02.appmifile.com/593_item_co/10/09/2025/55d6f02983d24349af94450112947e8a.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i05.appmifile.com/755_item_es/25/08/2025/dfb3510dff8ea941d5df0fca6335d689.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      }
+    },
+    "Redmi 15C 4G": {
+      "Verde menta": {
+        "image": "https://i02.appmifile.com/538_item_co/29/08/2025/6ad403eb678b31c75de0d24531a91bc5.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Twilight Orange": {
+        "image": "https://i02.appmifile.com/162_item_my/11/09/2025/bcb147a10b587e7261ee3f36222b1ce6.png",
+        "source": "https://www.mi.com/my/product-list/phone/redmi/"
+      },
+      "Moonlight Blue": {
+        "image": "https://i02.appmifile.com/115_item_my/11/09/2025/11aa13ea27680a8139c96715d844a29a.png",
+        "source": "https://www.mi.com/my/product-list/phone/redmi/"
+      }
+    },
+    "Redmi Note 14 Pro 5G": {
+      "Lavender Purple": {
+        "image": "https://i02.appmifile.com/515_item_co/22/01/2025/8af64adfc2a6c35a226f23f1f9e37b7b.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/918_item_co/22/01/2025/fb16304577eb3bdbcc4fd62a48ab7001.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Coral Green": {
+        "image": "https://i02.appmifile.com/198_item_mx/08/02/2025/ccec3c618bf99f5c90578762bef815ad.png",
+        "source": "https://www.mi.com/mx/product-list/phone/redmi/"
+      }
+    },
+    "Redmi Note 14 4G": {
+      "Lime Green": {
+        "image": "https://i02.appmifile.com/68_item_co/22/01/2025/ec779062e54043fa5178e93cfe4189dc.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Azul océano": {
+        "image": "https://i02.appmifile.com/572_item_co/22/01/2025/1b4c5b087a2a55842c6976ae92bc5a57.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/600_item_co/22/01/2025/1706a26c384b5756c81afd46179022a6.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Mist Purple": {
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-14/pc/img/stylish4.jpg",
+        "source": "https://www.mi.com/global/product/redmi-note-14/"
+      }
+    },
+    "Redmi 14C 4G": {
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/517_item_co/25/10/2024/7db14cfcc4bd04a5da313c8d16735944.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Sage Green": {
+        "image": "https://i02.appmifile.com/461_item_co/25/10/2024/7da9cfdce7e91cc734bb29d0b2dcd160.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Starry Blue": {
+        "image": "https://i02.appmifile.com/862_item_co/25/10/2024/9fb9e1d1cea767956b58a8e8ee244fab.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      }
+    },
+    "Redmi A3": {
+      "Forest Green (Olive Green)": {
+        "image": "https://i02.appmifile.com/184_item_co/08/10/2024/44219ca69354d79983ca5bdb0f87f41a.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Star Blue (Lake Blue)": {
+        "image": "https://i02.appmifile.com/398_item_co/08/10/2024/8b8990af34e242a32dc4fb5eb676056a.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/668_item_co/08/10/2024/afe33c27a519d6281b02a4c949afba4a.png",
+        "source": "https://www.mi.com/co/product-list/phone/redmi/"
+      }
+    },
+    "Poco M8": {
+      "Verde": {
+        "image": "https://i02.appmifile.com/410_item_co/30/12/2025/3bd2bce9357e6eafe5309fd8df55f880.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/339_item_co/30/12/2025/3527ae29670d45e8ca24d5f1f318f90e.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Plata": {
+        "image": "https://i02.appmifile.com/297_item_co/30/12/2025/dea60027388908ba7c06ea72bae4caee.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco M8 Pro": {
+      "Verde": {
+        "image": "https://i02.appmifile.com/355_item_co/30/12/2025/6dcfd19fe43c4b129a91101abf5a108c.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Plata": {
+        "image": "https://i02.appmifile.com/226_item_co/30/12/2025/145225f53202cb23b5a47d9c53174ed2.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/252_item_co/30/12/2025/7780fd12cf49f115c33a2c0943465b62.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco C85 4G": {
+      "Morado": {
+        "image": "https://i02.appmifile.com/346_item_co/11/08/2025/07ab804b0d365db9877de3293be278e0.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Verde": {
+        "image": "https://i02.appmifile.com/954_item_co/11/08/2025/fa7a4caa4862eead68dd75b6e5d1b75f.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/40_item_co/11/08/2025/418e3a3c902271a98449d0145b43c5e5.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco X7 Pro": {
+      "Verde": {
+        "image": "https://i02.appmifile.com/944_item_co/30/12/2024/b0f981caece65f3ae44fcffa4716ddcd.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco C75 4G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/842_item_co/30/10/2024/437c4ace30f7480bc2509dda2ad6bae7.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Dorado": {
+        "image": "https://i05.appmifile.com/59_item_uk/25/10/2024/bb7564ebe02e08e2d9a54a3bb6cfbaf8.png",
+        "source": "https://www.mi.com/uk/product-list/phone/poco/"
+      },
+      "Verde": {
+        "image": "https://i05.appmifile.com/617_item_uk/25/10/2024/65ca0ff07370fa8c957a21b1ca61fba2.png",
+        "source": "https://www.mi.com/uk/product-list/phone/poco/"
+      }
+    },
+    "Poco X6": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/766_item_co/08/10/2024/c176aad98a15d3b933449363e290bbcf.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Azul": {
+        "image": "https://i02.appmifile.com/287_item_co/08/10/2024/b5e7dff6716dadd5f41fce91bd2fc493.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco X6 Pro": {
+      "Gris": {
+        "image": "https://i02.appmifile.com/930_item_co/08/10/2024/806304712123f348302b96cee2952d7a.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/515_item_co/25/11/2024/ae329ac1ef295eff219526e7dc035f07.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "Poco F6": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/808_item_co/30/09/2024/33cb5a81ba298dbde6db98d1d66c8c56.png",
+        "source": "https://www.mi.com/co/product-list/phone/poco/"
+      }
+    },
+    "15 Ultra": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/611_item_co/11/03/2025/a69c31652527ccaca18927f1284b9d39.png",
+        "source": "https://www.mi.com/co/product-list/phone/xiaomi/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/902_item_co/11/03/2025/582133356525f0f861a9a0d338d3b7c5.png",
+        "source": "https://www.mi.com/co/product-list/phone/xiaomi/"
+      },
+      "Silver Chrome": {
+        "image": "https://i05.appmifile.com/72_item_uk/28/10/2025/f3bee71943adc2c90e00c2d27bf82159.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      }
+    },
+    "Poco X8s": {
+      "Azul": {
+        "image": "https://i02.appmifile.com/614_operatorx_operatorx_xm/13/10/2026/40efdb8df63fed409b22a2aedebe0008.png",
+        "source": "https://www.mi.com/mx/product-list/phone/"
+      },
+      "Blanco": {
+        "image": "https://i02.appmifile.com/515_operatorx_operatorx_xm/13/10/2026/0d29a1a8b82883ad29bc14704abb1dc0.png",
+        "source": "https://www.mi.com/mx/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/131_operatorx_operatorx_xm/13/10/2026/99ff23a0ebcacc8b1c1e812a136844b9.png",
+        "source": "https://www.mi.com/mx/product-list/phone/"
+      }
+    },
+    "Poco F8 Pro": {
+      "Azul": {
+        "image": "https://i05.appmifile.com/80_item_de/19/11/2025/4ffe3f7d3705aac1f3ced4649c714d39.png",
+        "source": "https://www.mi.com/mx/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i05.appmifile.com/890_item_de/19/11/2025/0534707ac955db4e51b3545bc925f0b5.png",
+        "source": "https://www.mi.com/mx/product-list/phone/"
+      },
+      "Plata titanio": {
+        "image": "https://i02.appmifile.com/749_item_mx/24/11/2025/3a33739faff5debcfb5a4f152d745b4b.png",
+        "source": "https://www.mi.com/mx/product-list/phone/poco/"
+      }
+    },
+    "Redmi Note 15 Pro 4G": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/709_item_mx/15/01/2026/d578592305911c20602a0c0e51dc9c77.png",
+        "source": "https://www.mi.com/mx/product-list/phone/redmi/"
+      },
+      "Titanio": {
+        "image": "https://i05.appmifile.com/505_item_es/12/01/2026/148f5d293767f2db44ab6bc224a29c4c.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      },
+      "Glacier Blue": {
+        "image": "https://i05.appmifile.com/279_item_es/26/12/2025/034863a875a80fbd4a67da9850be82b5.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      }
+    },
+    "Redmi Note 14 Pro 4G": {
+      "Azul océano": {
+        "image": "https://i02.appmifile.com/129_item_mx/10/02/2025/29d08316b2afc3cabc208768690b88fd.png",
+        "source": "https://www.mi.com/mx/product-list/phone/redmi/"
+      },
+      "Aurora Purple": {
+        "image": "https://i05.appmifile.com/663_item_uk/06/01/2025/88e3812486af72b50708b954d1239622.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      },
+      "Negro medianoche": {
+        "image": "https://i05.appmifile.com/677_item_uk/06/01/2025/349e85bbc1a1de0cfe0bb083cde08621.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      }
+    },
+    "Poco F7 Ultra": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/687_item_mx/25/03/2025/1854b21aaee7e5b91f5633dfa9d79d1a.png",
+        "source": "https://www.mi.com/mx/product-list/phone/poco/"
+      },
+      "Amarillo": {
+        "image": "https://i02.appmifile.com/988_item_mx/15/10/2025/e0c09b9323993d597798d5a2ea8e1b77.png",
+        "source": "https://www.mi.com/mx/product-list/phone/poco/"
+      }
+    },
+    "Poco F7 Pro": {
+      "Azul": {
+        "image": "https://i05.appmifile.com/289_item_de/26/03/2025/411e6e66fe1f19b9c6ee81daf362f7c0.png",
+        "source": "https://www.mi.com/mx/product-list/phone/poco/"
+      },
+      "Plata": {
+        "image": "https://i02.appmifile.com/27_item_cl/16/04/2025/0bebbe4d7302d6ad712d9645b19eb15d.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/827_item_cl/16/04/2025/856fd921f70f5c80238aa53a44bfe50b.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      }
+    },
+    "15T Pro": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/163_item_mx/05/09/2025/f1077374c62781308b814083ff276313.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Gris": {
+        "image": "https://i02.appmifile.com/878_item_mx/05/09/2025/327419001836aefaf9be2e555d1e1d0e.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Mocha Gold": {
+        "image": "https://i05.appmifile.com/647_item_es/15/09/2025/e67baec0561fca04a307af4f9459f1dd.png",
+        "source": "https://www.mi.com/es/product-list/phone/xiaomi/"
+      }
+    },
+    "14T Pro": {
+      "Titan Blue": {
+        "image": "https://i02.appmifile.com/623_item_mx/23/09/2024/57e6840ce9c7db6d655734a571fd8027.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Titan Gray": {
+        "image": "https://i02.appmifile.com/836_item_mx/23/09/2024/af6acef765a30bbc5604c686c2b806e9.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Titan Black": {
+        "image": "https://i02.appmifile.com/334_item_mx/23/09/2024/0fc2b610e8a098570a2fd730cb946e06.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      }
+    },
+    "14T": {
+      "Lemon Green": {
+        "image": "https://i02.appmifile.com/519_item_mx/23/09/2024/e1ab60b64322af632ac9489da1791cf7.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Titan Gray": {
+        "image": "https://i02.appmifile.com/862_item_mx/23/09/2024/0fba7e1fb44b02bdc3bb20b0a41eeb7c.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Titan Black": {
+        "image": "https://i02.appmifile.com/160_item_mx/23/09/2024/04fd93d2bf2702573d483dafd9aec1fd.png",
+        "source": "https://www.mi.com/mx/product-list/phone/xiaomi/"
+      },
+      "Titan Blue": {
+        "image": "https://i05.appmifile.com/562_item_uk/22/09/2024/48396c8ea750fd5033aae79b0325394b.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      }
+    },
+    "Redmi A5": {
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/394_item_cl/16/06/2025/f67758f098a79d8e10471fd7187b5042.png",
+        "source": "https://www.mi.com/cl/product-list/phone/redmi/"
+      },
+      "Azul océano": {
+        "image": "https://i05.appmifile.com/594_item_es/15/04/2025/d6462538aaa017eee8d199b863ac8822.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      },
+      "Sandy Gold": {
+        "image": "https://i05.appmifile.com/852_item_es/15/04/2025/4f300824a82a3c8be98f13dfc192e53d.png",
+        "source": "https://www.mi.com/es/product-list/phone/redmi/"
+      },
+      "Lake Green": {
+        "image": "https://i05.appmifile.com/297_item_uk/11/07/2025/d83bea6b1ebccf2a6d107fe24fe69b78.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      }
+    },
+    "Poco X7": {
+      "Plata": {
+        "image": "https://i02.appmifile.com/883_item_cl/16/04/2025/3b711c5980c798c54206361e1bfddf90.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/558_item_cl/16/04/2025/e631e027bb960006499d8d441141d44d.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      },
+      "Verde": {
+        "image": "https://i02.appmifile.com/853_item_cl/16/04/2025/03738ac0ce0bbaec46b1c967a2abe10f.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      }
+    },
+    "Poco F7": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/294_item_cl/14/07/2025/052f86d572fa9986a2fb32ca92c13a6e.png",
+        "source": "https://www.mi.com/cl/product-list/phone/poco/"
+      },
+      "Negro": {
+        "image": "https://i05.appmifile.com/270_item_uk/20/06/2025/9bfe63b015548b27b47818344a474788.png",
+        "source": "https://www.mi.com/uk/product-list/phone/poco/"
+      }
+    },
+    "15T": {
+      "Negro": {
+        "image": "https://i02.appmifile.com/841_item_cl/16/09/2025/af1bff8a69eb40188038354f64d05bb0.png",
+        "source": "https://www.mi.com/cl/product-list/phone/xiaomi/"
+      },
+      "Gris": {
+        "image": "https://i05.appmifile.com/524_item_es/15/09/2025/199d7e2406a1dabb68e4c1930886129a.png",
+        "source": "https://www.mi.com/es/product-list/phone/xiaomi/"
+      },
+      "Rose Gold": {
+        "image": "https://i05.appmifile.com/629_item_es/15/09/2025/baf2bb0c44957f74325df9865f50aaaa.png",
+        "source": "https://www.mi.com/es/product-list/phone/xiaomi/"
+      }
+    },
+    "Redmi 13C 5G": {
+      "Twilight Blue": {
+        "image": "https://i05.appmifile.com/198_item_uk/03/09/2024/4d36c56e097d729085991394e2c4e721.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      },
+      "Starry Silver": {
+        "image": "https://i05.appmifile.com/544_item_uk/03/09/2024/3e11a139f2dd61d03c0d73a174b793d6.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      },
+      "Negro estelar": {
+        "image": "https://i05.appmifile.com/331_item_uk/03/09/2024/f83a7f149abab46416be6f281e6ee485.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      }
+    },
+    "Redmi Note 13 Pro 5G": {
+      "Aurora Purple (Coral Purple)": {
+        "image": "https://i05.appmifile.com/735_item_uk/16/02/2024/1190124a8dd202366319e1298d637a63.png",
+        "source": "https://www.mi.com/uk/product-list/phone/redmi/"
+      }
+    },
+    "Poco F6 Pro": {
+      "Negro": {
+        "image": "https://i05.appmifile.com/184_item_uk/19/08/2024/e685c75c03ee06d287f5f6551431cd6c.png",
+        "source": "https://www.mi.com/uk/product-list/phone/poco/"
+      },
+      "Blanco": {
+        "image": "https://i05.appmifile.com/67_item_uk/19/08/2024/a51de90cd2b6196625fbb1b8ae354956.png",
+        "source": "https://www.mi.com/uk/product-list/phone/poco/"
+      }
+    },
+    "Mix Flip": {
+      "Negro": {
+        "image": "https://i05.appmifile.com/852_item_uk/22/09/2024/cb49fa5aeb92898abf8c221ac87ef94b.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      },
+      "Morado": {
+        "image": "https://i02.appmifile.com/849_item_my/14/10/2024/8d6ac0e8c8a1895dec3c633c17c8cea6.png",
+        "source": "https://www.mi.com/my/product-list/phone/xiaomi/"
+      }
+    },
+    "14 Ultra": {
+      "Blanco": {
+        "image": "https://i05.appmifile.com/242_item_uk/21/02/2024/0cfdb417a9fadaad80819f379ad15a1e.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      },
+      "Negro": {
+        "image": "https://i05.appmifile.com/856_item_uk/21/02/2024/d0d81f33dec4af6db73cdf0cc6a02d3a.png",
+        "source": "https://www.mi.com/uk/product-list/phone/xiaomi/"
+      }
+    },
+    "18 Pro": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/863_item_my/13/11/2026/79760e2f33a28ea0ef59cd5b4f6792cf.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/823_item_my/13/11/2026/3de99d1a5bfb93142ef0153be5d73240.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      }
+    },
+    "18 Pro Max": {
+      "Blanco": {
+        "image": "https://i02.appmifile.com/125_item_my/13/11/2026/ae2c09ee3cd03f20cec3b91b8add5c61.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      },
+      "Negro": {
+        "image": "https://i02.appmifile.com/393_item_my/13/11/2026/6f82b66273192b49becd38cebae7214d.png",
+        "source": "https://www.mi.com/my/product-list/phone/"
+      }
+    },
+    "Redmi Note 13 4G": {
+      "Verde menta": {
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13/PC/intenseColor_green_out.png",
+        "source": "https://www.mi.com/global/product/redmi-note-13/"
+      },
+      "Azul hielo": {
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13/PC/intenseColor_blue_out.png",
+        "source": "https://www.mi.com/global/product/redmi-note-13/"
+      },
+      "Negro medianoche": {
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13/PC/intenseColor_black_out.png",
+        "source": "https://www.mi.com/global/product/redmi-note-13/"
+      }
+    }
+  },
+  "Honor": {
+    "100": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100/honor-100-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100/honor-100-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100/"
+      },
+      "Violeta": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100/honor-100-id-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100/"
+      }
+    },
+    "300": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300/honor-300-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300/honor-300-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300/honor-300-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300/honor-300-id-populer-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300/"
+      },
+      "Gris": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300/honor-300-id-gary-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300/"
+      }
+    },
+    "500": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500/honor-500-id-balck-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500/honor-500-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500/honor-500-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500/honor-500-id-pink-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500/"
+      }
+    },
+    "70 Lite": {
+      "Azul océano": {
+        "image": "https://www-file.honor.com/content/dam/honor/uk/specs/smartphone/honor-70-lite/honor-70-lite-blue.png",
+        "source": "https://www.honor.com/uk/phones/honor-70-lite/spec/"
+      },
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/uk/specs/smartphone/honor-70-lite/honor-70-lite-silver.png",
+        "source": "https://www.honor.com/uk/phones/honor-70-lite/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/uk/specs/smartphone/honor-70-lite/honor-70-lite-black.png",
+        "source": "https://www.honor.com/uk/phones/honor-70-lite/spec/"
+      }
+    },
+    "80 Pro Flat": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-80-pro-flat/honor-80-pro-black-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-80-pro-flat/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-80-pro-flat/honor-80-pro-flat-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-80-pro-flat/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-80-pro-flat/honor-80-pro-pink-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-80-pro-flat/"
+      }
+    },
+    "90 GT": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-90-gt/honor-90-gt-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-90-gt/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-90-gt/honor-90-gt-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-90-gt/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-90-gt/honor-90-gt-id-golden-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-90-gt/"
+      }
+    },
+    "90 Pro": {
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-90-pro/honor-90-pro-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-90-pro/"
+      },
+      "Diamond Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-90-pro/honor-90-pro-silver-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-90-pro/"
+      }
+    },
+    "100 Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100-pro/honor-100-pro-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100-pro/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100-pro/honor-100-pro-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100-pro/"
+      },
+      "Violeta": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-100-pro/honor-100-pro-id-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-100-pro/"
+      }
+    },
+    "300 Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300-pro/honor-300-pro-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300-pro/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300-pro/honor-300-pro-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300-pro/"
+      }
+    },
+    "300 Ultra": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300-ultra/honor-300-ultra-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300-ultra/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-300-ultra/honor-300-ultra-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-300-ultra/"
+      }
+    },
+    "400 (China)": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/cn/honor-400-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/cn/honor-400-id-gary-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/cn/honor-400-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/cn/honor-400-id-pink-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400/"
+      }
+    },
+    "400 Pro (China)": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/cn/honor-400-pro-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400-pro/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/cn/honor-400-pro-id-gary-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400-pro/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/cn/honor-400-pro-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400-pro/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/cn/honor-400-pro-id-pink-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-400-pro/"
+      }
+    },
+    "500 Pro (China)": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500-pro/honor-500-pro-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500-pro/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500-pro/honor-500-pro-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500-pro/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500-pro/honor-500-pro-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500-pro/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-500-pro/honor-500-pro-id-pink-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-500-pro/"
+      }
+    },
+    "Magic6": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-Magic6/honor-magic6-id-black-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-Magic6/honor-magic6-id-green-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-Magic6/honor-magic6-id-cyan-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-Magic6/honor-magic6-id-purple-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-Magic6/honor-magic6-id-white-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6/"
+      }
+    },
+    "Magic6 Ultimate": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic6-ultimate/honor-magic6-ultimate-black-id-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6-ultimate/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic6-ultimate/honor-magic6-ultimate-purple-id-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6-ultimate/"
+      }
+    },
+    "Magic8": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8/magic8-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8/magic8-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8/magic8-id-gold-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8/"
+      },
+      "Menta": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8/magic8-id-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8/"
+      }
+    },
+    "Magic8 Pro Air": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro-air/honor-magic8-pro-air-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-pro-air/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro-air/honor-magic8-pro-air-id-gray-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-pro-air/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro-air/honor-magic8-pro-air-id-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-pro-air/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro-air/honor-magic8-pro-air-id-orange-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-pro-air/"
+      }
+    },
+    "Magic8 RSR Porsche Design": {
+      "Violeta": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-rsr-porsche-design/honor-magic8-rsr-porsche-design-zi-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-rsr-porsche-design/"
+      },
+      "Gris": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-rsr-porsche-design/honor-magic8-rsr-porsche-design-hui-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-rsr-porsche-design/"
+      }
+    },
+    "Play 8T": {
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play8t/honor-play8t-green-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play8t/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play8t/honor-play8t-silver-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play8t/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play8t/honor-play8t-black-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play8t/"
+      }
+    },
+    "Play 50 Plus": {
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-50-plus/honor-changwan-50-plus-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-50-plus/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-50-plus/honor-changwan-50-plus-slive-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-50-plus/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-50-plus/honor-changwan-50-plus-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-50-plus/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-50-plus/honor-changwan-50-plus-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-50-plus/"
+      }
+    },
+    "Play 60": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60/honor-changwan-60-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60/honor-changwan-60-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60/honor-changwan-60-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60/"
+      }
+    },
+    "Play 60 Plus": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60-plus/honor-changwan-60-plus-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60-plus/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60-plus/honor-changwan-60-plus-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60-plus/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60-plus/honor-changwan-60-plus-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60-plus/"
+      }
+    },
+    "Play 60A": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60a/honor-changwan-60a-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60a/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60a/honor-changwan-60a-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60a/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-60a/honor-changwan-60a-cyan-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-60a/"
+      }
+    },
+    "Play 80": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80/honor-changwan-80-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80/honor-changwan-80-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80/"
+      },
+      "Azure": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80/honor-changwan-80-cyan-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80/"
+      }
+    },
+    "Play 80 Plus": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-plus/honor-changwan-80-plus-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-plus/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-plus/honor-changwan-80-plus-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-plus/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-plus/honor-changwan-80-plus-golden-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-plus/"
+      }
+    },
+    "Play 80 Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-pro/honor-changwan-80-pro-b-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-pro/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-pro/honor-changwan-80-pro-w-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-pro/"
+      },
+      "Azure": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-changwan-80-pro/honor-changwan-80-pro-c-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-changwan-80-pro/"
+      }
+    },
+    "Play7T": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t/honor-play7t-black-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t/honor-play7t-blue-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t/honor-play7t-silver-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t/"
+      }
+    },
+    "Play7T Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t-pro/honor-play7t-pro-black-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t-pro/"
+      },
+      "Dark Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t-pro/honor-play7t-pro-green-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t-pro/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play7t-pro/honor-play7t-pro-silver-pc-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play7t-pro/"
+      }
+    },
+    "Play9C (China)": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play9c/honor-play9c-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play9c/"
+      }
+    },
+    "Play9T": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play9t/honor-play9t-black-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play9t/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play9t/honor-play9t-white-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play9t/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play9t/honor-play9t-green-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play9t/"
+      }
+    },
+    "Play10 5G": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/cn/honor-play10-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play10/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/cn/honor-play10-gold-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play10/"
+      }
+    },
+    "Play10C": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10c/honor-play10c-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play10c/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10c/honor-play10c-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play10c/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10c/honor-play10c-id-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play10c/"
+      }
+    },
+    "Play11": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11/honor-play11-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11/honor-play11-silver-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11/honor-play11-gold-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11/honor-play11-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11/"
+      }
+    },
+    "Play11 Plus": {
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11-plus/honor-play11-plus-grey-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11-plus/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play11-plus/honor-play11-plus-glog-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-play11-plus/"
+      }
+    },
+    "Win": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win/honor-win-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win/honor-win-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win/honor-win-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win/"
+      }
+    },
+    "Win RT": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt/honor-win-rt-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt/honor-win-rt-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt/honor-win-rt-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt/"
+      }
+    },
+    "Win Turbo": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo/honor-win-turbo-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo/honor-win-turbo-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo/honor-win-turbo-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo/"
+      }
+    },
+    "Win Turbo2": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo2/honor-win-turbo2-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo2/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo2/honor-win-turbo2-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo2/"
+      },
+      "Blue/Red": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-turbo2/honor-win-turbo2-id-win-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-turbo2/"
+      }
+    },
+    "Win2": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win2/honor-win2-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win2/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win2/honor-win2-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win2/"
+      },
+      "Blue/Red": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win2/honor-win2-yingxiao-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win2/"
+      }
+    },
+    "Win2 RT": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt2/honor-win-rt2-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt2/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt2/honor-win-rt2-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt2/"
+      },
+      "Blue/Red": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-win-rt2/honor-win-rt2-yingxiao-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-win-rt2/"
+      }
+    },
+    "X40 GT Racing": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x40-gt-plus/honor-x40-black-id-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-x40-gt-plus/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x40-gt-plus/honor-x40-silve-id-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-x40-gt-plus/"
+      }
+    },
+    "X50": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50/honor-x50-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50/honor-x50-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50/honor-x50-silvery-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50/honor-x50-orange-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50/"
+      }
+    },
+    "X50 GT": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50-gt/honor-x50-gt-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50-gt/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50-gt/honor-x50-gt-id-silvery-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50-gt/"
+      }
+    },
+    "X50 Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50-pro/honor-x50-pro-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50-pro/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50-pro/honor-x50-pro-id-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50-pro/"
+      }
+    },
+    "X50i": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i/honor-x50i-pc-back-black.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i/honor-x50i-pc-back-pink.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i/"
+      },
+      "Azul claro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i/honor-x50i-pc-back-blue.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i/"
+      }
+    },
+    "X50i+": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i-/honor-x50i-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i-plus/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i-/honor-x50i-cyan-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i-plus/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i-/honor-x50i-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i-plus/"
+      },
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x50i-/honor-x50i-pink-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x50i-plus/"
+      }
+    },
+    "X60": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60/honor-x60-id-b-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60/honor-x60-id-c-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60/"
+      }
+    },
+    "X60 GT": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-gt/honor-x60-gt-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-gt/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-gt/honor-x60-gt-id-silver-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-gt/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-gt/honor-x60-gt-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-gt/"
+      }
+    },
+    "X60 Pro": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-pro/honor-x60-pro-id-b-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-pro/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-pro/honor-x60-pro-id-c-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-pro/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60-pro/honor-x60-pro-id-o-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60-pro/"
+      }
+    },
+    "X60i": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60i/honor-x60i-black-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60i/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60i/honor-x60i-blue-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60i/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60i/honor-x60i-purple-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60i/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x60i/honor-x60i-white-id-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x60i/"
+      }
+    },
+    "X70": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70/honor-x70-b-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70/honor-x70-g-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70/honor-x70-w-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70/"
+      },
+      "Rojo": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70/honor-x70-r-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70/"
+      }
+    },
+    "X70 Refresh": {
+      "Sunrise Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70-new/honor-x70-new-g-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70-new/"
+      },
+      "Vermilion Red": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70-new/honor-x70-new-r-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70-new/"
+      },
+      "Bamboo Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70-new/honor-x70-new-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70-new/"
+      },
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70-new/honor-x70-new-w-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70-new/"
+      },
+      "Phantom Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70-new/honor-x70-new-b-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70-new/"
+      }
+    },
+    "X70i": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70i/honor-x70i-id-black-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70i/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70i/honor-x70i-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70i/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70i/honor-x70i-id-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70i/"
+      },
+      "Verde menta": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x70i/honor-x70i-id-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-x70i/"
+      }
+    },
+    "X8a": {
+      "Cyan Lake": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x8a/honor-x8a-lake.png",
+        "source": "https://www.honor.com/global/phones/honor-x8a/spec/"
+      },
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x8a/honor-x8a-sliver.png",
+        "source": "https://www.honor.com/global/phones/honor-x8a/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x8a/honor-x8a-black.png",
+        "source": "https://www.honor.com/global/phones/honor-x8a/spec/"
+      }
+    },
+    "90": {
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/products/smartphone/honor-90/specs/honor-90-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-90/spec/"
+      },
+      "Peacock Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/products/smartphone/honor-90/specs/honor-90-blue-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-90/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/products/smartphone/honor-90/specs/honor-90-green-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-90/spec/"
+      },
+      "Diamond Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/products/smartphone/honor-90/specs/honor-90-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-90/spec/"
+      }
+    },
+    "200": {
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-200/honor-200-white-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-200/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-200/honor-200-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-200/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200/honor-200-cyan-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-200/spec/"
+      },
+      "Coral Pink": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200/honor-200-pink-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-200/spec/"
+      }
+    },
+    "400": {
+      "Tidal Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/honor-400-id-blue-back.png",
+        "source": "https://www.honor.com/global/phones/honor-400/spec/"
+      },
+      "Desert Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/honor-400-id-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400/spec/"
+      },
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/honor-400-id-gary-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400/honor-400-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400/spec/"
+      }
+    },
+    "600": {
+      "Golden White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600/honor-600-id-white-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600/spec/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600/honor-600-id-orange-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600/honor-600-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600/spec/"
+      }
+    },
+    "90 Lite": {
+      "Cyan Lake": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-90-lite/honor-90-lite-lake-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-90-lite/spec/"
+      },
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-90-lite/honor-90-lite-silver-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-90-lite/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-90-lite/honor-90-lite-black-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-90-lite/spec/"
+      }
+    },
+    "200 Lite": {
+      "Azul estelar": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200-lite/honor-200-lite-blue.png",
+        "source": "https://www.honor.com/pe/phones/honor-200-lite/spec/"
+      },
+      "Aquamarino": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200-lite/honor-200-lite-cyan.png",
+        "source": "https://www.honor.com/pe/phones/honor-200-lite/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200-lite/honor-200-lite-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-200-lite/spec/"
+      }
+    },
+    "200 Pro": {
+      "Rosa": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-200-Pro/honor-200-pro-id-pink-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-200-pro/"
+      },
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-200-pro/honor-200-pro-id-white-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-200-pro/spec/"
+      },
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200-pro/honor-200-pro-cyan-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-200-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-200-pro/honor-200-pro-black-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-200-pro/spec/"
+      }
+    },
+    "200 Smart": {
+      "Verde bosque": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-200-smart/honor-200-smart-green.png",
+        "source": "https://www.honor.com/global/phones/honor-200-smart/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-200-smart/honor-200-smart-black.png",
+        "source": "https://www.honor.com/global/phones/honor-200-smart/spec/"
+      }
+    },
+    "400 Lite": {
+      "Marrs Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-lite/honor-400-lite-id-green-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400-lite/spec/"
+      },
+      "Velvet Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-lite/honor-400-lite-id-balck-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400-lite/spec/"
+      },
+      "Velvet Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-lite/honor-400-lite-id-gary-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400-lite/spec/"
+      }
+    },
+    "400 Pro": {
+      "Tidal Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/honor-400-pro-id-blue-back.png",
+        "source": "https://www.honor.com/global/phones/honor-400-pro/spec/"
+      },
+      "Lunar Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/honor-400-pro-id-gary-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400-pro/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-pro/honor-400-pro-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-400-pro/spec/"
+      }
+    },
+    "400 Smart 5G": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-400-smart-5g/honor-400-smart-5g-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-400-smart-5g/spec/"
+      }
+    },
+    "600 Elite 5G": {
+      "Dorado Desierto": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-elite-5g/honor-600-elite-5g-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-elite-5g/spec/"
+      },
+      "Negro Terciopelo": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-elite-5g/honor-600-elite-5g-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-elite-5g/spec/"
+      },
+      "Plata Meteoro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-elite-5g/honor-600-elite-5g-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-elite-5g/spec/"
+      }
+    },
+    "600 Lite": {
+      "Vital Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-green-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-lite/spec/"
+      },
+      "Desert Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-gold-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-lite/spec/"
+      },
+      "Velvet Gray": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-grey-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-lite/spec/"
+      },
+      "Velvet Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-lite/spec/"
+      }
+    },
+    "600 Pro": {
+      "Golden White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-pro/honor-600-pro-id-white-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-pro/spec/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-pro/honor-600-pro-id-orange-back.png",
+        "source": "https://www.honor.com/global/phones/honor-600-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-pro/honor-600-pro-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-pro/spec/"
+      }
+    },
+    "600 Smart": {
+      "Misty Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-smart/honor-600-smart-purple-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-smart/spec/"
+      },
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-smart/honor-600-smart-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600-smart/spec/"
+      }
+    },
+    "600e": {
+      "Vital Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-green-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600e/spec/"
+      },
+      "Desert Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600e/spec/"
+      },
+      "Velvet Gray": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-id-grey-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-600e/spec/"
+      }
+    },
+    "Magic V2": {
+      "Silk Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic-v2/honor-magic-2-spec-purple.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v2/spec/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic-v2/honor-magic-2-spec-gold.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v2/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic-v2/honor-magic-2-spec-elegant-black.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v2/spec/"
+      }
+    },
+    "Magic V2 RSR Porsche Design": {
+      "Agate Gray": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic-v2-rsr-porsche-design/honor-magic-v2-rsr-porsche-design-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v2-rsr-porsche-design/spec/"
+      }
+    },
+    "Magic V3": {
+      "Tundra Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic-v3/honor-magic-v3-id-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic-v3/spec/"
+      }
+    },
+    "Magic V5": {
+      "Dawn Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v5/honor-magic-v5-id-gold.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v5/spec/"
+      },
+      "Reddish Brown": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v5/honor-magic-v5-id-orange.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v5/spec/"
+      },
+      "Ivory White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v5/honor-magic-v5-id-white.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v5/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v5/honor-magic-v5-id-black.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v5/spec/"
+      }
+    },
+    "Magic V6": {
+      "Rojo": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v6/honor-magic-v5-id-red.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v6/spec/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v6/honor-magic-v5-id-gold.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v6/spec/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v6/honor-magic-v5-id-white.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v6/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic-v6/honor-magic-v5-id-black.png",
+        "source": "https://www.honor.com/global/phones/honor-magic-v6/spec/"
+      }
+    },
+    "Magic Vs": {
+      "Cian": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic-vs/honor-magic-vs-spec-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic-vs/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic-vs/honor-magic-vs-spec-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic-vs/spec/"
+      }
+    },
+    "Magic5": {
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5/honor-magic5-green-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5/honor-magic5-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5/honor-magic5-orangr-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5/"
+      },
+      "Glacier Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic5/honor-magic5-blue-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic5/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic5/honor-magic5-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic5/spec/"
+      }
+    },
+    "Magic5 Lite": {
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic5-lite/honor-magic5-lite-gl.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic5-lite/spec/"
+      },
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic5-lite/honor-magic5-lite-s.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic5-lite/spec/"
+      }
+    },
+    "Magic5 Pro": {
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5-pro/honor-magic5-pro-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5-pro/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5-pro/honor-magic5-pro-purple-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5-pro/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic5-pro/honor-magic5-pro-orange-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic5-pro/"
+      },
+      "Meadow Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic5-pro/honor-magic5-pro-green-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic5-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic5-pro/honor-magic5-pro-black-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic5-pro/spec/"
+      }
+    },
+    "Magic5 Ultimate": {
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic5-ultimate/honor-magic5-ultimate-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic5-ultimate/spec/"
+      },
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic5-ultimate/honor-magic5-ultimate-orange-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic5-ultimate/spec/"
+      }
+    },
+    "Magic6 Lite": {
+      "Sunrise Orange": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x9b/honor-x9b-spec-orange.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic6-lite/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x9b/honor-x9b-spec-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic6-lite/spec/"
+      }
+    },
+    "Magic6 Pro": {
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic6-pro/honor-magic6-pro-id-cyan-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6-pro/"
+      },
+      "Morado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic6-pro/honor-magic6-pro-id-purple-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6-pro/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic6-pro/honor-magic6-pro-id-white-back.webp",
+        "source": "https://www.honor.com/cn/phones/honor-magic6-pro/"
+      },
+      "Verde": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic6-pro/honor-magic6-pro-green-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic6-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic6-pro/honor-magic6-pro-black-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic6-pro/spec/"
+      }
+    },
+    "Magic6 RSR Porsche Design": {
+      "Frozen Berry": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic6-rsr-porsche-design/honor-magic6-rsr-porsche-design-pink-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic6-rsr-porsche-design/spec/"
+      },
+      "Agate Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-magic6-rsr-porsche-design/honor-magic6-rsr-porsche-design-grey-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-magic6-rsr-porsche-design/spec/"
+      }
+    },
+    "Magic7": {
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7/honor-magic7-id-blue-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic7/"
+      },
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7/honor-magic7-id-gold-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic7/"
+      },
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7/honor-magic7-id-white-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7/spec/"
+      },
+      "Gris": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7/honor-magic7-id-gary-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7/honor-magic7-id-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7/spec/"
+      }
+    },
+    "Magic7 Lite": {
+      "Titanium Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic7-lite/honor-magic7-lite-purple.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic7-lite/spec/"
+      },
+      "Titanium Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic7-lite/honor-magic7-lite-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic7-lite/spec/"
+      },
+      "Jade Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-magic7-lite/honor-magic7-lite-cyan.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic7-lite/spec/"
+      }
+    },
+    "Magic7 Pro": {
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-pro/honor-magic7-pro-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic7-pro/"
+      },
+      "Breeze Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-pro/honor-magic7-pro-id-blue-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7-pro/spec/"
+      },
+      "Lunar shadow Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-pro/honor-magic7-pro-id-gary-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic7-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-pro/honor-magic7-pro-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic7-pro/spec/"
+      }
+    },
+    "Magic7 RSR Porsche Design": {
+      "Provence": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-rsr-porsche-design/honor-magic7-rsr-id-populer-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7-rsr-porsche-design/spec/"
+      },
+      "Agate Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic7-rsr-porsche-design/honor-magic7-rsr-id-gary-back.png",
+        "source": "https://www.honor.com/global/phones/honor-magic7-rsr-porsche-design/spec/"
+      }
+    },
+    "Magic8 Lite": {
+      "Verde bosque": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-green-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic8-lite/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic8-lite/spec/"
+      }
+    },
+    "Magic8 Pro": {
+      "Blanco": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-id-white-back.png",
+        "source": "https://www.honor.com/cn/phones/honor-magic8-pro/"
+      },
+      "Sky Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/cn/magic8-pro-id-green-back-new.png",
+        "source": "https://www.honor.com/global/phones/honor-magic8-pro/spec/"
+      },
+      "Sunrise Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-id-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic8-pro/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-magic8-pro/spec/"
+      }
+    },
+    "Robot Phone": {
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-robot-phone/honor-robot-phone-silver-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-robot-phone/spec/"
+      },
+      "Gris": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-robot-phone/honor-robot-phone-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-robot-phone/spec/"
+      }
+    },
+    "X5": {
+      "Sunrise Orange": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x5/honor-x5-orange-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x5/spec/"
+      },
+      "Azul océano": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x5/honor-x5-blue-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x5/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x5/honor-x5-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x5/spec/"
+      }
+    },
+    "X5 Plus": {
+      "Cyan Lake": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x5-plus/honor-x5plus-lake-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x5-plus/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x5-plus/honor-x5plus-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x5-plus/spec/"
+      }
+    },
+    "X5b": {
+      "Azul océano": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-blue-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b/spec/"
+      },
+      "Starry Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-purple-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-balck-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b/spec/"
+      }
+    },
+    "X5b Plus": {
+      "Azul océano": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-blue-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b-plus/spec/"
+      },
+      "Starry Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-purple-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b-plus/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5b/honor-x5b-id-balck-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5b-plus/spec/"
+      }
+    },
+    "X5c": {
+      "Tidal Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-blue-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x5c/spec/"
+      },
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-cyan-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c/spec/"
+      },
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c/spec/"
+      }
+    },
+    "X5c Plus": {
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-cyan-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c-plus/spec/"
+      },
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c-plus/spec/"
+      },
+      "and Midnight Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5c/honor-x5c-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x5c-plus/spec/"
+      }
+    },
+    "X5d": {
+      "Tidal Blue": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-blue-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x5d/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x5d/spec/"
+      }
+    },
+    "X5d Plus": {
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d-plus/honor-x5d-plus-silvery-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x5d-plus/spec/"
+      },
+      "and Midnight Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d-plus/honor-x5d-plus-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x5d-plus/spec/"
+      }
+    },
+    "X6a": {
+      "Cyan Lake": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6a/honor-x6a-cyan-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6a/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6a/honor-x6a-black-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6a/spec/"
+      }
+    },
+    "X6a Plus": {
+      "Púrpura Estelar": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6a-plus/honor-x6a-plus-purple-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6a-plus/spec/"
+      },
+      "Plata Estelar": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6a-plus/honor-x6a-plus-blue-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6a-plus/spec/"
+      }
+    },
+    "X6b 4G": {
+      "Verde bosque": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x6b/honor-x6b-green-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x6b/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x6b/honor-x6b-black-spec.png",
+        "source": "https://www.honor.com/global/phones/honor-x6b/spec/"
+      },
+      "Starry Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b/honor-x6b-purple-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b/spec/"
+      },
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b/honor-x6b-cyan-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b/spec/"
+      }
+    },
+    "X6b 5G": {
+      "Verde bosque": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b-5g/honor-x6b-5g-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b-5g/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b-5g/honor-x6b-5g-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b-5g/spec/"
+      }
+    },
+    "X6b Plus": {
+      "Verde Foresta": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b-plus/honor-x6b-green-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b-plus/spec/"
+      },
+      "Morado Estelar": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x6b-plus/honor-x6b-purple-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6b-plus/spec/"
+      }
+    },
+    "X6c": {
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6c/honor-x6c-g-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6c/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6c/honor-x6c-b-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6c/spec/"
+      },
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6c/honor-x6c-w-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6c/spec/"
+      }
+    },
+    "X6e": {
+      "Sunrise Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6e/honor-x6e-id-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6e/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6e/honor-x6e-id-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x6e/spec/"
+      }
+    },
+    "X7a": {
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7a/honor-x7a-sliver.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7a/spec/"
+      },
+      "Azul océano": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7a/honor-x7a-blue.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7a/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7a/honor-x7a-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7a/spec/"
+      }
+    },
+    "X7b 4G": {
+      "Flowing Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7b/honor-x7b-spec-silvery.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7b/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7b/honor-x7b-spec-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7b/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7b/honor-x7b-spec-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7b/spec/"
+      }
+    },
+    "X7b 5G": {
+      "Crystal Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x7b-5g/honor-x7b-5g-silver.png",
+        "source": "https://www.honor.com/global/phones/honor-x7b-5g/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x7b-5g/honor-x7b-5g-green.png",
+        "source": "https://www.honor.com/global/phones/honor-x7b-5g/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x7b-5g/honor-x7b-5g-black.png",
+        "source": "https://www.honor.com/global/phones/honor-x7b-5g/spec/"
+      }
+    },
+    "X7c 4G": {
+      "Verde foresta": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7c/honor-x7c-green.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7c/spec/"
+      },
+      "Blanco lunar": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7c/honor-x7c-white.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7c/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x7c/honor-x7c-black.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7c/spec/"
+      }
+    },
+    "X7d 4G": {
+      "Desert Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-gold-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x7d/spec/"
+      },
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-cyan-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7d/spec/"
+      },
+      "Meteor Silver": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-silver-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7d/spec/"
+      },
+      "Velvet Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7d/spec/"
+      }
+    },
+    "X7e": {
+      "Naranja": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e/honor-x7e-orange-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7e/spec/"
+      },
+      "Azul": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e/honor-x7e-blue-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7e/spec/"
+      },
+      "Negro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e/honor-x7e-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7e/spec/"
+      }
+    },
+    "X7e Plus 4G": {
+      "Sunrise Orange": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e-plus/honor-x7e-plus-id-orange-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x7e-plus/spec/"
+      },
+      "Desert Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e-plus/honor-x7e-plus-id-gold-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x7e-plus/spec/"
+      },
+      "Velvet Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e-plus/honor-x7e-plus-id-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x7e-plus/spec/"
+      }
+    },
+    "X7e Plus 5G": {
+      "Dorado": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e-plus-5g/honor-x7e-plus-5g-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7e-plus-5g/spec/"
+      },
+      "Plata": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e-plus-5g/honor-x7e-plus-5g-grey-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x7e-plus-5g/spec/"
+      }
+    },
+    "X8b": {
+      "Aquamarino": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8b/honor-x8b-cyan-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8b/spec/"
+      },
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8b/honor-x8b-silver-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8b/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8b/honor-x8b-back-spec.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8b/spec/"
+      }
+    },
+    "X8c": {
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x8c/honor-x8c-w.png",
+        "source": "https://www.honor.com/global/phones/honor-x8c/spec/"
+      },
+      "Marrs Green": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8c/honor-x8c-g.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8c/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8c/honor-x8c-b.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8c/spec/"
+      },
+      "Cloud Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/pe/specs/smartphone/honor-x8c/honor-x8c-p.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8c/spec/"
+      }
+    },
+    "X8d": {
+      "Azul claro": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x8d/honor-x8d-blue-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8d/spec/"
+      },
+      "Velvet Grey": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x8d/honor-x8d-grey-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8d/spec/"
+      },
+      "Velvet Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x8d/honor-x8d-black-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8d/spec/"
+      }
+    },
+    "X8e s": {
+      "Dorado Duna": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x8e-s/honor-x8e-s-gold-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8e-s/spec/"
+      },
+      "Negro Terciopelo": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x8e-s/honor-x8e-sblack-back.png",
+        "source": "https://www.honor.com/pe/phones/honor-x8e-s/spec/"
+      }
+    },
+    "X9a": {
+      "Plata titanio": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9a/honor-x9a-s.png",
+        "source": "https://www.honor.com/global/phones/honor-x9a/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9a/honor-x9a-gl.png",
+        "source": "https://www.honor.com/global/phones/honor-x9a/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9a/honor-x9a-bl.png",
+        "source": "https://www.honor.com/global/phones/honor-x9a/spec/"
+      }
+    },
+    "X9b": {
+      "Sunrise Orange": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9b/honor-x9b-spec-orange.png",
+        "source": "https://www.honor.com/global/phones/honor-x9b/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9b/honor-x9b-spec-black.png",
+        "source": "https://www.honor.com/global/phones/honor-x9b/spec/"
+      },
+      "Verde esmeralda": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9b/honor-x9b-spec-green.png",
+        "source": "https://www.honor.com/global/phones/honor-x9b/spec/"
+      }
+    },
+    "X9c": {
+      "Titanium Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9c/honor-x9c-purple.png",
+        "source": "https://www.honor.com/global/phones/honor-x9c/spec/"
+      },
+      "Titanium Black": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9c/honor-x9c-black.png",
+        "source": "https://www.honor.com/global/phones/honor-x9c/spec/"
+      },
+      "Jade Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9c/honor-x9c-cyan.png",
+        "source": "https://www.honor.com/global/phones/honor-x9c/spec/"
+      }
+    },
+    "X9c Smart": {
+      "Ocean Cyan": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9c-smart/honor-x9c-smart-cyan.png",
+        "source": "https://www.honor.com/global/phones/honor-x9c-smart/spec/"
+      },
+      "Moonlight White": {
+        "image": "https://www-file.honor.com/content/dam/honor/global/specs/smartphone/honor-x9c-smart/honor-x9c-smart-white.png",
+        "source": "https://www.honor.com/global/phones/honor-x9c-smart/spec/"
+      }
+    },
+    "X9d": {
+      "Reddish Brown": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9d/honor-x9d-red-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9d/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9d/honor-x9d-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9d/spec/"
+      },
+      "Sunrise Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9d/honor-x9d-gold-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9d/spec/"
+      },
+      "Verde bosque": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9d/honor-x9d-green-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9d/spec/"
+      }
+    },
+    "X9e Pro": {
+      "Royal Purple": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-pro/honor-x9e-pro-purple-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-pro/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-pro/honor-x9e-pro-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-pro/spec/"
+      },
+      "Dawn Gold": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-pro/honor-x9e-pro-gold-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-pro/spec/"
+      },
+      "Reddish Brown": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-pro/honor-x9e-pro-red-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-pro/spec/"
+      }
+    },
+    "X9e s": {
+      "Dawn Orange": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-s/honor-x9e-s-orange-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-s/spec/"
+      },
+      "Negro medianoche": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-s/honor-x9e-s-black-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-s/spec/"
+      },
+      "Glacier White": {
+        "image": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x9e-s/honor-x9e-s-white-back.png",
+        "source": "https://www.honor.com/global/phones/honor-x9e-s/spec/"
+      }
+    }
+  }
+}

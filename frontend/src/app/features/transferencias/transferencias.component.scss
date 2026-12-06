@@ -1,0 +1,12 @@
+:host {
+  display: block;
+}
+
+// Estilos exclusivos de la pantalla transferencias.
+// Tablas, formularios y botones compartidos: src/styles/_shared.scss.
+.transfer-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}

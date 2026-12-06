@@ -1,0 +1,64 @@
+:host {
+  display: block;
+}
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+.workspace {
+  margin-left: 240px;
+  min-width: 0;
+  width: calc(100% - 240px);
+  transition: margin 0.2s;
+}
+main {
+  padding: 28px;
+  min-height: calc(100vh - 132px);
+}
+.workspace-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #98a4b4;
+  padding: 15px 28px;
+  border-top: 1px solid var(--border);
+}
+.collapsed .workspace {
+  margin-left: 76px;
+  width: calc(100% - 76px);
+}
+.mobile-scrim {
+  display: none;
+}
+@media (min-width: 1650px) {
+  .workspace {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+  }
+}
+@media (max-width: 1000px) {
+  .workspace,
+  .collapsed .workspace {
+    margin-left: 0;
+    width: 100%;
+  }
+  .mobile-scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #14253b66;
+    z-index: 35;
+    border: 0;
+  }
+}
+@media (max-width: 700px) {
+  main {
+    padding: 20px 15px;
+  }
+  .workspace-footer {
+    padding: 15px;
+  }
+  .workspace-footer span {
+    display: none;
+  }
+}

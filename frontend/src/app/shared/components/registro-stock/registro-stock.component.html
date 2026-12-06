@@ -1,0 +1,150 @@
+<div class="modal-backdrop" (keydown.escape)="close()">
+  <section appDialog class="modal wide stock-modal" role="dialog" aria-modal="true" aria-labelledby="stock-form-title">
+    <header class="modal-header">
+      <div class="heading">
+        <span class="heading-icon"><app-icon [name]="isCount ? 'clipboard-check' : 'package-plus'" /></span>
+        <h2 id="stock-form-title">{{ isCount ? "Registrar conteo físico" : "Registrar solicitud de reposición" }}</h2>
+      </div>
+      <button type="button" class="icon-button" aria-label="Cerrar" [disabled]="saving" (click)="close()">
+        <app-icon name="x" />
+      </button>
+    </header>
+
+    <form (ngSubmit)="submit()">
+      <div class="modal-body">
+        @if (loading) {
+          <p role="status">Cargando ubicaciones y productos…</p>
+        } @else if (loadError) {
+          <p role="alert">No se pudieron cargar las ubicaciones y los productos.</p>
+          <button type="button" class="secondary" (click)="loadOptions()">Reintentar</button>
+        } @else if (!locations.length) {
+          <p role="status">{{ isCount ? "No tienes una ubicación activa para registrar el conteo." : "No tienes una tienda activa para solicitar mercadería." }}</p>
+        } @else {
+          <fieldset [disabled]="saving">
+            <div class="fields">
+              <label for="stock-form-location">
+                {{ isCount ? "Tienda o almacén" : "Tienda que solicita" }} *
+                <select id="stock-form-location" name="locationId" [ngModel]="locationId" (ngModelChange)="changeLocation($event)" required>
+                  <option value="">Selecciona una ubicación</option>
+                  @for (location of locations; track location.id) {
+                    <option [value]="location.id">{{ location.name }}</option>
+                  }
+                </select>
+              </label>
+
+              <div class="product-field">
+                @if (product; as selected) {
+                  <span class="field-label">Producto *</span>
+                  <div class="selected-product">
+                    <div>
+                      <b>{{ selected.name }}</b>
+                      <small>{{ selected.code }}{{ variant(selected) ? " · " + variant(selected) : "" }}</small>
+                    </div>
+                    <button type="button" class="secondary" (click)="selectProduct()">Cambiar</button>
+                  </div>
+                } @else {
+                  <label for="stock-form-product">
+                    Producto *
+                    <input id="stock-form-product" type="search" name="productSearch" autocomplete="off"
+                      [disabled]="!locationId" [ngModel]="query" (ngModelChange)="searchProducts($event)"
+                      (keydown.enter)="$event.preventDefault(); matches.length === 1 && selectProduct(matches[0])"
+                      [placeholder]="locationId ? 'Busca por nombre, modelo o código' : 'Elige primero la ubicación'" />
+                  </label>
+                  @if (query.trim()) {
+                    <ul class="matches" aria-label="Productos encontrados">
+                      @for (item of matches; track item.id) {
+                        <li><button type="button" (click)="selectProduct(item)">
+                          <b>{{ item.name }}</b>
+                          <small>{{ item.code }}{{ variant(item) ? " · " + variant(item) : "" }}</small>
+                        </button></li>
+                      } @empty {
+                        <li class="no-result">No se encontraron productos.</li>
+                      }
+                    </ul>
+                  }
+                }
+              </div>
+            </div>
+
+            @if (product) {
+              @if (loadingStock) {
+                <p class="muted" role="status">Consultando stock de la ubicación…</p>
+              } @else if (stockError) {
+                <p class="muted" role="status">No se pudo consultar el stock actual.
+                  <button type="button" class="secondary" (click)="loadStock()">Reintentar</button>
+                </p>
+              } @else if (missingStock && isCount) {
+                <p class="form-help">Este producto no tiene un registro de stock en la ubicación seleccionada.</p>
+              }
+
+              @if (isCount && product.serialized) {
+                <label for="stock-form-imeis">
+                  IMEI de los equipos encontrados
+                  <textarea id="stock-form-imeis" name="imeiInput" rows="2" inputmode="numeric" autocomplete="off"
+                    [(ngModel)]="imeiInput" (ngModelChange)="imeiError = ''; zeroPhones = false"
+                    (keydown.enter)="$event.preventDefault(); addImeis()"
+                    placeholder="Escanea un IMEI o pega varios, uno por línea"></textarea>
+                </label>
+                <div class="imei-actions">
+                  <button type="button" class="secondary" [disabled]="!imeiInput.trim()" (click)="addImeis()">Agregar IMEI</button>
+                  <small class="muted">Usa un solo IMEI por equipo. Presiona Enter para agregarlo.</small>
+                </div>
+                @if (imeiError) { <p class="error-text" role="alert">{{ imeiError }}</p> }
+                @if (imeis.length) {
+                  <ul class="imei-list" aria-label="IMEI contados">
+                    @for (imei of imeis; track imei) {
+                      <li>{{ imei }} <button type="button" class="icon-button" [attr.aria-label]="'Quitar IMEI ' + imei" (click)="removeImei(imei)"><app-icon name="x" [size]="15" /></button></li>
+                    }
+                  </ul>
+                } @else {
+                  <label class="checkbox"><input type="checkbox" name="zeroPhones" [(ngModel)]="zeroPhones" [disabled]="!!imeiInput.trim()" /> No encontré ningún equipo</label>
+                }
+              } @else {
+                <label for="stock-form-quantity">
+                  {{ isCount ? "Unidades contadas" : "Cantidad solicitada" }} *
+                  <input id="stock-form-quantity" name="quantity" type="number" step="1"
+                    [min]="isCount ? 0 : 1" [max]="isCount ? 100000 : 10000" [(ngModel)]="quantity" required />
+                </label>
+                @if (quantity !== null && !validQuantity) {
+                  <p class="error-text">Ingresa una cantidad entera entre {{ isCount ? "0 y 100 000" : "1 y 10 000" }}.</p>
+                }
+              }
+
+              @if (isCount) {
+                <dl class="summary" aria-label="Comparación del conteo" aria-live="polite">
+                  <div><dt>Stock registrado</dt><dd>{{ stock?.available ?? "—" }}</dd></div>
+                  <div><dt>Unidades contadas</dt><dd>{{ validQuantity ? counted : "—" }}</dd></div>
+                  <div><dt>Diferencia</dt><dd [class.shortage]="difference !== null && difference < 0" [class.surplus]="difference !== null && difference > 0">
+                    {{ !validQuantity || difference === null ? "—" : difference > 0 ? "+" + difference : difference }}
+                  </dd></div>
+                </dl>
+              } @else if (stock) {
+                <dl class="summary" aria-label="Stock de la tienda">
+                  <div><dt>Disponible en la tienda</dt><dd>{{ stock.available }}</dd></div>
+                  <div><dt>Stock mínimo</dt><dd>{{ minimum ?? "—" }}</dd></div>
+                </dl>
+              }
+            }
+
+            <label for="stock-form-reason">
+              {{ isCount ? "Motivo del conteo" : "Motivo de la solicitud" }} *
+              <textarea id="stock-form-reason" name="reason" rows="3" maxlength="1000" minlength="5"
+                [(ngModel)]="reason" required [placeholder]="isCount ? 'Ej. Verificación de inventario de fin de turno' : 'Ej. Quedan pocas unidades para atender a la tienda'"></textarea>
+              <small class="muted">Mínimo 5 caracteres.</small>
+            </label>
+          </fieldset>
+          <p class="form-help">{{ isCount
+            ? "El conteo queda pendiente. El ajuste se aplica al confirmarlo."
+            : "El almacén revisará la solicitud. Si la aprueba, prepara el envío desde Transferencias." }}</p>
+        }
+        @if (error) { <p class="error-text" role="alert">{{ error }}</p> }
+      </div>
+      <footer class="modal-footer">
+        <button type="button" class="secondary" [disabled]="saving" (click)="close()">Cancelar</button>
+        <button type="submit" class="primary" [disabled]="!canSave">
+          {{ saving ? "Guardando…" : isCount ? "Guardar conteo" : "Enviar solicitud" }}
+        </button>
+      </footer>
+    </form>
+  </section>
+</div>

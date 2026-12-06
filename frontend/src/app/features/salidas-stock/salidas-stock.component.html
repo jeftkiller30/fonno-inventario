@@ -1,0 +1,844 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>Salidas de stock</h1>
+    <p>
+      Descuenta del inventario los celulares y accesorios vendidos en tu sistema
+      de ventas.
+    </p>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="Secciones de inventario">
+  @for (section of navigation; track section[0]) {
+    @if (auth.can(section[2])) {
+      <a
+        [routerLink]="['/', section[0]]"
+        routerLinkActive="active"
+        ariaCurrentWhenActive="page"
+      >
+        {{ section[1] }}
+      </a>
+    }
+  }
+</nav>
+
+@if (writable) {
+  <section class="card register-out" aria-labelledby="out-heading">
+    <h2 id="out-heading">Registrar salida por venta externa</h2>
+    @if (locationLoading) {
+      <p class="muted" role="status">Cargando ubicaciones…</p>
+    } @else if (locationError) {
+      <div class="state error-text" role="alert">
+        {{ locationError }}
+        <button type="button" class="secondary" (click)="loadLocations()">
+          Reintentar
+        </button>
+      </div>
+    } @else if (!locations.length) {
+      <p class="muted">
+        Tu cuenta necesita una tienda o almacén activo para registrar una
+        salida.
+      </p>
+    } @else {
+      <div class="out-setup">
+        <label class="out-field" for="out-location">
+          Ubicación de salida
+          <span class="out-control">
+            <app-icon name="map-pin" [size]="18" aria-hidden="true" />
+            <select
+              id="out-location"
+              [ngModel]="locationId"
+              (ngModelChange)="changeLocation($event)"
+              [disabled]="saving || locations.length === 1"
+            >
+              <option value="">Selecciona una tienda o almacén</option>
+              @for (location of locations; track location.id) {
+                <option [value]="location.id">{{ location.name }}</option>
+              }
+            </select>
+          </span>
+        </label>
+
+        <fieldset class="out-mode">
+          <legend>Tipo de producto</legend>
+          <div class="out-mode-options">
+            <label class="mode-option" [class.selected-mode]="mode === 'phone'">
+              <input
+                type="radio"
+                name="out-mode"
+                [checked]="mode === 'phone'"
+                [disabled]="saving"
+                (change)="changeMode('phone')"
+              />
+              <span class="mode-icon phone-icon"
+                ><app-icon name="smartphone" [size]="21" aria-hidden="true"
+              /></span>
+              <span
+                ><b>Celular</b
+                ><small>Escanea el IMEI o busca por modelo.</small></span
+              >
+            </label>
+            <label
+              class="mode-option"
+              [class.selected-mode]="mode === 'accessory'"
+            >
+              <input
+                type="radio"
+                name="out-mode"
+                [checked]="mode === 'accessory'"
+                [disabled]="saving"
+                (change)="changeMode('accessory')"
+              />
+              <span class="mode-icon accessory-icon"
+                ><app-icon name="package" [size]="21" aria-hidden="true"
+              /></span>
+              <span
+                ><b>Accesorio</b
+                ><small>Busca el producto e indica la cantidad.</small></span
+              >
+            </label>
+          </div>
+        </fieldset>
+      </div>
+
+      <form
+        class="out-search"
+        (ngSubmit)="mode === 'accessory' && searchAccessory()"
+      >
+        @if (mode === "phone") {
+          <div class="phone-search-grid">
+            <section class="phone-search-card" aria-labelledby="out-imei-label">
+              <div class="out-field">
+                <label id="out-imei-label" for="out-imei"
+                  >Buscar por IMEI</label
+                >
+                <div class="search-row">
+                  <span
+                    class="out-control"
+                    [class.invalid-control]="imeiInvalid"
+                  >
+                    <app-icon name="barcode" [size]="21" aria-hidden="true" />
+                    <input
+                      #imeiInput
+                      id="out-imei"
+                      name="imei"
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="off"
+                      [ngModel]="imei"
+                      (ngModelChange)="changeImei($event)"
+                      (keydown.enter)="$event.preventDefault(); lookup()"
+                      [disabled]="!selectedLocation"
+                      [readOnly]="saving"
+                      [attr.aria-invalid]="imeiInvalid ? 'true' : null"
+                      [attr.aria-describedby]="
+                        imeiInvalid
+                          ? 'out-imei-hint out-imei-error'
+                          : 'out-imei-hint'
+                      "
+                      placeholder="Escanea o escribe el IMEI"
+                    />
+                    @if (showImeiCount) {
+                      <span class="imei-count" aria-hidden="true"
+                        >{{ imei.length }}/15</span
+                      >
+                      <button
+                        type="button"
+                        class="clear-search"
+                        aria-label="Borrar IMEI"
+                        (click)="changeImei('')"
+                        [disabled]="saving"
+                      >
+                        <app-icon name="x" [size]="17" aria-hidden="true" />
+                      </button>
+                    }
+                  </span>
+                  <button
+                    type="button"
+                    class="primary search-button"
+                    (click)="lookup()"
+                    [disabled]="!canLookup"
+                    aria-label="Buscar celular por IMEI"
+                  >
+                    {{ lookupLoading ? "Buscando…" : "Buscar" }}
+                  </button>
+                </div>
+              </div>
+              <p class="lookup-hint muted" id="out-imei-hint">
+                @if (selectedLocation) {
+                  Usa el IMEI 1 o 2 de 15 dígitos. Presiona Enter para buscar.
+                } @else {
+                  Selecciona la ubicación del celular para poder buscarlo.
+                }
+              </p>
+              @if (imeiInvalid) {
+                <p class="feedback error-text" id="out-imei-error" role="alert">
+                  Usa un IMEI de 15 dígitos.
+                </p>
+              }
+            </section>
+            <section
+              class="phone-search-card"
+              aria-labelledby="out-model-label"
+            >
+              <div class="out-field">
+                <label id="out-model-label" for="out-model"
+                  >Buscar por modelo</label
+                >
+                <span class="out-control">
+                  <app-icon name="search" [size]="20" aria-hidden="true" />
+                  <input
+                    #modelInput
+                    id="out-model"
+                    name="phoneQuery"
+                    type="search"
+                    autocomplete="off"
+                    role="combobox"
+                    aria-autocomplete="list"
+                    [attr.aria-expanded]="phoneSuggestionsOpen"
+                    [attr.aria-controls]="
+                      phoneSuggestionsOpen ? 'phone-model-results' : null
+                    "
+                    [attr.aria-activedescendant]="activePhoneSuggestionId"
+                    aria-describedby="out-model-hint"
+                    [ngModel]="phoneQuery"
+                    (ngModelChange)="changePhoneQuery($event)"
+                    (keydown)="navigatePhoneSuggestions($event)"
+                    (keydown.enter)="$event.preventDefault(); searchPhone()"
+                    [disabled]="!selectedLocation"
+                    [readOnly]="saving"
+                    placeholder="Ej. Galaxy A55, iPhone 13"
+                  />
+                  @if (phoneQuery) {
+                    <button
+                      type="button"
+                      class="clear-search"
+                      aria-label="Borrar búsqueda por modelo"
+                      (click)="changePhoneQuery('')"
+                      [disabled]="saving"
+                    >
+                      <app-icon name="x" [size]="17" aria-hidden="true" />
+                    </button>
+                  }
+                </span>
+              </div>
+              <p class="lookup-hint muted" id="out-model-hint">
+                @if (selectedLocation) {
+                  Escribe el modelo y elige una sugerencia. Después selecciona
+                  el equipo por su IMEI.
+                } @else {
+                  Selecciona la ubicación para consultar sus modelos
+                  disponibles.
+                }
+              </p>
+              @if (searchingPhoneModel && !selectedPhoneModel && !preview) {
+                @if (stockLoading) {
+                  <p class="result-status" role="status">
+                    Consultando modelos disponibles…
+                  </p>
+                } @else if (stockError) {
+                  <div class="result-status error-text" role="alert">
+                    {{ stockError }}
+                    <button
+                      type="button"
+                      class="secondary"
+                      (click)="loadProductStock()"
+                    >
+                      Reintentar
+                    </button>
+                  </div>
+                } @else if (selectedLocation && !phoneModels.length) {
+                  <p class="result-status" role="status">
+                    Esta ubicación no tiene celulares disponibles.
+                  </p>
+                } @else if (selectedLocation && !filteredPhoneModels.length) {
+                  <p class="result-status" role="status">
+                    No hay modelos disponibles que coincidan con tu búsqueda.
+                  </p>
+                } @else if (phoneSuggestionsOpen) {
+                  <div class="accessory-results">
+                    <p
+                      class="result-heading"
+                      id="phone-model-heading"
+                      role="status"
+                    >
+                      @if (
+                        filteredPhoneModels.length > visiblePhoneModels.length
+                      ) {
+                        {{ visiblePhoneModels.length }} de
+                        {{ filteredPhoneModels.length }} variantes disponibles
+                        <small>Escribe más para acotar la búsqueda.</small>
+                      } @else {
+                        {{ filteredPhoneModels.length }}
+                        {{
+                          filteredPhoneModels.length === 1
+                            ? "variante disponible"
+                            : "variantes disponibles"
+                        }}
+                      }
+                    </p>
+                    <ul
+                      class="result-list"
+                      id="phone-model-results"
+                      role="listbox"
+                      aria-labelledby="phone-model-heading"
+                    >
+                      @for (row of visiblePhoneModels; track row.product.id) {
+                        <li role="presentation">
+                          <button
+                            type="button"
+                            class="result-option"
+                            role="option"
+                            tabindex="-1"
+                            [id]="'phone-option-' + row.product.id"
+                            [attr.aria-selected]="
+                              activePhoneSuggestionId ===
+                              'phone-option-' + row.product.id
+                            "
+                            (click)="selectPhoneModel(row.product.id)"
+                            [disabled]="saving"
+                          >
+                            <span class="mode-icon phone-icon"
+                              ><app-icon
+                                name="smartphone"
+                                [size]="18"
+                                aria-hidden="true"
+                            /></span>
+                            <span class="result-name">
+                              <b>{{ row.product.name }}</b>
+                              <small>
+                                {{ row.product.code }}
+                                {{
+                                  row.product.color
+                                    ? " · " + row.product.color
+                                    : ""
+                                }}
+                                {{
+                                  row.product.storage
+                                    ? " · " + memoryLabel(row.product)
+                                    : ""
+                                }}
+                              </small>
+                            </span>
+                            <span class="available-count"
+                              >{{ row.available }} disp.</span
+                            >
+                            <app-icon
+                              class="result-arrow"
+                              name="chevron-right"
+                              [size]="16"
+                              aria-hidden="true"
+                            />
+                          </button>
+                        </li>
+                      }
+                    </ul>
+                  </div>
+                }
+              }
+            </section>
+          </div>
+          @if (selectedPhoneModel && !preview) {
+            <section class="phone-units" aria-labelledby="phone-units-heading">
+              <div class="preview-summary">
+                <span class="mode-icon phone-icon"
+                  ><app-icon name="smartphone" [size]="21" aria-hidden="true"
+                /></span>
+                <div>
+                  <strong>{{ selectedPhoneModel.product.name }}</strong>
+                  <small>
+                    {{ selectedPhoneModel.product.code }}
+                    {{
+                      selectedPhoneModel.product.color
+                        ? " · " + selectedPhoneModel.product.color
+                        : ""
+                    }}
+                    {{
+                      selectedPhoneModel.product.storage
+                        ? " · " + memoryLabel(selectedPhoneModel.product)
+                        : ""
+                    }}
+                  </small>
+                </div>
+                <button
+                  type="button"
+                  class="text-button change-model"
+                  (click)="changePhoneQuery('')"
+                  [disabled]="saving"
+                >
+                  Cambiar modelo
+                </button>
+              </div>
+              <h3 id="phone-units-heading">
+                Elige el equipo que vas a retirar
+              </h3>
+              @if (unitsLoading) {
+                <p class="result-status" role="status">
+                  Consultando IMEI disponibles…
+                </p>
+              } @else if (unitsError) {
+                <div class="result-status error-text" role="alert">
+                  {{ unitsError }}
+                  <button
+                    type="button"
+                    class="secondary"
+                    (click)="loadPhoneUnits()"
+                  >
+                    Reintentar
+                  </button>
+                </div>
+              } @else if (phoneUnits.length) {
+                <ul class="result-list" aria-labelledby="phone-units-heading">
+                  @for (unit of phoneUnits; track unit.id) {
+                    <li>
+                      <button
+                        type="button"
+                        class="result-option unit-option"
+                        (click)="selectPhoneUnit(unit)"
+                        [disabled]="saving"
+                      >
+                        <span class="mode-icon phone-icon"
+                          ><app-icon
+                            name="barcode"
+                            [size]="18"
+                            aria-hidden="true"
+                        /></span>
+                        <span class="result-name">
+                          <b
+                            >IMEI 1
+                            <span class="imei-number">{{ unit.imei }}</span></b
+                          >
+                          @if (unit.imei2) {
+                            <small
+                              >IMEI 2
+                              <span class="imei-number">{{
+                                unit.imei2
+                              }}</span></small
+                            >
+                          }
+                        </span>
+                        <app-icon
+                          name="chevron-right"
+                          [size]="16"
+                          aria-hidden="true"
+                        />
+                      </button>
+                    </li>
+                  }
+                </ul>
+                @if (unitsTotalPages > 1) {
+                  <div class="unit-pagination">
+                    <span>Página {{ unitsPage }} de {{ unitsTotalPages }}</span>
+                    <div>
+                      <button
+                        type="button"
+                        class="secondary"
+                        (click)="loadPhoneUnits(unitsPage - 1)"
+                        [disabled]="unitsPage <= 1 || saving"
+                      >
+                        Anterior
+                      </button>
+                      <button
+                        type="button"
+                        class="secondary"
+                        (click)="loadPhoneUnits(unitsPage + 1)"
+                        [disabled]="unitsPage >= unitsTotalPages || saving"
+                      >
+                        Siguiente
+                      </button>
+                    </div>
+                  </div>
+                }
+              } @else {
+                <p class="result-status" role="status">
+                  No quedan equipos disponibles para esta variante.
+                </p>
+              }
+            </section>
+          }
+        } @else {
+          <div class="out-field">
+            <label for="out-accessory">Buscar accesorio</label>
+            <span class="out-control">
+              <app-icon name="search" [size]="20" aria-hidden="true" />
+              <input
+                id="out-accessory"
+                name="accessoryQuery"
+                type="search"
+                autocomplete="off"
+                [ngModel]="accessoryQuery"
+                (ngModelChange)="changeAccessoryQuery($event)"
+                (keydown.enter)="$event.preventDefault(); searchAccessory()"
+                [disabled]="
+                  !selectedLocation || stockLoading || saving || !!stockError
+                "
+                aria-describedby="out-accessory-hint"
+                placeholder="Nombre, código, marca o color"
+              />
+              @if (accessoryQuery) {
+                <button
+                  type="button"
+                  class="clear-search"
+                  aria-label="Borrar búsqueda de accesorios"
+                  (click)="changeAccessoryQuery('')"
+                  [disabled]="saving"
+                >
+                  <app-icon name="x" [size]="17" aria-hidden="true" />
+                </button>
+              }
+            </span>
+          </div>
+          <p class="lookup-hint muted" id="out-accessory-hint">
+            @if (!selectedLocation) {
+              Selecciona una ubicación para ver sus accesorios disponibles.
+            } @else if (
+              !selectedAccessory &&
+              !stockLoading &&
+              !stockError &&
+              accessories.length
+            ) {
+              Elige un resultado. Si hay una sola coincidencia, puedes presionar
+              Enter.
+            }
+          </p>
+
+          @if (stockLoading) {
+            <p class="result-status" role="status">
+              Consultando stock de accesorios…
+            </p>
+          } @else if (stockError) {
+            <div class="result-status error-text" role="alert">
+              {{ stockError }}
+              <button
+                type="button"
+                class="secondary"
+                (click)="loadProductStock()"
+              >
+                Reintentar
+              </button>
+            </div>
+          } @else if (selectedLocation && !accessories.length) {
+            <p class="result-status" role="status">
+              Esta ubicación no tiene accesorios disponibles.
+            </p>
+          } @else if (!selectedAccessory && selectedLocation) {
+            @if (!filteredAccessories.length) {
+              <p class="result-status" role="status">
+                No hay accesorios disponibles que coincidan con tu búsqueda.
+              </p>
+            } @else {
+              <div class="accessory-results">
+                <p class="result-heading" id="out-result-heading" role="status">
+                  @if (filteredAccessories.length > visibleAccessories.length) {
+                    {{ visibleAccessories.length }} de
+                    {{ filteredAccessories.length }} accesorios
+                    <small>Escribe más para acotar la búsqueda.</small>
+                  } @else {
+                    {{ filteredAccessories.length }}
+                    {{
+                      filteredAccessories.length === 1
+                        ? "accesorio disponible"
+                        : "accesorios disponibles"
+                    }}
+                  }
+                </p>
+                <ul class="result-list" aria-labelledby="out-result-heading">
+                  @for (row of visibleAccessories; track row.product.id) {
+                    <li>
+                      <button
+                        type="button"
+                        class="result-option"
+                        (click)="selectAccessory(row.product.id)"
+                        [disabled]="saving"
+                      >
+                        <span class="mode-icon accessory-icon"
+                          ><app-icon
+                            name="package"
+                            [size]="18"
+                            aria-hidden="true"
+                        /></span>
+                        <span class="result-name">
+                          <b>{{ row.product.name }}</b>
+                          <small
+                            >{{ row.product.code
+                            }}{{
+                              row.product.color ? " · " + row.product.color : ""
+                            }}</small
+                          >
+                        </span>
+                        <span class="available-count"
+                          >{{ row.available }} disp.</span
+                        >
+                        <app-icon
+                          class="result-arrow"
+                          name="chevron-right"
+                          [size]="16"
+                          aria-hidden="true"
+                        />
+                      </button>
+                    </li>
+                  }
+                </ul>
+              </div>
+            }
+          }
+        }
+      </form>
+
+      @if (formError) {
+        <p class="feedback error-text" role="alert">{{ formError }}</p>
+      }
+      @if (success) {
+        <p class="feedback success" role="status">{{ success }}</p>
+      }
+
+      @if (preview || selectedAccessory) {
+        <section class="out-preview" aria-label="Producto seleccionado">
+          @if (preview; as result) {
+            <div class="preview-summary">
+              <span class="mode-icon phone-icon"
+                ><app-icon name="smartphone" [size]="22" aria-hidden="true"
+              /></span>
+              <div>
+                <strong>{{ result.unit.product.name }}</strong>
+                <small
+                  >{{ result.unit.product.color || "Color sin registrar" }} ·
+                  {{ memoryLabel(result.unit.product) }}</small
+                >
+              </div>
+              <span class="quantity">−1 unidad</span>
+            </div>
+            <dl class="preview-data">
+              <div>
+                <dt>Ubicación</dt>
+                <dd>{{ selectedLocation?.name }}</dd>
+              </div>
+              <div>
+                <dt>IMEI 1</dt>
+                <dd class="imei-number">{{ result.unit.imei }}</dd>
+              </div>
+              @if (result.unit.imei2) {
+                <div>
+                  <dt>IMEI 2</dt>
+                  <dd class="imei-number">{{ result.unit.imei2 }}</dd>
+                </div>
+              }
+            </dl>
+          } @else if (selectedAccessory; as accessory) {
+            <div class="preview-summary">
+              <span class="mode-icon accessory-icon"
+                ><app-icon name="package" [size]="22" aria-hidden="true"
+              /></span>
+              <div>
+                <strong>{{ accessory.product.name }}</strong>
+                <small
+                  >{{ accessory.product.code
+                  }}{{
+                    accessory.product.color
+                      ? " · " + accessory.product.color
+                      : ""
+                  }}</small
+                >
+              </div>
+              @if (validAccessoryQuantity) {
+                <span class="quantity"
+                  >−{{ quantity }}
+                  {{ quantity === 1 ? "unidad" : "unidades" }}</span
+                >
+              }
+            </div>
+            <div class="accessory-preview-details">
+              <dl class="preview-data">
+                <div>
+                  <dt>Ubicación</dt>
+                  <dd>{{ selectedLocation?.name }}</dd>
+                </div>
+                <div>
+                  <dt>Stock disponible</dt>
+                  <dd>{{ accessory.available }}</dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="text-button"
+                (click)="changeAccessoryQuery('')"
+                [disabled]="saving"
+              >
+                Cambiar accesorio
+              </button>
+            </div>
+          }
+          <div
+            class="confirmation-row"
+            [class.with-quantity]="mode === 'accessory'"
+          >
+            @if (selectedAccessory) {
+              <label class="out-field" for="out-quantity">
+                Cantidad a retirar
+                <input
+                  #quantityInput
+                  id="out-quantity"
+                  type="number"
+                  inputmode="numeric"
+                  min="1"
+                  [max]="maxAccessoryQuantity"
+                  step="1"
+                  [(ngModel)]="quantity"
+                  [disabled]="saving || stockLoading"
+                  [attr.aria-invalid]="!validAccessoryQuantity ? 'true' : null"
+                  aria-describedby="out-quantity-hint"
+                />
+              </label>
+            }
+            <label class="out-field" for="external-reference">
+              <span>Comprobante externo <small>(opcional)</small></span>
+              <input
+                id="external-reference"
+                type="text"
+                [(ngModel)]="externalReference"
+                maxlength="120"
+                [disabled]="saving"
+                placeholder="Ej. B001-00421"
+              />
+            </label>
+            <button
+              type="button"
+              class="primary confirm-button"
+              (click)="confirm()"
+              [disabled]="!canConfirm"
+            >
+              {{ saving ? "Registrando…" : "Confirmar salida" }}
+            </button>
+          </div>
+          @if (selectedAccessory) {
+            <p
+              class="lookup-hint"
+              id="out-quantity-hint"
+              [class.error-text]="!validAccessoryQuantity"
+              [class.muted]="validAccessoryQuantity"
+            >
+              @if (!validAccessoryQuantity) {
+                Ingresa una cantidad entera entre 1 y
+                {{ maxAccessoryQuantity }}.
+              } @else {
+                Puedes retirar hasta {{ maxAccessoryQuantity }}
+                {{ maxAccessoryQuantity === 1 ? "unidad" : "unidades" }}.
+              }
+            </p>
+          }
+        </section>
+      }
+    }
+  </section>
+}
+
+<section aria-labelledby="stock-out-history">
+  <div class="history-heading">
+    <h2 id="stock-out-history">Historial de salidas</h2>
+    @if (locations.length > 1) {
+      <select
+        [ngModel]="historyLocationId"
+        (ngModelChange)="historyLocationId = $event; loadHistory(1)"
+        aria-label="Filtrar salidas por ubicación"
+      >
+        <option value="">Todas mis ubicaciones</option>
+        @for (location of locations; track location.id) {
+          <option [value]="location.id">{{ location.name }}</option>
+        }
+      </select>
+    }
+  </div>
+  <div class="card list-card" [attr.aria-busy]="historyLoading">
+    @if (historyError) {
+      <div class="state error-text" role="alert">
+        {{ historyError }}
+        <button type="button" class="secondary" (click)="loadHistory()">
+          Reintentar
+        </button>
+      </div>
+    } @else {
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Salida</th>
+              <th>Producto</th>
+              <th>IMEI</th>
+              <th>Cantidad</th>
+              <th>Ubicación</th>
+              <th>Comprobante</th>
+              <th>Registrado por</th>
+              <th>Saldo</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of history; track row.id) {
+              <tr>
+                <td>
+                  <b>{{ row.number }}</b
+                  ><small>{{
+                    row.createdAt | date: "dd/MM/yyyy HH:mm" : "-0500"
+                  }}</small>
+                </td>
+                <td>
+                  {{ row.product.name }}
+                  @if (row.product.color) {
+                    <small>{{ row.product.color }}</small>
+                  }
+                </td>
+                <td class="imei-number">
+                  {{ row.imei || "—" }}
+                  @if (row.imei2) {
+                    <small>{{ row.imei2 }}</small>
+                  }
+                </td>
+                <td>{{ row.quantity }}</td>
+                <td>{{ row.location.name }}</td>
+                <td>{{ row.externalReference || "—" }}</td>
+                <td>{{ row.user.name }}</td>
+                <td>{{ row.balance }}</td>
+              </tr>
+            } @empty {
+              <tr>
+                <td class="empty-cell" colspan="8">
+                  {{
+                    historyLoading
+                      ? "Cargando salidas…"
+                      : "No hay salidas registradas para esta ubicación."
+                  }}
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      @if (total > 0) {
+        <div class="pagination">
+          <span
+            >{{ total }} {{ total === 1 ? "salida" : "salidas" }} · Página
+            {{ page }} de {{ totalPages }}</span
+          >
+          <div>
+            <button
+              class="secondary"
+              type="button"
+              (click)="loadHistory(page - 1)"
+              [disabled]="page <= 1 || historyLoading"
+            >
+              Anterior
+            </button>
+            <button
+              class="secondary"
+              type="button"
+              (click)="loadHistory(page + 1)"
+              [disabled]="page >= totalPages || historyLoading"
+            >
+              Siguiente
+            </button>
+          </div>
+        </div>
+      }
+    }
+  </div>
+</section>

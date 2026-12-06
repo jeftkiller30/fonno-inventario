@@ -1,0 +1,100 @@
+<header class="topbar">
+  <button
+    class="icon-button menu-button"
+    (click)="layout.collapsed = !layout.collapsed"
+    aria-label="Contraer o expandir menú"
+  >
+    <app-icon name="menu" [size]="24" />
+  </button>
+  <div class="system-title">
+    <b>Sistema de Inventario</b
+    ><span>{{ layout.company.name || "FONNO Importaciones" }}</span>
+  </div>
+  @if (layout.auth.can("inventory:read") || layout.auth.can("product-units:read")) {
+  <form class="global-search" (ngSubmit)="layout.search()">
+    <app-icon name="search" [size]="18" /><input
+      name="query"
+      [(ngModel)]="layout.query"
+      placeholder="Buscar producto o IMEI…"
+      aria-label="Buscador global"
+    /><kbd>↵</kbd>
+  </form>
+  }
+  <div class="header-actions">
+    @if (layout.auth.can("notifications:read")) {
+      <button
+        #notificationBell
+        class="icon-button bell"
+        [attr.aria-label]="
+          'Notificaciones: ' + layout.unreadNotifications + ' sin leer'
+        "
+        [attr.aria-expanded]="layout.notificationsOpen"
+        (click)="layout.openNotifications()"
+      >
+        @for (ring of [layout.notificationRing]; track ring) {
+          <app-icon name="bell" [class.bell-ring]="ring > 0" />
+        }
+        @if (layout.unreadNotifications > 0) {
+          <span class="notification-count" aria-hidden="true">{{
+            layout.unreadNotifications > 99 ? "99+" : layout.unreadNotifications
+          }}</span>
+        }
+      </button>
+    }
+    <button
+      #profileButton
+      class="profile-button"
+      [attr.aria-expanded]="layout.profile"
+      (click)="layout.profile = !layout.profile"
+    >
+      <span class="avatar">{{ layout.auth.user()?.name?.charAt(0) }}</span
+      ><span
+        ><b>{{ layout.auth.user()?.name }}</b
+        ><small>{{ layout.auth.user()?.roleName }}</small></span
+      ><app-icon name="chevron-down" [size]="16" />
+    </button>
+  </div>
+  @if (layout.profile) {
+    <div #profilePanel class="header-popover">
+      <a routerLink="/profile" (click)="layout.profile = false"
+        ><app-icon name="user" /> Mi perfil</a
+      ><button (click)="layout.auth.logout()">
+        <app-icon name="log-out" /> Cerrar sesión
+      </button>
+    </div>
+  }
+  @if (layout.notificationsOpen) {
+    <div #notificationPanel class="notification-popover">
+      <div class="card-title">
+        <h2>Notificaciones</h2>
+        <button
+          class="icon-button"
+          (click)="layout.notificationsOpen = false"
+          aria-label="Cerrar"
+        >
+          <app-icon name="x" />
+        </button>
+      </div>
+      @for (n of layout.notifications; track n.id) {
+        @if (notificationLink(n); as link) {
+          <a
+            class="notification-link"
+            [routerLink]="link.path"
+            [queryParams]="link.queryParams"
+            (click)="layout.notificationsOpen = false"
+          >
+            <span><b>{{ n.title }}</b> <small>{{ n.createdAt | date: "dd/MM HH:mm" }}</small></span>
+            <app-icon name="arrow-right" [size]="16" aria-hidden="true" />
+          </a>
+        } @else {
+          <p><b>{{ n.title }}</b> <small>{{ n.createdAt | date: "dd/MM HH:mm" }}</small></p>
+        }
+      } @empty {
+        <p>No hay notificaciones.</p>
+      }
+      <a routerLink="/notifications" (click)="layout.notificationsOpen = false">
+        Ver todas las notificaciones
+      </a>
+    </div>
+  }
+</header>

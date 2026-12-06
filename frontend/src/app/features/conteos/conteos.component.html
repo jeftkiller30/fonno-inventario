@@ -1,0 +1,100 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>{{ config.title }}</h1>
+    <p>{{ config.subtitle }}</p>
+  </div>
+  @if (canCreate) {
+    <button class="primary" (click)="newRecord()">
+      Registrar {{ config.singular }}
+    </button>
+  }
+</header>
+
+@if (!loading && !error) {
+  <div class="count-overview" aria-label="Resumen de conteos">
+    <div><b>{{ pendingCounts }}</b><span>Pendientes de confirmación</span></div>
+    <div><b>{{ confirmedCounts }}</b><span>Confirmados</span></div>
+  </div>
+}
+
+<div class="toolbar">
+  <select [(ngModel)]="countStatus" aria-label="Filtrar por estado">
+    <option value="">Todos los estados</option>
+    <option value="PENDING">Pendientes</option>
+    <option value="FINALIZED">Confirmados</option>
+  </select>
+  @if (locationOptions.length > 1) {
+    <select [(ngModel)]="countLocation" aria-label="Filtrar por ubicación">
+      <option value="">Todas mis ubicaciones</option>
+      @for (location of locationOptions; track location.id) {
+        <option [value]="location.id">{{ location.name }}</option>
+      }
+    </select>
+  }
+  <button type="button" class="secondary" (click)="load()" [disabled]="loading">Actualizar</button>
+</div>
+
+@if (error) {
+  <p class="error-text">{{ error }}</p>
+}
+
+<div class="card list-card" [attr.aria-busy]="loading">
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          @for (c of config.columns; track c.key) {
+            <th>{{ c.label }}</th>
+          }
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of visibleCounts; track r.id) {
+          <tr>
+            @for (c of config.columns; track c.key) {
+              <td>
+                @if (c.key === "difference") {
+                  <strong [class.shortage]="r.difference < 0" [class.surplus]="r.difference > 0">
+                    {{ r.difference > 0 ? "+" : "" }}{{ r.difference }}
+                  </strong>
+                } @else {
+                  @switch (c.type) {
+                  @case ("status") {
+                    <app-status [value]="at(r, c.key)" />
+                  }
+                  @case ("date") {
+                    {{ at(r, c.key) | date: "dd/MM/yyyy HH:mm" }}
+                  }
+                  @case ("money") {
+                    {{ at(r, c.key) | currency: "PEN" : "S/ " }}
+                  }
+                  @default {
+                    {{ at(r, c.key) ?? "—" }}
+                  }
+                  }
+                }
+              </td>
+            }
+            <td>
+              <button class="secondary" (click)="view(r)">Ver detalle</button>
+              @for (a of actions(r); track a.name) {
+                <button class="primary" (click)="action(r, a.name, a.label)">
+                  {{ a.label }}
+                </button>
+              }
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td class="empty-cell" [attr.colspan]="config.columns.length + 1">
+              {{ loading ? "Cargando conteos…" : "No hay conteos para los filtros seleccionados." }}
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
+<app-dialogos-registro [page]="this" />

@@ -1,0 +1,72 @@
+<header class="page-heading">
+  <div>
+    <span class="eyebrow">FONNO · GESTIÓN</span>
+    <h1>{{ config.title }}</h1>
+    <p>{{ config.subtitle }}</p>
+  </div>
+  @if (canCreate) {
+    <button class="primary" (click)="newRecord()">
+      Registrar {{ config.singular }}
+    </button>
+  }
+</header>
+
+<button class="secondary" (click)="load()">Actualizar</button>
+
+@if (error) {
+  <p class="error-text">{{ error }}</p>
+}
+
+<div class="card list-card">
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          @for (c of config.columns; track c.key) {
+            <th>{{ c.label }}</th>
+          }
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of rows; track r.id) {
+          <tr>
+            @for (c of config.columns; track c.key) {
+              <td>
+                @switch (c.type) {
+                  @case ("status") {
+                    <app-status [value]="at(r, c.key)" />
+                  }
+                  @case ("date") {
+                    {{ at(r, c.key) | date: "dd/MM/yyyy HH:mm" }}
+                  }
+                  @case ("money") {
+                    {{ at(r, c.key) | currency: "PEN" : "S/ " }}
+                  }
+                  @default {
+                    {{ at(r, c.key) ?? "—" }}
+                  }
+                }
+              </td>
+            }
+            <td>
+              <button class="secondary" (click)="view(r)">Detalle</button>
+              @for (a of actions(r); track a.name) {
+                <button class="secondary" (click)="action(r, a.name, a.label)">
+                  {{ a.label }}
+                </button>
+              }
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td [attr.colspan]="config.columns.length + 1">
+              {{ loading ? "Cargando…" : "No hay registros." }}
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
+<app-dialogos-registro [page]="this" />
